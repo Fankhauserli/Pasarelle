@@ -9,10 +9,10 @@ status: "offen"
 
 # 🎧 EP25: Kapitel 9: Zeitgeschichte, EU, Schweiz–EU & Globalisierung
 
-> [!abstract] Geschichte-Kapitel-Podcast (Lokal generiert mit Piper Neural TTS)
+> [!abstract] Geschichte-Kapitel-Podcast (OverSimplified / Science-of-Everything Edition – Lokal generiert mit Chatterbox Multilingual AI)
 > - **Fach:** Geschichte (Dedizierte Kapitel-Folge!)
 > - **Hosts:** Lina (Passerelle-Coachin) & Alex (GIBB-TALS-Absolvent)
-> - **Länge:** ca. 11 Minuten (45 Dialog-Wechsel, 1544 Wörter)
+> - **Länge:** ca. 14 Minuten (68 Dialog-Wechsel, 2079 Wörter)
 > - **Zugehöriges Kapitel:** [[09_Zeitgeschichte_Europa_und_Globalisierung]]
 
 ## ▶️ Jetzt anhören
@@ -21,95 +21,141 @@ status: "offen"
 ---
 
 > [!note]- Vollständiges Transkript zum Mitlesen & Nachschlagen
-> 🎙️ **Lina:** Willkommen zum großen Geschichtsfinale bei Passerelle auf die Ohren! Heute geht es um unsere eigene Gegenwart: die europäische Integration, das besondere Verhältnis der Schweiz zur Europäischen Union, die Weltordnung nach neunzehnhunderteinundneunzig und die großen Megatrends der Globalisierung.
+> 🎙️ **Lina:** Stell dir zwei Nachbarn vor, die sich innerhalb von fünfundsiebzig Jahren dreimal fast bis zur kompletten Vernichtung geprügelt haben! Deutschland und Frankreich galten über Generationen als unversöhnliche Erbfeinde.
 >
-> 🎧 **Alex:** Das ist eigentlich das spannendste Kapitel, weil wir vieles davon selbst miterlebt haben oder täglich in den Nachrichten sehen! Aber lass uns erst mal beim Projekt Europa anfangen. Warum haben sich verfeindete Länder wie Deutschland und Frankreich nach dem Zweiten Weltkrieg überhaupt zusammengeschlossen?
+> 🎧 **Alex:** Und heute fährst du einfach ohne Passkontrolle über den Rhein, bezahlst mit derselben Währung und kaufst dir ein Croissant! Wie zur Hölle haben die das nach neunzehnhundertfünfundvierzig hingekriegt?
 >
-> 🎙️ **Lina:** Aus einem einzigen, genial einfachen Grund: Nie wieder Krieg! Die Gründerväter dachten sich, wenn wir die wichtigsten Rohstoffe für Waffen, nämlich Kohle und Stahl, gemeinsam verwalten, dann wird ein neuer Krieg zwischen Frankreich und Deutschland schlicht unmöglich.
+> 🎙️ **Lina:** Durch den genialsten politischen Cheat-Code des zwanzigsten Jahrhunderts! Robert Schuman schlug neunzehnhundertfünfzig vor, Kohle und Stahl beider Länder in einen gemeinsamen Tresor zu sperren. Ohne eigene Kohle und Stahl baut niemand heimlich Panzer! Willkommen zu Kapitel neun!
 >
-> 🎧 **Alex:** Clever! Das war die Montanunion im Jahr neunzehnhunderteinundfünfzig, oder? Mit sechs Gründerstaaten: Deutschland, Frankreich, Italien und den drei Benelux-Ländern Belgien, Niederlande und Luxemburg.
+> 🎧 **Alex:** Was für ein cleverer Schachzug! Heute schauen wir uns an, wie aus diesem Tresor die Europäische Union wurde, wie unsere Schweiz ihren kniffligen Sonderweg geht, warum die Welt nach neunzehnhunderteinundneunzig nicht einfach friedlich blieb, und wie Globalisierung, Klima und Künstliche Intelligenz unsere Gegenwart prägen!
 >
-> 🎙️ **Lina:** Genau! Und merk dir die nächsten Schritte der Integration mit unserer Stufen-Eselsbrücke: Kohle, Markt, Union, Münze, Osten! Nach der Montanunion für Kohle und Stahl folgten neunzehnhundertsiebenundfünfzig die Römischen Verträge, mit denen die Europäische Wirtschaftsgemeinschaft und ein gemeinsamer Binnenmarkt geschaffen wurden.
+> 🎙️ **Lina:** Gehen wir die fünf grossen Etappen der Europäischen Integration sauber durch! Etappe eins: neunzehnhunderteinundfünfzig gründen sechs Staaten, nämlich Frankreich, Westdeutschland, Italien und die drei Benelux-Länder, die Montanunion für Kohle und Stahl.
 >
-> 🎧 **Alex:** Und der riesige Sprung zur politischen Union kam dann neunzehnhundertzweiundneunzig mit dem Vertrag von Maastricht! Erst da entstand offiziell die Europäische Union, kurz E U, mit gemeinsamer Außenpolitik und dem Plan für eine gemeinsame Währung.
+> 🎧 **Alex:** Etappe zwei folgt neunzehnhundertsiebenundfünfzig mit den Römischen Verträgen! Daraus entsteht die Europäische Wirtschaftsgemeinschaft mit dem Ziel, Zölle abzuschaffen und einen gemeinsamen Binnenmarkt aufzubauen.
 >
-> 🎙️ **Lina:** Richtig! Und diese Währung war der Euro: neunzehnhundertneunundneunzig als Buchgeld gestartet und zweitausendzwei als echtes Bargeld in den Portemonnaies. Und schon zweitausendvier folgte die große Osterweiterung, bei der zehn neue Staaten, vor allem ehemalige Ostblockländer wie Polen, Ungarn oder Tschechien, der E U beitraten.
+> 🎙️ **Lina:** Etappe drei ist der Vertrag von Maastricht neunzehnhundertzweiundneunzig: Jetzt wird aus dem reinen Wirtschaftsclub die politische Europäische Union! Man beschliesst gemeinsame Aussenpolitik, Bürgerrechte und die Einführung einer gemeinsamen Währung.
 >
-> 🎧 **Alex:** Damit war die Spaltung Europas nach dem Kalten Krieg endlich überwunden! Aber jetzt die absolute Schweizer Lieblingsfrage an der Passerelle: Wo steht eigentlich die Schweiz in diesem ganzen Puzzle?
+> 🎧 **Alex:** Etappe vier: zweitausendzwei kommt der Euro als Bargeld in die Portemonnaies! Und Etappe fünf: ab zweitausendvier folgt die historische Osterweiterung, bei der zehn neue Länder, vor allem aus dem ehemaligen Ostblock wie Polen, Tschechien und das Baltikum, beitreten!
 >
-> 🎙️ **Lina:** Schau dir das historische Datum Dezember neunzehnhundertzweiundneunzig an! In einer hauchdünnen Abstimmung sagten die Schweizer Stimmberechtigten Nein zum Beitritt zum Europäischen Wirtschaftsraum, kurz E W R. Da ein E U Beitritt politisch nicht mehrheitsfähig war, erfand die Schweiz ihren eigenen Sonderweg: den bilateralen Weg.
+> 🎙️ **Lina:** Ein riesiger Erfolg, für den die Europäische Union zweitausendzwölf sogar den Friedensnobelpreis erhielt! Trotzdem kämpft sie heute mit schweren Krisen: die Euro-Schuldenkrise, Streit um Migration und Rechtsstaatlichkeit, und der Brexit, als Grossbritannien zweitausendzwanzig als erstes Land überhaupt austrat.
 >
-> 🎧 **Alex:** Das sind die Bilateralen eins und zwei, oder? Also maßgeschneiderte Verträge für Zugang zum europäischen Binnenmarkt, Personenfreizügigkeit, Forschung sowie Schengen und Dublin für offene Grenzen und Asylzusammenarbeit.
+> 🎧 **Alex:** Kurz noch fürs Staatskunde-Wissen: Wer hat in der Europäischen Union eigentlich das Sagen? Da blicken viele ja kaum durch!
 >
-> 🎙️ **Lina:** Genau! Und die Schweiz steckt dabei bis heute in einem dauerhaften Spannungsfeld: Wirtschaftlich ist die E U mit Abstand unser wichtigster Handelspartner, aber politisch wollen viele die direkte Demokratie und nationale Souveränität schützen. Deshalb gibt es immer wieder zähe Verhandlungen über institutionelle Regeln und neue Verträge.
+> 🎙️ **Lina:** Merk dir das magische Dreieck: Die Europäische Kommission schlägt neue Gesetze vor und wacht über Verträge. Das direkt gewählte Europäische Parlament und der Ministerrat der nationalen Regierungen beschliessen sie gemeinsam!
 >
-> 🎧 **Alex:** Mega klar erklärt! Jetzt zoomen wir aus Europa raus auf die ganze Welt nach neunzehnhunderteinundneunzig. Damals dachten ja viele, jetzt sei die Sowjetunion weg und die ganze Welt werde friedlich und demokratisch!
+> 🎧 **Alex:** Für die fünf EU-Etappen brauche ich direkt eine Eselsbrücke!
 >
-> 🎙️ **Lina:** Man sprach tatsächlich vom Ende der Geschichte und einer unipolaren Welt, in der die U S A als einzige Supermacht den Ton angaben. Doch diese Illusion zerbrach brutal schnell, und zwar direkt vor unserer Haustür: in den Jugoslawienkriegen von neunzehnhunderteinundneunzig bis neunzehnhundertneunundneunzig.
+> 🎙️ **Lina:** Hier kommt M-R-M-E-O: Montanunion einundfünfzig, Römische Verträge siebenundfünfzig, Maastricht zweiundneunzig, Euro zweitausendzwei, Osterweiterung zweitausendvier! Und jetzt der Pflicht-Schwenk in die Schweiz: Warum ist unsere Schweiz eigentlich kein Mitglied der Europäischen Union?
 >
-> 🎧 **Alex:** Nach dem Ende des Kommunismus brach der Vielvölkerstaat Jugoslawien auseinander, und extremer Nationalismus löste grauenhafte Bürgerkriege aus. Mit ethnischen Säuberungen und dem furchtbaren Massaker von Srebrenica neunzehnhundertfünfundneunzig kehrte der Krieg mitten nach Europa zurück.
+> 🎧 **Alex:** Da spielen vier typische Schweizer Kernwerte zusammen: Erstens unsere direkte Demokratie mit Referendum und Initiative, die durch EU-Recht eingeschränkt würde. Zweitens unser starker Föderalismus, drittens unsere Neutralität, und viertens unsere starke Wirtschaft mit dem stabilen Franken und hohen Löhnen.
 >
-> 🎙️ **Lina:** Und das nächste gewaltige Erdbeben der Weltgeschichte traf die U S A direkt ins Herz: der elfte September zweitausendeins. Terroristen der islamistischen Gruppe Al-Qaida entführten vier Passagierflugzeuge und steuerten sie in die Zwillingstürme des World Trade Center in New York und ins Pentagon.
+> 🎙️ **Lina:** Der historische Wendepunkt war der sechste Dezember neunzehnhundertzweiundneunzig! An diesem Sonntag stimmte die Schweiz über den Beitritt zum Europäischen Wirtschaftsraum ab, dem EWR. Das Resultat war hauchdünn: fünfzig Komma drei Prozent sagten Nein!
 >
-> 🎧 **Alex:** Dieser Tag hat die ganze Weltpolitik verändert! Die U S A riefen den weltweiten Krieg gegen den Terror aus, marschierten in Afghanistan ein und stürzten zweitausenddrei im Irak den Diktator Saddam Hussein, was aber den gesamten Nahen Osten massiv destabilisierte und weltweit scharfe Debatten über Überwachung und Sicherheit auslöste.
+> 🎧 **Alex:** Und dieser Abend machte den berühmten Röstigraben weltberühmt! Die französischsprachige Westschweiz stimmte klar mit Ja, während die Deutschschweiz und das Tessin Nein sagten. Da die Schweiz trotzdem wirtschaftlich Zugang zum riesigen EU-Markt brauchte, erfand sie den Bilateralen Weg!
 >
-> 🎙️ **Lina:** Apropos Naher Osten: Für die Prüfung brauchst du unbedingt die sachlichen Grundlinien des Nahostkonflikts. Im Kern geht es um den historischen Anspruch zweier Völker, Israelis und Palästinenser, auf dasselbe kleine Gebiet.
+> 🎙️ **Lina:** Mit den Bilateralen Verträgen eins von neunzehnhundertneunundneunzig und zwei von zweitausendvier handelte die Schweiz massgeschneiderte Abkommen aus: freier Handel, Forschung, Personenfreizügigkeit sowie das Schengen- und Dublin-Abkommen für offene Grenzen und Asyl.
 >
-> 🎧 **Alex:** Lass mich die wichtigsten Eckpunkte sortieren: neunzehnhundertachtundvierzig wird nach dem Holocaust der Staat Israel gegründet. Für Jüdinnen und Juden ist das ein historischer Schutzraum, für die Palästinenser beginnt damit Flucht und Vertreibung, die sie Nakba, also Katastrophe, nennen.
+> 🎧 **Alex:** Aber Achtung für die Prüfung: Bei den Bilateralen eins gibt es die sogenannte Guillotine-Klausel! Wenn die Schweiz einen einzigen dieser sieben Verträge kündigt, zum Beispiel die Personenfreizügigkeit, fallen automatisch alle sieben Verträge weg!
 >
-> 🎙️ **Lina:** Es folgten mehrere Kriege mit den arabischen Nachbarstaaten, besonders folgenreich war der Sechstagekrieg neunzehnhundertsiebenundsechzig, in dem Israel das Westjordanland, den Gazastreifen und Ostjerusalem besetzte. Trotz Friedenshoffnungen wie den Oslo-Verträgen in den neunziger Jahren blieben zentrale Fragen bis heute ungelöst: die genauen Grenzen, der Status von Jerusalem, die israelische Siedlungspolitik, das Flüchtlingsrecht und die Sicherheit Israels.
+> 🎙️ **Lina:** Und genau deshalb ist das Verhältnis bis heute ein Dauer-Balanceakt: Brüssel wünscht sich einheitliche Regeln und eine dynamische Übernahme von EU-Recht, während die Schweiz um ihre Souveränität und den Lohnschutz ringt.
 >
-> 🎧 **Alex:** Und während der Westen mit diesen Konflikten beschäftigt war, hat sich die Weltordnung still und leise von einer unipolaren zu einer multipolaren Welt verschoben, oder? Vor allem wegen Asien!
+> 🎧 **Alex:** Jetzt zoomen wir raus auf die ganze Welt nach dem Ende des Kalten Krieges neunzehnhunderteinundneunzig! Damals herrschte ja kurz riesige Euphorie, oder?
 >
-> 🎙️ **Lina:** Absolut! Schau auf den rasanten Aufstieg Chinas und Indiens. China öffnete sich wirtschaftlich, wurde erst zur Werkbank der Welt und ist heute eine technologische, wirtschaftliche und militärische Weltmacht, allerdings unter autoritärer Einparteienherrschaft.
+> 🎙️ **Lina:** Total! Der amerikanische Politologe Francis Fukuyama schrieb sogar einen Bestseller namens Das Ende der Geschichte. Seine These: Mit dem Zusammenbruch des Kommunismus hätten westliche Demokratie und Marktwirtschaft endgültig gesiegt, grosse Ideologiekriege seien vorbei!
 >
-> 🎧 **Alex:** Und Indien hat China bei der Bevölkerung sogar überholt, ist die größte Demokratie der Welt und ein riesiger Standort für Software, Dienstleistungen und Industrie. Das globale Machtzentrum wandert also spürbar Richtung Asien!
+> 🎧 **Alex:** Doch ein anderer Politikwissenschaftler, Samuel Huntington, warnte sofort mit seiner Gegenthese vom Kampf der Kulturen: Künftig würden nicht mehr Ideologien, sondern kulturelle und religiöse Identitäten aufeinanderprallen! Und leider zerplatzte die Friedens-Euphorie sofort mitten in Europa.
 >
-> 🎙️ **Lina:** Und das bringt uns direkt zum großen Überbegriff dieses Kapitels: Globalisierung! Stell dir die Weltwirtschaft wie ein gigantisches, weltweit vernetztes Strom- und Datennetz vor. Waren, Kapital, Menschen und Informationen fließen rund um die Uhr über alle Grenzen hinweg.
+> 🎙️ **Lina:** In den neunziger Jahren zerbrach der Vielvölkerstaat Jugoslawien in furchtbaren Bürgerkriegen! Nationalistische Führer heizten den Hass zwischen Serben, Kroaten und Bosniaken an. Es kam zu ethnischen Säuberungen und im Juli neunzehnhundertfünfundneunzig zum Völkermord von Srebrenica mit über achttausend ermordeten muslimischen Männern und Jungen.
 >
-> 🎧 **Alex:** Wie bei jedem komplexen Netzwerk hat das riesige Chancen, aber auch knallharte Risiken! Was muss ich an der Prüfung unbedingt auf beiden Seiten nennen?
+> 🎧 **Alex:** Ein Schock für Europa, das geschworen hatte: Nie wieder Krieg! Und dann kam am elften September zweitausendeins der nächste gigantische Einschnitt der Weltgeschichte, der sich ins kollektive Gedächtnis eingebrannt hat.
 >
-> 🎙️ **Lina:** Auf der Seite der Chancen: starkes Wirtschaftswachstum, günstigere Produkte für Konsumenten, Hunderte Millionen Menschen in Schwellenländern, die aus extremer Armut aufsteigen, und schneller weltweiter Austausch von Wissen und Technologie.
+> 🎙️ **Lina:** Terroristen des islamistischen Netzwerks Al-Qaida entführten vier amerikanische Verkehrsflugzeuge und steuerten zwei davon in die Zwillingstürme des World Trade Center in New York und eines ins Pentagon. Fast dreitausend Menschen starben.
 >
-> 🎧 **Alex:** Und auf der Seite der Risiken: wachsende soziale Ungleichheit, Ausbeutung und miese Arbeitsbedingungen in Billiglohnländern, extreme Abhängigkeit von fragilen Lieferketten, Umweltzerstörung und das Gefühl vieler Menschen, dass lokale Kulturen und Arbeitsplätze unter Druck geraten.
+> 🎧 **Alex:** Die Vereinigten Staaten riefen den weltweiten Krieg gegen den Terror aus! Noch zweitausendeins stürzten sie die Taliban in Afghanistan, und zweitausenddrei marschierten sie ohne Mandat der Vereinten Nationen im Irak ein, unter dem falschen Vorwand, Diktator Saddam Hussein besitze Massenvernichtungswaffen.
 >
-> 🎙️ **Lina:** Wie verwundbar dieses globale Netz sein kann, zeigte die Finanzkrise von zweitausendacht! In den U S A platzte eine riesige Immobilienblase aus faulen Krediten, die Großbank Lehman Brothers ging pleite, und innerhalb von Tagen bebten Banken und Volkswirtschaften rund um den Globus, gefolgt von der schweren Euro-Schuldenkrise.
+> 🎙️ **Lina:** Das Machtvakuum im Irak destabilisierte den gesamten Nahen Osten und begünstigte später sogar die Entstehung der Terrormiliz Islamischer Staat. Und damit sind wir bei einem weiteren Schlüsselthema der Passerelle: den Grundlinien des Nahostkonflikts!
 >
-> 🎧 **Alex:** Da hat man gesehen: Wenn ein einziger Knotenpunkt im globalen Finanznetz ausfällt, reißt es alle anderen mit! Und genauso global ist ja die nächste riesige Herausforderung unserer Zeit: die Klimapolitik.
+> 🎧 **Alex:** Der Nahostkonflikt wirkt oft so komplex, dass man kaum durchblickt. Wie fassen wir seine historischen Wurzeln sachlich und prüfungssicher zusammen?
 >
-> 🎙️ **Lina:** Ganz genau. Der menschengemachte Klimawandel macht an keiner Landesgrenze halt. Ein historischer Meilenstein war das Pariser Klimaabkommen von zweitausendfünfzehn, in dem fast alle Staaten vereinbarten, die Erderwärmung deutlich unter zwei Grad, möglichst auf eineinhalb Grad zu begrenzen.
+> 🎙️ **Lina:** Ganz einfach: Zwei Völker, Juden und palästinensische Araber, erheben historische und nationale Ansprüche auf dasselbe kleine Stück Land. Nach dem Grauen des Holocaust beschlossen die Vereinten Nationen neunzehnhundertsiebenundvierzig einen Teilungsplan für das britische Mandatsgebiet Palästina in einen jüdischen und einen arabischen Staat.
 >
-> 🎧 **Alex:** Aber in der Praxis gibt es diesen riesigen Zielkonflikt: Industrieländer haben historisch am meisten Kohlendioxid ausgestoßen, während Schwellen- und Entwicklungsländer sagen, sie brauchen jetzt auch Wirtschaftswachstum und Energie, um ihren Wohlstand aufzubauen.
+> 🎧 **Alex:** Die jüdische Seite akzeptierte und rief im Mai neunzehnhundertachtundvierzig den Staat Israel aus. Die arabischen Nachbarstaaten lehnten die Teilung ab und griffen sofort an! Israel gewann diesen Unabhängigkeitskrieg, doch für die Palästinenser war es die Nakba, die Katastrophe, mit der Flucht und Vertreibung von rund siebenhunderttausend Menschen.
 >
-> 🎙️ **Lina:** Und zum Schluss noch der dritte Megatrend unserer Gegenwart: die Digitalisierung! Seit den neunziger Jahren haben Internet, Smartphones, soziale Medien und heute Künstliche Intelligenz unseren Alltag, die Wirtschaft und die Politik komplett umgekrempelt.
+> 🎙️ **Lina:** Ein zweites Schlüsseldatum ist der Sechstagekrieg neunzehnhundertsiebenundsechzig! In einem Präventivschlag besiegte Israel Ägypten, Jordanien und Syrien und besetzte das Westjordanland, den Gazastreifen, Ostjerusalem, die Golanhöhen und den Sinai.
 >
-> 🎧 **Alex:** Als Technik-Fan sehe ich natürlich die enormen Chancen für Effizienz, Medizin, Bildung und weltweite Vernetzung. Aber historisch und politisch gesehen bringen Datenschutzprobleme, Fake News, algorithmische Polarisierung und der schnelle Wandel der Arbeitswelt auch echte Gefahren für unsere Demokratien.
+> 🎧 **Alex:** Gab es denn auch echte Friedensversuche? Ja! Neunzehnhundertachtundsiebzig schlossen Israel und Ägypten in Camp David Frieden, und neunzehnhundertdreiundneunzig reichten sich der israelische Premier Jitzchak Rabin und Palästinenserführer Jassir Arafat bei den Oslo-Abkommen die Hand für eine Zweistaatenlösung!
 >
-> 🎙️ **Lina:** Das ist eine erstklassige Analyse! Jetzt noch schnell unser Prüfungsfallen-Alarm für Kapitel neun! Falle eins: Verwechsle niemals die Montanunion von neunzehnhunderteinundfünfzig mit dem Vertrag von Maastricht von neunzehnhundertzweiundneunzig. Erst Maastricht gründet offiziell die E U!
+> 🎙️ **Lina:** Leider scheiterte der Oslo-Prozess: Rabin wurde fünfundneunzig von einem Extremisten ermordet, der Siedlungsbau im Westjordanland wuchs weiter, und die radikal-islamistische Hamas verübte Terroranschläge. Bis heute, besonders seit Oktober zweitausenddreiundzwanzig, bleibt der Konflikt ungelöst.
 >
-> 🎧 **Alex:** Und Falle zwei betrifft sicher die Schweiz: Die Schweiz ist weder Mitglied der E U noch Mitglied des Europäischen Wirtschaftsraums, sondern pflegt den bilateralen Weg!
+> 🎧 **Alex:** Danke für diese superklare, ausgewogene Zusammenfassung! Schauen wir jetzt auf die grosse weltpolitische Verschiebung im einundzwanzigsten Jahrhundert: Nach neunzehnhunderteinundneunzig waren die Vereinigten Staaten kurz die einzige Supermacht, also eine unipolare Welt. Und heute?
 >
-> 🎙️ **Lina:** Volltreffer! Und Falle drei: Wenn in der Prüfung nach Globalisierung oder Digitalisierung gefragt wird, bleib niemals einseitig! Diskutiere immer multiperspektivisch sowohl Chancen als auch Risiken und belege sie mit konkreten Beispielen wie der Finanzkrise zweitausendacht oder dem Aufstieg Asiens. Bereit für das letzte Schnell-Quiz?
+> 🎙️ **Lina:** Heute leben wir in einer multipolaren Welt! Der grösste wirtschaftliche Aufstieg der Menschheitsgeschichte fand in China statt. Ab neunzehnhundertachtundsiebzig öffnete Reformer Deng Xiaoping die chinesische Wirtschaft für den Kapitalismus, behielt aber die strikte kommunistische Einparteiendiktatur bei.
 >
-> 🎧 **Alex:** Aber sowas von bereit! Feuer frei!
+> 🎧 **Alex:** China wurde zur Werkbank der Welt, holte hunderte Millionen Menschen aus extremer Armut und baut heute mit der Neuen Seidenstrasse weltweit Häfen, Strassen und Einfluss aus! Gleichzeitig steigt Indien als grösste Demokratie und inzwischen bevölkerungsreichstes Land der Erde rasant auf.
 >
-> 🎙️ **Lina:** Frage eins: Warum begann die europäische Integration ausgerechnet neunzehnhunderteinundfünfzig mit Kohle und Stahl in der Montanunion? Kurz überlegen...
+> 🎙️ **Lina:** Dazu ein verrückter Fun Fact über Chinas Tempo: Neunzehnhundertachtzig war die Stadt Shenzhen direkt neben Hongkong ein kleines Fischerdorf mit dreissigtausend Menschen. Heute leben dort über siebzehn Millionen Menschen, und Shenzhen ist das Silicon Valley der Hardware!
 >
-> 🎧 **Alex:** Weil Kohle und Stahl die entscheidenden Rohstoffe der Rüstungsindustrie waren! Durch die gemeinsame Kontrolle von Deutschland, Frankreich und ihren Partnern sollte ein neuer Krieg in Europa materiell unmöglich gemacht werden.
+> 🎧 **Alex:** Von dreissigtausend auf siebzehn Millionen in einer einzigen Generation! Kein Wunder, dass die alte westliche Dominanz vorbei ist.
 >
-> 🎙️ **Lina:** Perfekt! Frage zwei: Was genau unterscheidet eine unipolare Weltordnung der neunziger Jahre von der heutigen multipolaren Weltordnung? Kurz überlegen...
+> 🎙️ **Lina:** Und auch Russland meldete sich mit aggressiver Grossmachtpolitik zurück: zweitausendvierzehn annektierte es völkerrechtswidrig die ukrainische Halbinsel Krim, und im Februar zweitausendzweiundzwanzig startete es einen grossen Angriffskrieg gegen die gesamte Ukraine, was die europäische Friedensordnung tief erschütterte.
 >
-> 🎧 **Alex:** Nach dem Zerfall der Sowjetunion neunzehnhunderteinundneunzig waren die U S A vorübergehend die alleinige Supermacht, also unipolar. Heute teilen sich mehrere Machtzentren wie die U S A, China, Indien, Europa und andere Akteure den globalen Einfluss, also multipolar!
+> 🎧 **Alex:** Parallel zu all dieser Geopolitik lief der vielleicht stärkste Motor unserer modernen Welt: die Globalisierung! Aber was machte den Welthandel eigentlich so blitzschnell und billig? Ich habe da einen genialen Technik-Fun-Fact!
 >
-> 🎙️ **Lina:** Auf den Punkt! Und Frage drei: Warum führte eine geplatzte Immobilienblase in den U S A im Jahr zweitausendacht zu einer weltweiten Wirtschaftskrise? Kurz überlegen...
+> 🎙️ **Lina:** Schiess los, ich liebe deine Technik-Fakten!
 >
-> 🎧 **Alex:** Weil die globalisierten Finanzmärkte extrem eng vernetzt waren! Banken weltweit hatten riskante amerikanische Immobilienkredite gekauft, sodass die Pleite von Lehman Brothers sofort eine globale Kettenreaktion auslöste!
+> 🎧 **Alex:** Der genormte Schiffscontainer aus Stahl! Vor neunzehnhundertsechsundfünfzig luden Hafenarbeiter wochenlang Kisten per Hand um. Als Malcom McLean den Standard-Container erfand, der nahtlos vom Schiff auf Lastwagen und Bahn passt, sanken die Transportkosten um über neunzig Prozent!
 >
-> 🎙️ **Lina:** Drei von drei, Alex, du hast die gesamte moderne Geschichte gemeistert! Fassen wir das Finale zusammen: Europa wuchs von der Montanunion über die Römischen Verträge und Maastricht bis zur E U mit Euro und Osterweiterung zusammen, während die Schweiz ihren bilateralen Sonderweg geht. Weltweit entwickelte sich die Ordnung nach neunzehnhunderteinundneunzig über Jugoslawien, den elften September, den Nahostkonflikt und den Aufstieg Chinas und Indiens zu einer multipolaren Welt, geprägt von Globalisierung, Finanzkrisen, Klimapolitik und Digitalisierung.
+> 🎙️ **Lina:** Verrückt, oder? Ein Stahlkasten und dazu das Internet ab den neunziger Jahren haben den ganzen Planeten zu einem einzigen globalen Marktplatz vernetzt! Für die Prüfung musst du Chancen und Risiken der Globalisierung sauber abwägen können.
 >
-> 🎧 **Alex:** Wahnsinn, wie jetzt plötzlich alle neun Kapitel Geschichte wie ein großes, zusammenhängendes Bild im Kopf liegen! Danke Lina, und euch allen viel Erfolg beim Lernen für die Passerelle!
+> 🎧 **Alex:** Chancen: günstiger Wohlstand, technologischer Fortschritt, kultureller Austausch und Millionen Menschen in Asien, die der Armut entkommen sind. Risiken: wachsende Ungleichheit, Ausbeutung von Billiglohnarbeitern, enorme Umweltbelastung und riskante Abhängigkeit von globalen Lieferketten, wie wir bei der Corona-Pandemie sahen!
 >
-> 🎙️ **Lina:** Ihr packt das! Bis zum nächsten Mal bei Passerelle auf die Ohren!
+> 🎙️ **Lina:** Wie zerbrechlich dieses globale Netz ist, zeigte auch die Weltfinanzkrise zweitausendacht! Als in den Vereinigten Staaten eine riesige Immobilienblase platzte und die Grossbank Lehman Brothers pleiteging, schwappte die Schockwelle binnen Stunden um den Globus.
+>
+> 🎧 **Alex:** Sogar unsere Schweizer Grossbank UBS musste damals mit Milliarden vom Staat und der Nationalbank gerettet werden, weil sie zu gross zum Scheitern war! Das Prinzip nennt man Too big to fail.
+>
+> 🎙️ **Lina:** Und zum Schluss noch die zwei gewaltigsten Zukunftsthemen unserer Gegenwart: die Klimakrise und die Revolution durch Künstliche Intelligenz! Im Pariser Klimaabkommen von zweitausendfünfzehn einigte sich erstmals fast die gesamte Welt darauf, die Erderwärmung deutlich unter zwei Grad, möglichst auf eineinhalb Grad zu begrenzen.
+>
+> 🎧 **Alex:** Doch der historische Zielkonflikt ist enorm: Alte Industrieländer haben jahrhundertelang Kohle und Öl verbrannt, während Schwellenländer wie Indien oder China jetzt ebenfalls Wohlstand wollen. Und genau während wir darüber streiten, zündet die Künstliche Intelligenz den nächsten Turbo!
+>
+> 🎙️ **Lina:** Von Smartphones und sozialen Medien, die zwar Menschen vernetzen, aber durch Algorithmen und Desinformation auch Demokratien polarisieren, bis hin zu Künstlicher Intelligenz, die Arbeit, Medizin und Bildung umkrempelt: Wir erleben Geschichte gerade live im Zeitraffer!
+>
+> 🎧 **Alex:** Krass ist auch der Vergleich zur Vergangenheit: Die Dampfmaschine brauchte Jahrzehnte, um die ganze Welt zu verändern. Eine neue KI-Generation schafft heute in wenigen Monaten, wofür frühere Epochen ganze Generationen brauchten!
+>
+> 🎙️ **Lina:** Genau deshalb ist Geschichte lernen so wertvoll: Nur wer versteht, wie Gesellschaften frühere Umbrüche wie Industrialisierung oder Propaganda bewältigt haben, kann die Gegenwart kritisch einordnen!
+>
+> 🎧 **Alex:** Lass uns noch eine knackige Eselsbrücke für die vier grossen Zäsuren nach neunzehnhunderteinundneunzig bauen!
+>
+> 🎙️ **Lina:** Merk dir J-E-F-K: Jugoslawien in den Neunzigern bringt Krieg nach Europa zurück, Elfter September zweitausendeins startet den Krieg gegen den Terror, Finanzkrise zweitausendacht erschüttert die Weltwirtschaft, und Klimavertrag zweitausendfünfzehn plus KI prägen das neue Zeitalter!
+>
+> 🎧 **Alex:** J-E-F-K, super einfach zu merken! Und für das Verhältnis Schweiz und Europa merk dir: Zweiundneunzig EWR-Nein, danach Bilaterale mit Guillotine-Klausel!
+>
+> 🎙️ **Lina:** Jetzt schrillt zum letzten Mal unser Prüfungsfallen-Alarm! Falle eins: Verwechsle nicht den Europarat mit der Europäischen Union! Der Europarat wurde schon neunzehnhundertneunundvierzig für Menschenrechte gegründet, dort ist die Schweiz seit dreiundsechzig Mitglied. In der Europäischen Union ist die Schweiz hingegen nicht!
+>
+> 🎧 **Alex:** Falle zwei: Schreib im Aufsatz niemals, Globalisierung sei erst mit dem Internet erfunden worden! Historiker sprechen schon bei der Seidenstrasse oder im neunzehnten Jahrhundert mit Dampfschiff und Telegraf von früher Globalisierung, aber seit den neunziger Jahren erreichte sie eine völlig neue Geschwindigkeit und Tiefe.
+>
+> 🎙️ **Lina:** Und Falle drei beim Nahostkonflikt: Bleibe an der Prüfung streng sachlich und multiperspektivisch! Zeige immer beide historischen Erzählungen, also das Sicherheits- und Schutzbedürfnis Israels nach dem Holocaust ebenso wie das Recht auf Selbstbestimmung und die Fluchterfahrung der Palästinenser.
+>
+> 🎧 **Alex:** Absolut professionell! Dann her mit unserem finalen Vier-Fragen-Schnell-Quiz zu Kapitel neun!
+>
+> 🎙️ **Lina:** Frage eins: Was war die geniale Grundidee hinter der Montanunion von neunzehnhunderteinundfünfzig? Kurz überlegen.
+>
+> 🎧 **Alex:** Die kriegswichtigen Rohstoffe Kohle und Stahl unter gemeinsame europäische Kontrolle zu stellen, damit ein neuer Krieg zwischen Deutschland und Frankreich materiell unmöglich wird!
+>
+> 🎙️ **Lina:** Perfekt! Frage zwei: Was bedeutet die Guillotine-Klausel in den Bilateralen Verträgen eins zwischen der Schweiz und der Europäischen Union? Kurz überlegen.
+>
+> 🎧 **Alex:** Sie besagt, dass alle sieben Verträge rechtlich miteinander verknüpft sind: Kündigt eine Seite einen einzigen Vertrag, etwa die Personenfreizügigkeit, fallen automatisch alle sieben Verträge dahin!
+>
+> 🎙️ **Lina:** Sitzt! Frage drei: Welche zwei berühmten Thesen prägten in den neunziger Jahren die Debatte über die Weltordnung nach dem Kalten Krieg? Kurz überlegen.
+>
+> 🎧 **Alex:** Francis Fukuyamas optimistische These vom Ende der Geschichte durch den Sieg der Demokratie, und Samuel Huntingtons pessimistische Gegenthese vom Kampf der Kulturen!
+>
+> 🎙️ **Lina:** Volltreffer! Letzte Frage, Nummer vier: Welcher Konflikt im Nahen Osten führte neunzehnhundertsiebenundsechzig zur israelischen Besetzung von Westjordanland, Gazastreifen, Ostjerusalem, Golanhöhen und Sinai? Kurz überlegen.
+>
+> 🎧 **Alex:** Der Sechstagekrieg im Juni neunzehnhundertsiebenundsechzig!
+>
+> 🎙️ **Lina:** Vier von vier, du hast Geschichte komplett gerockt! Hier unser Drei-Sätze-Takeaway: Über Montanunion, Römische Verträge und Maastricht wuchs Europa zu einem einzigartigen Friedensprojekt zusammen, mit dem die Schweiz seit dem EWR-Nein neunzehnhundertzweiundneunzig über den anspruchsvollen Bilateralen Weg verbunden ist.
+>
+> 🎧 **Alex:** Nach dem Kalten Krieg entstand durch Jugoslawien, den elften September, Nahost sowie China und Indien eine multipolare Ordnung. Gleichzeitig zwingen Globalisierung, Finanzkrisen, Klimawandel und Künstliche Intelligenz die Welt, aus der Geschichte globale Lösungen zu entwickeln!
 >
 
 ---

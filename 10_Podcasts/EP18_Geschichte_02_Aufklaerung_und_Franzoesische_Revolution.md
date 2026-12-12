@@ -9,10 +9,10 @@ status: "offen"
 
 # 🎧 EP18: Kapitel 2: Aufklärung, Französische Revolution & Wiener Kongress
 
-> [!abstract] Geschichte-Kapitel-Podcast (Lokal generiert mit Piper Neural TTS)
+> [!abstract] Geschichte-Kapitel-Podcast (OverSimplified / Science-of-Everything Edition – Lokal generiert mit Chatterbox Multilingual AI)
 > - **Fach:** Geschichte (Dedizierte Kapitel-Folge!)
 > - **Hosts:** Lina (Passerelle-Coachin) & Alex (GIBB-TALS-Absolvent)
-> - **Länge:** ca. 10 Minuten (54 Dialog-Wechsel, 1474 Wörter)
+> - **Länge:** ca. 14 Minuten (68 Dialog-Wechsel, 2035 Wörter)
 > - **Zugehöriges Kapitel:** [[02_Aufklaerung_und_Franzoesische_Revolution]]
 
 ## ▶️ Jetzt anhören
@@ -21,113 +21,141 @@ status: "offen"
 ---
 
 > [!note]- Vollständiges Transkript zum Mitlesen & Nachschlagen
-> 🎙️ **Lina:** Willkommen zurück zu Passerelle auf die Ohren! Stell dir vor, Alex, wir schreiben den vierzehnten Juli siebzehnhundertneunundachtzig in Paris. Die Luft riecht nach Schwarzpulver und Rauch, tausende wütende, hungrige Menschen drängen mit Musketen und Piken auf eine düstere Steinfestung zu, die Bastille!
+> 🎙️ **Lina:** Alex, stell dir das prunkvollste Schloss der Weltgeschichte vor: Versailles unter König Ludwig dem Vierzehnten. Zweitausenddreihundert Zimmer, goldene Wände, riesige Spiegel, funkelnde Kronleuchter und tausende herausgeputzte Adelige.
 >
-> 🎧 **Alex:** Gänsehaut pur! Der Sturm auf die Bastille ist wahrscheinlich das berühmteste Bild der modernen Geschichte. Aber mal ehrlich, ein riesiges Königreich explodiert ja nicht einfach über Nacht. Was war da vorher los?
+> 🎧 **Alex:** Klingt nach absolutem Luxus! Aber ich kenne deinen Blick: Da kommt jetzt ein richtig ekliger Fun Fact.
 >
-> 🎙️ **Lina:** Um diese Explosion zu verstehen, müssen wir zuerst nach Versailles schauen, ins Zeitalter des Absolutismus. An der Spitze steht Ludwig der Vierzehnte, der berühmte Sonnenkönig, dem man den Satz zuschreibt: Der Staat bin ich.
+> 🎙️ **Lina:** Oh ja! Dieses gigantische Prunkschloss hatte so gut wie keine echten Toiletten! Die feinen Herzöge und Gräfinnen erleichterten sich hinter schweren Vorhängen, in Treppenhäusern oder auf Nachttöpfen und kippten literweise Parfüm über sich, um den Gestank zu überdecken!
 >
-> 🎧 **Alex:** Also totale Alleinherrschaft. Ein einziger Mann macht die Gesetze, führt sie aus und spricht Recht?
+> 🎧 **Alex:** Aussen pures Gold, innen stinkendes Chaos! Eigentlich die perfekte Metapher für den gesamten Absolutismus.
 >
-> 🎙️ **Lina:** Genau das! Ludwig berief sich auf das Gottesgnadentum, hielt sich ein mächtiges stehendes Heer, lenkte die Wirtschaft über den Merkantilismus und zähmte den Adel mit endlosem Luxus am Hof von Versailles. Und das ganze Land ruhte auf der strengen Ständegesellschaft, dem Ancien Régime.
+> 🎙️ **Lina:** Volltreffer! Willkommen zu Episode achtzehn, Geschichte Kapitel zwei: Absolutismus, Aufklärung, Französische Revolution, Napoleon und der Wiener Kongress. Schnall dich an, heute rollen Köpfe!
 >
-> 🎧 **Alex:** Die drei Stände, richtig? Wer war da noch mal in welchem Stockwerk?
+> 🎧 **Alex:** Starten wir beim Sonnenkönig Ludwig dem Vierzehnten. Sein berühmter Spruch lautet ja: Der Staat bin ich! Wie genau hat er diese totale Macht abgesichert?
 >
-> 🎙️ **Lina:** Ganz oben der erste Stand, das war der Klerus, also die Geistlichkeit. Darunter der zweite Stand, der Adel. Zusammen machten diese beiden Stände nur etwa zwei Prozent der Bevölkerung aus, besassen riesige Ländereien und zahlten fast keine Steuern!
+> 🎙️ **Lina:** Mit Gottesgnadentum und fünf knallharten Machtsäulen: Erstens ein stehendes Heer, zweitens loyale Beamte, drittens eine kontrollierte Staatskirche, viertens der Merkantilismus als staatlich gelenkte Wirtschaftspolitik nach Finanzminister Colbert, und fünftens der Hof in Versailles als goldener Käfig für den Adel!
 >
-> 🎧 **Alex:** Und die restlichen achtundneunzig Prozent waren der dritte Stand? Also vom reichen Kaufmann über den Handwerker bis zur bettelarmen Bäuerin?
+> 🎧 **Alex:** Genial fies: Statt dass die Adeligen auf ihren Burgen gegen den König rebellieren, prügeln sie sich in Versailles darum, wer ihm morgens das Hemd reichen darf! Und wer bezahlt diese ganze Dauerparty?
 >
-> 🎙️ **Lina:** Exakt! Achtundneunzig Prozent der Menschen schufteten, zahlten fast alle Steuern und hatten politisch rein gar nichts zu melden.
+> 🎙️ **Lina:** Natürlich der dritte Stand! Die französische Ständegesellschaft, das Ancien Régime, war extrem ungerecht: Der erste Stand war der Klerus mit einem halben Prozent, der zweite Stand der Adel mit eineinhalb Prozent. Beide besassen das meiste Land und zahlten fast keine Steuern.
 >
-> 🎧 **Alex:** Das ist ja wie ein völlig fehlkonfiguriertes Netzwerk! Zwei Prozent der Nutzer haben uneingeschränkte Admin-Rechte, und achtundneunzig Prozent tragen die gesamte Rechenlast und zahlen die Stromrechnung. Dass das irgendwann abstürzt, ist vorprogrammiert.
+> 🎧 **Alex:** Und die restlichen achtundneunzig Prozent der Bevölkerung, also Bauern, Handwerker und reiche Bürger, bildeten den dritten Stand, schufteten für alle Steuern und hatten null politische Mitsprache!
 >
-> 🎙️ **Lina:** Und der geistige Sprengstoff, der dieses System zum Einsturz brachte, war die Aufklärung! Im achtzehnten Jahrhundert wagten es mutige Denker plötzlich, Tradition, Kirche und Königsmacht mit der menschlichen Vernunft zu hinterfragen.
+> 🎙️ **Lina:** Genau in dieses Pulverfass werfen im achtzehnten Jahrhundert die Philosophen der Aufklärung ihre brennenden Streichhölzer! Sie fordern Vernunft statt blindem Gehorsam. Wer sind die fünf grossen Namen für die Passerelle?
 >
-> 🎧 **Alex:** Da kommen die berühmten Philosophen ins Spiel, die garantiert in der Prüfung abgefragt werden. Lass uns die fünf grossen Namen sauber sortieren!
+> 🎧 **Alex:** Erstens der Engländer John Locke: Er sagt, jeder Mensch habe angeborene Naturrechte auf Leben, Freiheit und Eigentum. Bricht der Herrscher den Gesellschaftsvertrag, hat das Volk ein Widerstandsrecht!
 >
-> 🎙️ **Lina:** Starten wir mit dem Motto der ganzen Epoche, formuliert von Immanuel Kant: Habe Mut, dich deines eigenen Verstandes zu bedienen! Aufklärung ist der Ausgang des Menschen aus seiner selbstverschuldeten Unmündigkeit.
+> 🎙️ **Lina:** Zweitens der Franzose Montesquieu, der Architekt der Gewaltenteilung! Er trennt den Staat in drei Gewalten: die Legislative macht die Gesetze, die Exekutive führt sie aus, und die Judikative spricht Recht. Damit Macht die Macht bremst!
 >
-> 🎧 **Alex:** Selbst denken statt blind gehorchen. Und wer brachte die politischen Baupläne für einen neuen Staat?
+> 🎧 **Alex:** Drittens der Genfer Jean-Jacques Rousseau mit der Idee der Volkssouveränität: Nicht der König, sondern der Gemeinwille des Volkes ist der wahre Souverän! Viertens Voltaire als scharfzüngiger Kämpfer für Meinungsfreiheit und gegen kirchliche Intoleranz.
 >
-> 🎙️ **Lina:** Da hast du erstens John Locke. Er sagte, jeder Mensch besitzt von Geburt an unveräusserliche Naturrechte, nämlich Leben, Freiheit und Eigentum. Bricht der Herrscher diese Rechte, darf das Volk Widerstand leisten.
+> 🎙️ **Lina:** Und fünftens Immanuel Kant mit seinem legendären Leitspruch: Habe Mut, dich deines eigenen Verstandes zu bedienen! Eselsbrücke für die drei grossen Staatstheoretiker: Locke bringt Menschenrechte, Montesquieu teilt die Macht, Rousseau gibt sie dem Volk!
 >
-> 🎧 **Alex:** Und zweitens Montesquieu! Den kenne ich noch gut, Gewaltenteilung!
+> 🎧 **Alex:** Und wo wurden diese Ideen zum allerersten Mal in die Realität umgesetzt? Nicht in Europa, sondern über dem Atlantik in der Amerikanischen Revolution!
 >
-> 🎙️ **Lina:** Genau! Montesquieu forderte die Aufteilung der Macht auf drei unabhängige Gewalten: die Legislative macht die Gesetze, die Exekutive führt sie aus, und die Judikative spricht Recht. So kontrollieren sie sich gegenseitig und verhindern Tyrannei.
+> 🎙️ **Lina:** Exakt! Die dreizehn britischen Kolonien in Nordamerika rebellierten gegen hohe Steuern ohne Mitsprache im Londoner Parlament. Nach der Boston Tea Party erklärten sie am vierten Juli siebzehnhundertsechsundsiebzig ihre Unabhängigkeit und schrieben elf Jahre später eine Verfassung mit strenger Gewaltenteilung.
 >
-> 🎧 **Alex:** Redundanz und gegenseitige Kontrolle, wie bei sicherheitskritischen Systemen in der Technik! Und wer fehlt noch? Rousseau und Voltaire!
+> 🎧 **Alex:** Jetzt kommt ein göttlicher Fun Fact der Weltgeschichte: Frankreichs König Ludwig der Sechzehnte schickte riesige Summen Geld und Soldaten nach Amerika, um seinen Erzfeind Grossbritannien zu ärgern, und ruinierte damit genau seine eigene Staatskasse!
 >
-> 🎙️ **Lina:** Jean-Jacques Rousseau entwarf den Gesellschaftsvertrag und die Idee der Volkssouveränität. Die Macht im Staat gehört nicht dem König, sondern dem gesamten Volk! Und Voltaire kämpfte mit messerscharfem Spott für Meinungsfreiheit, religiöse Toleranz und gegen kirchlichen Fanatismus.
+> 🎙️ **Lina:** Pures Eigentor! Im Jahr siebzehnhundertneunundachtzig ist Frankreich komplett bankrott. Dazu kommen schreckliche Missernten und ein klirrend kalter Winter. Ein einfacher Arbeiter muss plötzlich bis zu achtzig Prozent seines Lohns nur für Brot ausgeben!
 >
-> 🎧 **Alex:** Hammer! Da bastle ich mir direkt eine Eselsbrücke für alle fünf: Locke liefert Naturrechte, Montesquieu macht drei Gewalten, Rousseau ruft nach dem Volk, Voltaire verteidigt Toleranz, und Kant klopft an den Verstand.
+> 🎧 **Alex:** In seiner Verzweiflung beruft Ludwig der Sechzehnte im Mai siebzehnhundertneunundachtzig zum ersten Mal seit hundertfünfundsiebzig Jahren die Generalstände ein, um neue Steuern durchzubringen. Und da knallt es sofort!
 >
-> 🎙️ **Lina:** Sensationell! Und diese Ideen blieben nicht lange nur auf Papier. Der erste grosse Praxistest fand nämlich gar nicht in Europa statt, sondern jenseits des Atlantiks, in den amerikanischen Kolonien!
+> 🎙️ **Lina:** Genau! Der erste und zweite Stand wollen nach Ständen abstimmen, dann überstimmen sie den dritten Stand immer mit zwei zu eins. Der dritte Stand fordert Abstimmung nach Köpfen, wird aus dem Sitzungssaal ausgesperrt und bricht kurzerhand in ein benachbartes Indoor-Ballspielhaus ein!
 >
-> 🎧 **Alex:** Die Amerikanische Revolution von siebzehnhundertsechsundsiebzig! Die Kolonisten wehrten sich gegen die britischen Steuern, weil sie im Londoner Parlament gar nicht vertreten waren.
+> 🎧 **Alex:** Dort leisten sie im Juni den legendären Ballhausschwur: Sie erklären sich zur Nationalversammlung und schwören, erst auseinanderzugehen, wenn Frankreich eine echte Verfassung hat! Und einen Monat später explodiert Paris.
 >
-> 🎙️ **Lina:** Genau, keine Besteuerung ohne Vertretung! In der Unabhängigkeitserklärung von siebzehnhundertsechsundsiebzig wurden Menschenrechte und Volkssouveränität erstmals politisch umgesetzt, und kurz darauf entstand die erste moderne Verfassung mit Gewaltenteilung. Und weisst du, wie das direkt nach Frankreich zurückschwappte?
+> 🎙️ **Lina:** Am vierzehnten Juli siebzehnhundertneunundachtzig stürmt das wütende Volk die Bastille, das verhasste Staatsgefängnis! Fun Fact: Als die Revolutionäre die Zellen aufbrachen, fanden sie dort ganze sieben Gefangene: vier Geldfälscher, zwei Geisteskranke und einen adeligen Lebemann!
 >
-> 🎧 **Alex:** Frankreich hat die Amerikaner gegen den Erzfeind Grossbritannien mit Geld und Truppen unterstützt, richtig?
+> 🎧 **Alex:** Nur sieben Gefangene?! Aber den Bürgern ging es vor allem um das eingelagerte Schiesspulver und darum, das mächtigste Symbol der königlichen Willkür Stein für Stein niederzureissen!
 >
-> 🎙️ **Lina:** Bingo! Und dadurch war die französische Staatskasse endgültig pleite. Jetzt kommen alle Ursachen für siebzehnhundertneunundachtzig zusammen: eine gigantische Finanzkrise, katastrophale Missernten mit explodierenden Brotpreisen, die verhasste Ständeordnung und die Ideen der Aufklärung.
+> 🎙️ **Lina:** Genau! Damit sind wir mitten in Phase eins der Revolution, von siebzehnhundertneunundachtzig bis siebzehnhundertzweiundneunzig. Im August schafft die Nationalversammlung alle Feudalrechte ab und verkündet die weltberühmte Erklärung der Menschen- und Bürgerrechte: Freiheit, Gleichheit, Eigentum und Volkssouveränität!
 >
-> 🎧 **Alex:** Also muss der damalige König, jetzt Achtung, Ludwig der Sechzehnte, zähneknirschend die Generalstände einberufen, um neue Steuern zu beschliessen.
+> 🎧 **Alex:** Ein riesiger Meilenstein! Aber ein wichtiger Haken für die Prüfung: Diese Rechte galten damals nur für Männer! Als die mutige Schriftstellerin Olympe de Gouges zwei Jahre später die Erklärung der Rechte der Frau veröffentlichte, landete sie später selbst unter der Guillotine.
 >
-> 🎙️ **Lina:** Sehr gut aufgepasst, Ludwig der Sechzehnte! Und bei den Generalständen knallt es sofort. Der erste und der zweite Stand wollen nach Ständen abstimmen, dann steht es immer zwei zu eins gegen den dritten Stand. Der dritte Stand fordert die Abstimmung nach Köpfen, erklärt sich kurzerhand selbst zur Nationalversammlung und schwört im Ballhaus, nicht auseinanderzugehen, bis Frankreich eine Verfassung hat.
+> 🎙️ **Lina:** Und trotzdem spielten Frauen in der Revolution eine gewaltige Rolle! Im Oktober siebzehnhundertneunundachtzig marschierten tausende wütende Pariser Marktfrauen mit Piken und Kanonen im strömenden Regen nach Versailles, weil es in Paris kein Brot gab!
 >
-> 🎧 **Alex:** Und kurz darauf stürmt das Volk in Paris die Bastille, weil Gerüchte umgehen, der König schicke Truppen! Damit starten die berühmten drei Phasen der Französischen Revolution. Hilf mir, die sauber im Kopf zu trennen!
+> 🎧 **Alex:** Legendär! Sie stürmten das Schloss und zwangen die königliche Familie, sofort nach Paris umzuziehen! Die Menge jubelte, sie bringe den Bäcker, die Bäckerin und den kleinen Bäckerjungen in die Hauptstadt.
 >
-> 🎙️ **Lina:** Merk dir die Abkürzung K, J, D. Phase eins, von siebzehnhundertneunundachtzig bis siebzehnhunderteinundneunzig, ist die Konstitutionelle Monarchie. Die Nationalversammlung schafft die Feudalrechte ab, verkündet die Erklärung der Menschen- und Bürgerrechte und gibt Frankreich eine Verfassung. Der König bleibt im Amt, muss sich aber an Gesetze halten.
+> 🎙️ **Lina:** Wichtiger Punkt! Siebzehnhunderteinundneunzig tritt die erste Verfassung in Kraft: Frankreich wird eine konstitutionelle Monarchie, der König teilt sich die Macht mit einem Parlament, gewählt nach Zensuswahlrecht für wohlhabende Männer. Eigentlich könnte die Revolution hier enden.
 >
-> 🎧 **Alex:** Das klingt eigentlich nach einem ziemlich vernünftigen Kompromiss. Warum ist die Revolution dann so brutal gekippt?
+> 🎧 **Alex:** Tut sie aber nicht! Denn König Ludwig der Sechzehnte versucht verkleidet ins Ausland zu fliehen, wird in Varennes erwischt und zurückgebracht. Das Vertrauen in den König ist ab diesem Moment restlos zerstört!
 >
-> 🎙️ **Lina:** Weil König Ludwig der Sechzehnte versuchte, ins Ausland zu fliehen, und Nachbarstaaten wie Österreich und Preussen Frankreich den Krieg erklärten, um die Monarchie zu retten! Die Angst vor Verrat liess alles eskalieren. Damit beginnt Phase zwei, von siebzehnhundertzweiundneunzig bis siebzehnhundertvierundneunzig, die radikale Republik und der Jakobinerterror.
+> 🎙️ **Lina:** Und jetzt kippt alles in Phase zwei: die Radikalisierung und der Jakobiner-Terror von siebzehnhundertzweiundneunzig bis siebzehnhundertvierundneunzig! Österreich und Preussen greifen ein, um die Monarchie zu retten, es bricht Krieg aus, die Revolutionäre stürmen das Schloss und rufen die Republik aus.
 >
-> 🎧 **Alex:** Die Zeit von Maximilien de Robespierre und der Guillotine!
+> 🎧 **Alex:** Im Januar siebzehnhundertdreiundneunzig wird Ludwig der Sechzehnte wegen Hochverrats verurteilt und auf der Guillotine hingerichtet! Ein König wird von seinem eigenen Volk geköpft, ganz Europa steht unter Schock.
 >
-> 🎙️ **Lina:** Genau! Die Monarchie wird abgeschafft, Ludwig der Sechzehnte wird hingerichtet. Robespierre und sein Wohlfahrtsausschuss errichten eine Schreckensherrschaft. Jeder, der auch nur verdächtigt wird, gegen die Revolution zu sein, landet unter dem Fallbeil. Zehntausende sterben, bis schliesslich alle Angst vor Robespierre haben und er selbst geköpft wird.
+> 🎙️ **Lina:** Innen herrschen Hunger und Aufstände, aussen droht die Niederlage. Jetzt übernimmt der eiskalte Jakobiner Maximilien de Robespierre im Wohlfahrtsausschuss die Macht und entfesselt die Schreckensherrschaft, genannt La Terreur!
 >
-> 🎧 **Alex:** Die Revolution frisst ihre eigenen Kinder. Und was kommt nach diesem Albtraum in Phase drei?
+> 🎧 **Alex:** Wer auch nur verdächtigt wird, nicht enthusiastisch genug für die Revolution zu sein, landet vor dem Tribunal und unter dem Fallbeil! Rund siebzehntausend Menschen werden offiziell hingerichtet, darunter sogar frühere Mitstreiter wie Danton.
 >
-> 🎙️ **Lina:** Phase drei, von siebzehnhundertfünfundneunzig bis siebzehnhundertneunundneunzig, ist das Direktorium. Eine gemässigte Regierung des reichen Bürgertums übernimmt, aber sie ist korrupt, schwach und zerstritten. Die Menschen sind erschöpft von Chaos und Gewalt und sehnen sich nur noch nach Ordnung.
+> 🎙️ **Lina:** Fun Fact dazu: Die Revolutionäre schafften sogar den christlichen Kalender ab, führten eine Zehn-Tage-Woche ein und nannten den Juli Hitzemonat Thermidor! Und genau im Thermidor siebzehnhundertvierundneunzig bekamen die Abgeordneten solche Angst vor Robespierres nächster Todesliste, dass sie ihn selbst guillotinierten!
 >
-> 🎧 **Alex:** Die perfekte Bühne für einen brillanten, ehrgeizigen General namens Napoleon Bonaparte!
+> 🎧 **Alex:** Die Revolution frisst ihre eigenen Kinder! Damit endet der Terror, und es folgt Phase drei: das schwache, korrupte Direktorium von siebzehnhundertfünfundneunzig bis siebzehnhundertneunundneunzig. Frankreich sehnt sich verzweifelt nach Ruhe und Ordnung.
 >
-> 🎙️ **Lina:** Ganz genau! Siebzehnhundertneunundneunzig putscht sich Napoleon an die Macht, und achtzehnhundertvier krönt er sich sogar selbst zum Kaiser. Er beendet zwar die Demokratie, aber er rettet zentrale Errungenschaften der Revolution in seinem berühmten Gesetzbuch, dem Code Civil.
+> 🎙️ **Lina:** Und genau diese Sehnsucht nutzt ein brillanter, extrem ehrgeiziger junger Artilleriegeneral aus Korsika: Napoleon Bonaparte! Im November siebzehnhundertneunundneunzig putscht er sich an die Macht und krönt sich achtzehnhundertvier im Beisein des Papstes einfach selbst zum Kaiser der Franzosen.
 >
-> 🎧 **Alex:** Was stand da Wichtiges drin? Gleichheit vor dem Gesetz und Ende der Adelsprivilegien, oder?
+> 🎧 **Alex:** Moment mal: Erst kämpft Frankreich zehn Jahre lang gegen einen absolutistischen König, und am Ende haben sie plötzlich einen noch mächtigeren Kaiser? Hat Napoleon die Revolution verraten oder gerettet?
 >
-> 🎙️ **Lina:** Ja, Gleichheit aller männlichen Bürger vor dem Gesetz, Schutz des Eigentums, Religionsfreiheit und Trennung von Staat und Kirche. Frauen blieben darin leider rechtlich klar benachteiligt. Und durch Napoleons Eroberungszüge wurden diese modernen Ideen in ganz Europa verbreitet, auch in der Schweiz!
+> 🎙️ **Lina:** Eine klassische Passerelle-Erörterungsfrage! Die Antwort lautet: Beides! Politisch zerstörte er Freiheit und Pressefreiheit als Militärdiktator. Aber gesellschaftlich sicherte er die wichtigsten Errungenschaften der Revolution im berühmten Code Civil von achtzehnhundertvier!
 >
-> 🎧 **Alex:** Aber irgendwann überzieht Napoleon den Bogen, Russlandfeldzug, Völkerschlacht bei Leipzig, endgültige Niederlage bei Waterloo. Und dann setzen sich die siegreichen Monarchen achtzehnhundertfünfzehn am Wiener Kongress an einen Tisch, um die Uhr zurückzudrehen!
+> 🎧 **Alex:** Der Code Civil brachte Rechtsgleichheit aller Männer vor dem Gesetz, Abschaffung der Leibeigenschaft, Gewerbefreiheit und die Zivilehe! Und durch Napoleons Eroberungen verbreiteten sich diese modernen Gesetze in ganz Europa.
 >
-> 🎙️ **Lina:** Wunderbar auf den Punkt gebracht! Unter der Regie des österreichischen Fürsten Metternich gelten in Wien drei eiserne Prinzipien: Restauration, also die Wiederherstellung der alten vorrevolutionären Ordnung, Legitimität, also die Rückkehr der angestammten Herrscherfamilien, und das Gleichgewicht der Mächte, damit nie wieder ein Land ganz Europa dominiert.
+> 🎙️ **Lina:** Auch direkt bei uns in der Schweiz! Siebzehnhundertachtundneunzig marschierten französische Truppen ein und errichteten die Helvetische Republik als zentralistischen Einheitsstaat. Doch die Kantone hassten diese Bevormundung und stritten sich blutig.
 >
-> 🎧 **Alex:** Und für die Schweiz war der Wiener Kongress ja auch ein absoluter Meilenstein! Da wurde doch unsere immerwährende bewaffnete Neutralität international anerkannt!
+> 🎧 **Alex:** Da schritt Napoleon achtzehnhundertdrei mit der Mediationsakte als Vermittler ein! Er gab der Schweiz ihren Föderalismus zurück und machte aus ehemaligen Untertanengebieten gleichberechtigte neue Kantone wie Aargau, Thurgau, Sankt Gallen, Waadt und Tessin.
 >
-> 🎙️ **Lina:** Exakt, achtzehnhundertfünfzehn! Das lieben die Prüfer in der Schweiz natürlich besonders. Jetzt werfen wir den Prüfungsfallen-Alarm an!
+> 🎙️ **Lina:** Übrigens noch ein genialer Mythos-Check zu Napoleon: War er wirklich so winzig klein, wie ihn jede Karikatur zeigt? Nein! Mit rund einem Meter siebzig war er damals völlig durchschnittlich gross.
 >
-> 🎧 **Alex:** Wo stolpern die Leute in diesem Kapitel am häufigsten?
+> 🎧 **Alex:** Echt jetzt?! Woher kommt dann der ganze Zwergen-Spott? Lass mich raten: Britische Kriegspropaganda, plus die Verwirrung zwischen dem längeren französischen Zoll und dem kürzeren englischen Zoll!
 >
-> 🎙️ **Lina:** Falle eins: Ludwig den Vierzehnten mit Ludwig dem Sechzehnten verwechseln! Der Vierzehnte war der glanzvolle Sonnenkönig des Absolutismus, der Sechzehnte war der glücklose König, der siebzehnhundertdreiundneunzig unter der Guillotine starb. Falle zwei: Bei der Erklärung der Menschenrechte vergessen, dass Frauen und versklavte Menschen zunächst ausgeschlossen blieben, obwohl Frauen wie Olympe de Gouges mutig dafür kämpften.
+> 🎙️ **Lina:** Hundert Punkte! Doch zurück aufs Schlachtfeld: Napoleon schien jahrelang militärisch unbesiegbar, besiegte Österreich und Preussen und verhängte die Kontinentalsperre gegen England. Doch achtzehnhundertzwölf beging er den grössten strategischen Fehler seiner Karriere: den Russlandfeldzug!
 >
-> 🎧 **Alex:** Und Falle drei? Lass mich raten, beim Wiener Kongress nicht einfach schreiben, es gab Frieden, sondern die Fachbegriffe Restauration, Legitimität und Gleichgewicht der Mächte sauber nennen!
+> 🎧 **Alex:** Mit über sechshunderttausend Soldaten marschierte seine Grande Armée Richtung Moskau! Doch die Russen wichen einfach zurück, verbrannten alle Vorräte hinter sich und liessen den brutalen russischen Winter die Arbeit erledigen.
 >
-> 🎙️ **Lina:** Volltreffer! Jetzt testen wir das direkt im Schnell-Quiz. Frage eins: Welcher Aufklärer entwickelte das Modell der Gewaltenteilung in Legislative, Exekutive und Judikative? Kurz überlegen.
+> 🎙️ **Lina:** Von sechshunderttausend Mann kehrten nur jämmerliche Reste zurück! Ein Jahr später verliert Napoleon die Völkerschlacht bei Leipzig, wird auf die Insel Elba verbannt, kehrt für die berühmten Hundert Tage noch einmal spektakulär zurück und wird achtzehnhundertfünfzehn bei Waterloo endgültig geschlagen.
 >
-> 🎧 **Alex:** Montesquieu! Montesquieu macht drei Gewalten.
+> 🎧 **Alex:** Danach schicken ihn die Briten ganz weit weg auf die einsame Atlantikinsel Sankt Helena, wo er keine Rückkehr mehr schafft. Aber was machen die Sieger nun mit dem völlig durcheinandergewirbelten Europa?
 >
-> 🎙️ **Lina:** Richtig! Frage zwei: Nenne die drei Phasen der Französischen Revolution in der korrekten Reihenfolge. Kurz überlegen.
+> 🎙️ **Lina:** Sie treffen sich zum berühmten Wiener Kongress achtzehnhundertvierzehn bis achtzehnhundertfünfzehn unter der Regie des österreichischen Kanzlers Metternich! Fun Fact: Neben den Verhandlungen feierten die Fürsten so ausschweifende Bälle und Bankette, dass ein Beobachter spottete: Der Kongress tanzt, aber er kommt nicht voran!
 >
-> 🎧 **Alex:** Mein Code K, J, D! Erstens Konstitutionelle Monarchie, zweitens radikale Republik mit dem Jakobinerterror unter Robespierre, und drittens das Direktorium.
+> 🎧 **Alex:** Trotz Party haben sie aber ein extrem wirksames Ordnungssystem gezimmert! Wie lauten die drei berühmten Prinzipien des Wiener Kongresses?
 >
-> 🎙️ **Lina:** Perfekt! Und Frage drei: Welches für die Schweiz bis heute zentrale Prinzip wurde am Wiener Kongress achtzehnhundertfünfzehn international festgeschrieben? Kurz überlegen.
+> 🎙️ **Lina:** Eselsbrücke: R-L-S, genau wie ein strenges Sicherheitsprotokoll! Erstens Restauration, also die Rückkehr der alten Fürstenhäuser und Grenzen. Zweitens Legitimität, also die Macht wieder durch Gottesgnadentum statt Volkssouveränität. Drittens Solidarität, also das gemeinsame Eingreifen der Monarchen gegen jede neue Revolution!
 >
-> 🎧 **Alex:** Die immerwährende Neutralität der Schweiz!
+> 🎧 **Alex:** Dazu das europäische Gleichgewicht der fünf Grossmächte Grossbritannien, Frankreich, Preussen, Österreich und Russland, die sogenannte Pentarchie! Aber jetzt kommt der goldene Schweizer Punkt für die Passerelle!
 >
-> 🎙️ **Lina:** Drei von drei, brillant! Kurz zusammengefasst: Vom Absolutismus Ludwigs des Vierzehnten und den Ideen der Aufklärung führte der Weg über die Amerikanische Revolution in die drei Phasen von siebzehnhundertneunundachtzig, weiter zu Napoleon mit seinem Code Civil und schliesslich zur Restauration am Wiener Kongress.
+> 🎙️ **Lina:** Richtig! Auf dem Wiener Kongress achtzehnhundertfünfzehn wurde die immerwährende bewaffnete Neutralität der Schweiz völkerrechtlich anerkannt! Ausserdem erhielt die Schweiz durch die Aufnahme der Kantone Genf, Wallis und Neuenburg exakt ihre heutigen Landesgrenzen.
 >
-> 🎧 **Alex:** Was für ein Ritt durch die Weltgeschichte! In der nächsten Folge tauschen wir Perücken und Guillotinen gegen Dampfmaschinen, Kohlenruss und die Soziale Frage. Bis gleich!
+> 🎧 **Alex:** Was für ein epischer Bogen! Von den stinkenden Gängen in Versailles bis zu unserer Schweizer Neutralität in Wien. Zeit für die grössten Stolpersteine!
+>
+> 🎙️ **Lina:** Prüfungsfallen-Alarm! Falle eins: Verwechsle niemals den Sonnenkönig Ludwig den Vierzehnten mit dem geköpften Ludwig dem Sechzehnten! Der Vierzehnte baute Versailles im Absolutismus, der Sechzehnte erbte den Bankrott und verlor in der Revolution seinen Kopf.
+>
+> 🎧 **Alex:** Falle zwei: Viele denken, die Revolution von siebzehnhundertneunundachtzig habe sofort die Republik gebracht. Falsch! Zuerst war Frankreich bis siebzehnhundertzweiundneunzig drei Jahre lang eine konstitutionelle Monarchie, erst danach kam die Republik und der Terror!
+>
+> 🎙️ **Lina:** Und Falle drei: Vergiss niemals die Grenzen der Menschenrechte von siebzehnhundertneunundachtzig! Sie galten nicht für Frauen, und die Sklaverei in den französischen Kolonien wurde erst Jahre später nach blutigen Aufständen wie in Haiti abgeschafft.
+>
+> 🎧 **Alex:** Und Falle vier: Der Wiener Kongress konnte zwar für einige Jahrzehnte die alten Könige zurückbringen, aber die Ideen von Freiheit, Gleichheit und Nationalstaat liessen sich nicht mehr in die Flasche zurückstecken, sie explodierten achtzehnhundertachtundvierzig erneut!
+>
+> 🎙️ **Lina:** Auf geht es ins Vier-Fragen-Schnell-Quiz! Frage eins: Welcher Aufklärer entwickelte das Modell der Gewaltenteilung in Legislative, Exekutive und Judikative? Kurz überlegen.
+>
+> 🎧 **Alex:** Das war der Franzose Charles de Montesquieu!
+>
+> 🎙️ **Lina:** Treffer! Frage zwei: Warum war die Abstimmungsfrage bei den Generalständen im Mai siebzehnhundertneunundachtzig der Auslöser für den Ballhausschwur? Kurz überlegen.
+>
+> 🎧 **Alex:** Weil Adel und Klerus nach Ständen abstimmen wollten, um den dritten Stand immer zwei zu eins zu überstimmen, während der dritte Stand Abstimmung nach Köpfen forderte!
+>
+> 🎙️ **Lina:** Frage drei: Nenne zwei zentrale Modernisierungen, die Napoleon mit dem Code Civil achtzehnhundertvier in Europa verankerte. Kurz überlegen.
+>
+> 🎧 **Alex:** Die Rechtsgleichheit aller männlichen Bürger vor dem Gesetz und die Abschaffung der mittelalterlichen Leibeigenschaft und der Adelsprivilegien!
+>
+> 🎙️ **Lina:** Letzte Frage: Welches dauerhafte politische Prinzip der Schweiz wurde auf dem Wiener Kongress achtzehnhundertfünfzehn international anerkannt? Kurz überlegen.
+>
+> 🎧 **Alex:** Die immerwährende bewaffnete Neutralität der Schweiz, zusammen mit ihren modernen Grenzen!
+>
+> 🎙️ **Lina:** Vier von vier, Geschichts-Champ! Dein Takeaway: Aufklärung und Staatsbankrott sprengten siebzehnhundertneunundachtzig den Absolutismus und brachten Menschenrechte und Volkssouveränität. Über Robespierres Terror stieg Napoleon auf und trug mit dem Code Civil modernes Recht durch ganz Europa.
+>
+> 🎧 **Alex:** Und auf dem Wiener Kongress achtzehnhundertfünfzehn versuchten die Fürsten die Uhr per Restauration zurückzudrehen, schenkten der Schweiz aber ganz nebenbei ihre völkerrechtlich anerkannte Neutralität! Weiter geht es mit der Industrialisierung!
 >
 
 ---

@@ -9,10 +9,10 @@ status: "offen"
 
 # 🎧 EP09: 3D-Ebenen, Kreuzprodukt, HNF, Kombinatorik, Bayes & Binomial
 
-> [!abstract] Audio-Episode (Lokal generiert mit Piper Neural TTS)
+> [!abstract] Audio-Episode (OverSimplified / Science-of-Everything Edition – Lokal generiert mit Chatterbox Multilingual AI)
 > - **Fach:** Mathematik
 > - **Hosts:** Lina (Passerelle-Coachin) & Alex (GIBB-TALS-Absolvent)
-> - **Länge:** ca. 11 Minuten (60 Dialog-Wechsel, 1587 Wörter)
+> - **Länge:** ca. 17 Minuten (82 Dialog-Wechsel, 2499 Wörter)
 > - **Enthält:** Stoff-Erklärung mit Technik-Analogien, Eselsbrücken, Prüfungsfallen-Alarm & 3-Fragen-Schnell-Quiz!
 
 ## ▶️ Jetzt anhören
@@ -24,125 +24,169 @@ status: "offen"
 ---
 
 > [!note]- Vollständiges Transkript zum Mitlesen & Nachschlagen
-> 🎙️ **Lina:** Willkommen zu Passerelle auf die Ohren! Heute knacken wir den zweiten Teil der Mathematik, und zwar Vektorgeometrie im dreidimensionalen Raum und die Stochastik.
+> 🎙️ **Lina:** Stell dir vor, Alex, du machst einen hochmodernen Medizin-Test für eine seltene Krankheit. Der Test ist zu neunundneunzig Prozent genau. Und das Ergebnis leuchtet knallrot auf: positiv!
 >
-> 🎧 **Alex:** Oh, genial! Dreidimensionale Vektoren kenne ich ja ein bisschen aus der Technik und aus dem CAD-Zeichnen an der GIBB. Aber bei der Stochastik mit Urnen und Bayes habe ich ehrlich gesagt noch ordentlich Respekt.
+> 🎧 **Alex:** Oh nein, mein Puls wäre sofort auf zweihundert! Ich würde direkt mein Testament schreiben und meine Gitarre vererben. Neunundneunzig Prozent sind ja praktisch sicher, oder?
 >
-> 🎙️ **Lina:** Perfekte Ausgangslage, Alex! Wir nutzen dein Technik-Gehirn für die Vektoren und bauen für die Stochastik ein paar unfassbar klare Denkwerkzeuge. Bist du bereit für den Sprung in die dritte Dimension?
+> 🎙️ **Lina:** Genau das glauben sogar die meisten Ärztinnen und Ärzte in echten Studien! Und genau da liegen fast alle völlig daneben. In Wahrheit bist du mit über neunzig Prozent Wahrscheinlichkeit kerngesund!
 >
-> 🎧 **Alex:** Absolut, lass uns direkt abheben! Wie stelle ich mir einen Vektor im Raum am besten vor, damit ich ihn in der Prüfung nie mit einem Punkt verwechsle?
+> 🎧 **Alex:** Bitte was? Mein technisches Berufsmatura-Hirn schlägt gerade Alarm! Wie kann ein fast perfekter Test so falsch liegen? Herzlich willkommen zu dieser Folge, das muss ich jetzt sofort wissen!
 >
-> 🎙️ **Lina:** Ein Punkt ist eine feste Adresse, wie dein Zuhause auf der Karte. Ein Vektor dagegen ist eine reine Verschiebungsanweisung, also zum Beispiel drei Meter vorwärts, zwei Meter nach rechts und einen Meter hoch.
+> 🎙️ **Lina:** Willkommen zur neunten Folge unseres Passerelle-Podcasts! Heute knacken wir den zweiten grossen Mathe-Block: dreidimensionale Vektorgeometrie, Trigonometrie und Stochastik. Und das Medizin-Rätsel lösen wir gleich mit dem legendären Satz von Bayes!
 >
-> 🎧 **Alex:** Und wenn ich den Vektor von Punkt A nach Punkt B berechnen will, rechne ich immer Spitze minus Schaft, also Ortsvektor B minus Ortsvektor A, richtig?
+> 🎧 **Alex:** Klingt nach einer wilden Mischung aus dreidimensionaler Raumfahrt und Casino-Mathematik. Fangen wir im Raum an! Aus meiner Zeit an der GIBB kenne ich Vektoren ja aus CAD-Programmen und der Mechanik.
 >
-> 🎙️ **Lina:** Genau! Spitze minus Schaft, das ist unsere erste goldene Regel. Und die Länge eines Vektors, den Betrag, holst du dir einfach mit dem dreidimensionalen Pythagoras: Wurzel aus x Quadrat plus y Quadrat plus z Quadrat.
+> 🎙️ **Lina:** Perfekter Einstieg! Ein Vektor ist einfach ein Pfeil mit einer Länge und einer Richtung im Raum, beschrieben durch drei Zahlen: eins für x, eins für y und eins für z. Wichtig ist der Unterschied zwischen Ortsvektor und Verbindungsvektor.
 >
-> 🎧 **Alex:** Das ist mega logisch. Jetzt kommen die beiden grossen Multiplikationen bei Vektoren: Skalarprodukt und Kreuzprodukt. Wann brauche ich welches?
+> 🎧 **Alex:** Lass mich raten: Der Ortsvektor startet immer fest am Koordinatenursprung Null, Null, Null und zeigt zu einem Punkt. Und der Verbindungsvektor von A nach B ist immer Spitze minus Fuss, also B minus A!
 >
-> 🎙️ **Lina:** Super Frage! Beim Skalarprodukt multiplizierst du zwei Vektoren komponentenweise und zählst alles zusammen. Das Ergebnis ist ein Skalar, also eine einzige normale Zahl.
+> 🎙️ **Lina:** Treffer! Erste Eselsbrücke des Tages: Spitze minus Fuss! Die Länge eines Vektors, also seinen Betrag, holst du dir einfach mit dem dreidimensionalen Pythagoras: alle drei Komponenten quadrieren, addieren und die Wurzel ziehen.
 >
-> 🎧 **Alex:** Und wozu ist diese Zahl gut? In der Physik ist Arbeit gleich Kraft mal Weg, da steckt ja auch der Cosinus vom Winkel drin!
+> 🎧 **Alex:** Und wenn ich einen Vektor durch seine eigene Länge teile, bekomme ich den Einheitsvektor mit Länge eins. Super praktisch, wenn ich nur eine Richtung brauche, wie einen Kompass im dreidimensionalen Raum.
 >
-> 🎙️ **Lina:** Bumm, Volltreffer! Das Skalarprodukt liefert dir Winkel und Orthogonalität. Der Cosinus vom Winkel ist einfach Skalarprodukt geteilt durch das Produkt der beiden Längen.
+> 🎙️ **Lina:** Ganz genau! Zwei Vektoren heissen übrigens kollinear, wenn der eine einfach ein Vielfaches des anderen ist, sie also parallel verlaufen. Und jetzt wird es richtig spannend: Wie multipliziert man zwei Vektoren miteinander?
 >
-> 🎧 **Alex:** Und wenn das Skalarprodukt exakt null ist, dann ist der Cosinus null, und die beiden Vektoren stehen senkrecht aufeinander, also neunzig Grad!
+> 🎧 **Alex:** In der Schule dachte ich erst, es gibt nur eine Multiplikation. Pustekuchen! Es gibt gleich zwei komplett verschiedene Produkte: das Skalarprodukt und das Kreuzprodukt.
 >
-> 🎙️ **Lina:** Richtig! Merksatz Nummer eins: Skalarprodukt gleich null bedeutet rechter Winkel, immer! Und jetzt zum Kreuzprodukt, auch Vektorprodukt genannt. Was kommt da als Ergebnis raus?
+> 🎙️ **Lina:** Zweite Eselsbrücke: Skalar ist Zahl, Kreuz ist Pfeil! Beim Skalarprodukt multiplizierst du die x-Werte, die y-Werte und die z-Werte paarweise und addierst alles zusammen. Das Ergebnis ist eine einfache reelle Zahl.
 >
-> 🎧 **Alex:** Da kommt ein neuer Vektor raus, der senkrecht auf beiden ursprünglichen Vektoren steht! Wie beim Drehmoment am Schraubenschlüssel, da zeigt der Vektor ja auch entlang der Drehachse.
+> 🎧 **Alex:** Und warum ist diese einzelne Zahl so genial? Weil sie über den Kosinus direkt mit dem Winkel zwischen den beiden Vektoren zusammenhängt! Ist das Skalarprodukt gleich Null, stehen die Vektoren exakt im rechten Winkel aufeinander.
 >
-> 🎙️ **Lina:** Genau so ist es! Das Kreuzprodukt schenkt dir sofort einen Normalenvektor, der senkrecht auf einer Ebene steht. Und das Beste: Die Länge dieses Kreuzprodukt-Vektors ist exakt die Fläche des Parallelogramms, das die beiden Vektoren aufspannen.
+> 🎙️ **Lina:** Kleiner Fun Fact für alle Gamer: Deine Grafikkarte berechnet beim Zocken buchstäblich Milliarden Skalarprodukte pro Sekunde! Nur so weiss sie, in welchem Winkel Licht auf eine dreidimensionale Fläche trifft und wie hell der Schatten sein muss.
 >
-> 🎧 **Alex:** Warte mal, dann ist die Fläche von einem Dreieck einfach die Hälfte der Länge vom Kreuzprodukt! Das spart ja extrem viel Rechnerei an der Prüfung.
+> 🎧 **Alex:** Kein Wunder, dass mein Lüfter beim Spielen abhebt wie eine Turbine! Und jetzt zum Kreuzprodukt, auch Vektorprodukt genannt. Das existiert ja nur im dreidimensionalen Raum, stimmt es?
 >
-> 🎙️ **Lina:** Total! Jetzt bauen wir damit Geraden und Ebenen im Raum. Eine Gerade ist wie ein Laserstrahl: Du brauchst einen Startpunkt als Stützvektor und gehst dann mit einem Parameter t in Richtung des Richtungsvektors.
+> 🎙️ **Lina:** Exakt! Das Kreuzprodukt aus zwei Vektoren liefert dir einen brandneuen Vektor, der auf beiden ursprünglichen Vektoren perfekt senkrecht steht, also einen Normalenvektor. Seine Richtung folgt der Rechte-Hand-Regel.
 >
-> 🎧 **Alex:** Und bei einer Ebene? In Parameterform hätte ich ja einen Stützvektor und zwei Richtungsvektoren. Aber für Abstände ist die Koordinatenform viel angenehmer, oder?
+> 🎧 **Alex:** Und der Betrag dieses Kreuzprodukt-Vektors hat noch eine geniale geometrische Superkraft: Er entspricht exakt dem Flächeninhalt des Parallelogramms, das die beiden Vektoren aufspannen! Halbiere ich ihn, habe ich die Dreiecksfläche.
 >
-> 🎙️ **Lina:** Oh ja, die Koordinatenform ist dein bester Freund! Die lautet a mal x plus b mal y plus c mal z gleich d. Und die drei Zahlen a, b und c vor den Variablen sind direkt dein Normalenvektor n!
+> 🎙️ **Lina:** Das spart an der Passerelle-Prüfung extrem viel Zeit! Und wenn du noch einen dritten Vektor ins Spiel bringst, kombinierst du Kreuz- und Skalarprodukt zum sogenannten Spatprodukt.
 >
-> 🎧 **Alex:** Ach krass, ich kann den Normalenvektor also einfach aus den Koeffizienten ablesen! Und wie komme ich von der Koordinatenform zu einem genauen Abstand zwischen einem Punkt und einer Ebene?
+> 🎧 **Alex:** Ein Spat klingt ein bisschen wie eine Schaufel, ist aber geometrisch ein schief gedrückter Quader, ein Parallelflach. Der Betrag des Spatprodukts gibt direkt das Volumen dieses Spats an!
 >
-> 🎙️ **Lina:** Da betritt die Hessesche Normalform die Bühne! Das klingt furchtbar akademisch, ist aber ein Mini-Trick: Du nimmst die Koordinatenform, schiebst das d nach links, setzt deinen Punkt ein und teilst durch die Länge des Normalenvektors.
+> 🎙️ **Lina:** Richtig! Teilst du dieses Volumen durch sechs, erhältst du das Volumen eines Tetraeders, also einer dreiseitigen Pyramide. Und falls das Spatprodukt Null ergibt, liegen alle drei Vektoren platt in einer einzigen Ebene, sie sind komplanar.
 >
-> 🎧 **Alex:** Und am Schluss den Betrag nehmen, weil ein Abstand ja nie negativ sein kann! Warte mal, warum teilen wir durch die Länge des Normalenvektors?
+> 🎧 **Alex:** Jetzt bauen wir aus den Vektoren ganze Objekte! Eine Gerade im Raum brauche ich in der Parameterform: ein Stützvektor, der mich auf die Gerade bringt, plus ein Parameter t mal der Richtungsvektor.
 >
-> 🎙️ **Lina:** Weil du den Normalenvektor damit auf die exakte Länge eins normierst, also wie ein geeichtes Meterband! Ohne Normierung wäre dein Ergebnis um die Länge des Normalenvektors verzerrt.
+> 🎙️ **Lina:** Genau wie eine unendliche Zugstrecke: Stützvektor ist der Bahnhof, Richtungsvektor sind die Schienen, und der Parameter sagt dir, wie weit du fährst. Eine Ebene braucht dagegen zwei nicht parallele Spannvektoren.
 >
-> 🎧 **Alex:** Okay, das Bild mit dem geeichten Meterband brennt sich ein! Das ist bestimmt auch eine klassische Prüfungsfalle, oder?
+> 🎧 **Alex:** Aber mal ehrlich, die Parameterform einer Ebene ist beim Rechnen oft mega mühsam. Da liebe ich die Koordinatenform: a mal x plus b mal y plus c mal z gleich d. Viel kompakter!
 >
-> 🎙️ **Lina:** Absolut! Prüfungsfallen-Alarm Nummer eins: Vergiss bei der Hesseschen Normalform niemals das Teilen durch den Betrag des Normalenvektors, und vergiss bei der Lagebeziehung von Geraden nicht die vierte Möglichkeit im Raum.
+> 🎙️ **Lina:** Und das Beste an der Koordinatenform: Die drei Koeffizienten a, b und c vor x, y und z sind direkt die Komponenten des Normalenvektors! Du bildest also einfach das Kreuzprodukt der zwei Spannvektoren, setzt den Stützpunkt für d ein, fertig!
 >
-> 🎧 **Alex:** Stimmt! In der Ebene gibt es nur parallel, identisch oder schneidend. Aber im dreidimensionalen Raum können zwei Geraden auch windschief sein, wie zwei Flugzeuge auf verschiedenen Flughöhen!
+> 🎧 **Alex:** Wie ein Zaubertrick! Kommen wir zu den Lagebeziehungen, dem absoluten Dauerbrenner an der Prüfung. Bei zwei Geraden in der Ebene gab es ja nur parallel, identisch oder schneidend.
 >
-> 🎙️ **Lina:** Perfekte Analogie! Zwei nicht parallele Geraden ohne Schnittpunkt sind windschief. Damit haben wir die Vektorgeometrie im Sack. Bereit für den Szenenwechsel zur Stochastik?
+> 🎙️ **Lina:** Im dreidimensionalen Raum kommt ein vierter Fall dazu: windschief! Stell dir eine Autobahnbrücke vor und eine Landstrasse, die darunter durchführt. Sie sind nicht parallel, aber sie treffen sich trotzdem niemals!
 >
-> 🎧 **Alex:** Ja, bitte! Starten wir bei der Kombinatorik. Ich verwechsle immer, wann ich Fakultät, Binomialkoeffizient oder eine Potenz brauche.
+> 🎧 **Alex:** Gutes Bild! Ich prüfe also immer zuerst, ob die Richtungsvektoren kollinear sind. Falls ja: parallel oder identisch. Falls nein: gleichsetzen! Gibt es eine Lösung, schneiden sie sich. Gibt es keine Lösung, sind sie windschief.
 >
-> 🎙️ **Lina:** Dann merk dir das Urnenmodell mit genau zwei Entscheidungsfragen! Erste Frage: Spielt die Reihenfolge eine Rolle? Zweite Frage: Lege ich die Kugel wieder zurück?
+> 🎙️ **Lina:** Und bei Gerade und Ebene setzt du einfach die Koordinaten der Geraden in die Koordinatenform der Ebene ein. Eine eindeutige Lösung gibt den Durchstosspunkt. Ein Widerspruch wie Null gleich fünf bedeutet echt parallel, und Null gleich Null heisst, die Gerade liegt komplett in der Ebene.
 >
-> 🎧 **Alex:** Okay, lass mich das testen. Wenn ich einen vierstelligen PIN-Code am Smartphone eingebe, ist die Reihenfolge wichtig und ich darf Ziffern mehrfach verwenden, also mit Zurücklegen. Dann habe ich zehn hoch vier Möglichkeiten!
+> 🎧 **Alex:** Was ist mit zwei Ebenen? Wenn ihre Normalenvektoren kollinear sind, sind sie parallel oder identisch. Andernfalls schneiden sie sich immer in einer gemeinsamen Schnittgeraden!
 >
-> 🎙️ **Lina:** Genau, n hoch k! Wenn du dagegen sechs Lottozahlen aus zweiundvierzig ziehst, ist die Reihenfolge egal und jede Zahl kommt nur einmal vor, also ohne Zurücklegen. Da greift der Binomialkoeffizient n über k.
+> 🎙️ **Lina:** Stark! Jetzt kommt das Schweizer Taschenmesser für Abstände im Raum: die Hessesche Normalform, kurz HNF! Damit berechnest du den Abstand eines Punktes zu einer Ebene in zehn Sekunden.
 >
-> 🎧 **Alex:** Und wenn ich einfach alle n Objekte komplett anordnen will, zum Beispiel fünf Personen auf fünf Stühlen, dann ist es einfach n Fakultät, also fünf mal vier mal drei mal zwei mal eins.
+> 🎧 **Alex:** Ich erinnere mich! Du bringst die Koordinatenform der Ebene auf Null, also a mal x plus b mal y plus c mal z minus d gleich Null, und teilst das Ganze durch die Länge des Normalenvektors.
 >
-> 🎙️ **Lina:** Genau so! Jetzt kommt das Thema, bei dem viele ins Schwitzen geraten: Bedingte Wahrscheinlichkeit und der Satz von Bayes. Kennst du das Beispiel mit dem medizinischen Schnelltest?
+> 🎙️ **Lina:** Exakt! Dann setzt du einfach die Koordinaten deines Punktes ein, nimmst den Betrag, und bumm, du hast den exakten kürzesten Abstand! Das funktioniert sogar für zwei windschiefe Geraden.
 >
-> 🎧 **Alex:** Ja, ich weiss noch, dass ein positiver Test bei einer seltenen Krankheit gar nicht unbedingt heisst, dass man wirklich krank ist. Aber wie rechne ich das sauber aus, ohne mich im Baumdiagramm zu verlaufen?
+> 🎧 **Alex:** Moment, wie hilft mir die HNF bei zwei windschiefen Geraden? Ah, ich glaube, es dämmert! Ich bilde das Kreuzprodukt beider Richtungsvektoren als gemeinsamen Normalenvektor und spanne damit eine Hilfsebene durch eine der Geraden auf!
 >
-> 🎙️ **Lina:** Dein Geheimwaffe an der Passerelle ist die Vierfeldertafel! Schreib dir einfach eine Tabelle mit krank und gesund in den Zeilen, und Test positiv und Test negativ in den Spalten. Das Feld ganz unten rechts ist eins oder hundert Prozent.
+> 🎙️ **Lina:** Bravo! Dann misst du per HNF einfach den Abstand eines beliebigen Punktes der zweiten Geraden zu dieser Hilfsebene. Und bei Punkt zu Gerade legst du entweder eine Hilfsebene senkrecht zur Geraden durch den Punkt oder nutzt die Parallelogramm-Fläche übers Kreuzprodukt.
 >
-> 🎧 **Alex:** Und dann lese ich die bedingte Wahrscheinlichkeit einfach aus der Tabelle ab! Wenn ich wissen will, wie wahrscheinlich jemand krank ist unter der Bedingung, dass der Test positiv war, schaue ich nur noch in die Spalte mit den positiven Tests.
+> 🎧 **Alex:** Fehlt im Raum nur noch die Kugel! Die Kugelgleichung ist eigentlich nur der dreidimensionale Pythagoras: x minus x-Mittelpunkt im Quadrat plus das Gleiche für y und z ist gleich Radius im Quadrat.
 >
-> 🎙️ **Lina:** Exakt! Du teilst das Schnittfeld krank und positiv durch die gesamte Spaltensumme aller positiven Tests. Und genau das ist schon der Satz von Bayes, ganz ohne komplizierte Formel-Akrobatik!
+> 🎙️ **Lina:** Und eine Ebene berührt die Kugel als Tangentialebene genau dann, wenn der Abstand vom Kugelmittelpunkt zur Ebene exakt gleich dem Radius ist. Kleiner als der Radius gibt einen Schnittkreis, grösser heisst, sie verpassen sich.
 >
-> 🎧 **Alex:** Warte mal, das ergibt plötzlich total Sinn! Ich schränke quasi meine Grundmenge auf die gegebene Bedingung ein. Und wann sind zwei Ereignisse eigentlich stochastisch unabhängig?
+> 🎧 **Alex:** Kurz noch zur Trigonometrie, bevor wir ins Casino gehen! Im Einheitskreis mit Radius eins gilt meine Lieblingsselbsthilfe: Kosinus ist der x-Kumpel, Sinus steigt nach oben auf der y-Achse!
 >
-> 🎙️ **Lina:** Immer dann, wenn das Produkt der Einzelwahrscheinlichkeiten exakt gleich der Schnittwahrscheinlichkeit ist, also P von A mal P von B gleich P von A geschnitten B. Wenn die Bedingung nichts an der Wahrscheinlichkeit ändert, sind sie unabhängig.
+> 🎙️ **Lina:** Dritte Eselsbrücke gesichert! Vergiss auch das Bogenmass nicht: dreihundertsechzig Grad entsprechen zwei Pi, hundertachtzig Grad sind Pi. Und für beliebige Dreiecke ohne rechten Winkel brauchst du zwei Superwaffen: den Sinussatz und den Kosinussatz.
 >
-> 🎧 **Alex:** Super! Und zum Finale der Stochastik: Erwartungswert und Binomialverteilung, inklusive dieser berühmten Drei-M-Aufgaben!
+> 🎧 **Alex:** Der Sinussatz sagt: Seite durch Sinus des gegenüberliegenden Winkels ist für alle drei Paare gleich. Und der Kosinussatz ist der Pythagoras auf Steroiden: c-Quadrat gleich a-Quadrat plus b-Quadrat minus zwei mal a mal b mal Kosinus Gamma!
 >
-> 🎙️ **Lina:** Jede Bernoulli-Kette ist ein klares Spiel: Du wiederholst ein Experiment n Mal unabhängig voneinander, und es gibt jedes Mal nur Treffer mit Wahrscheinlichkeit p oder Niete mit Wahrscheinlichkeit eins minus p.
+> 🎙️ **Lina:** Perfekt! Ist Gamma neunzig Grad, wird Kosinus Gamma gleich Null, und der normale Pythagoras bleibt übrig. So, jetzt schalten wir das Gehirn um von dreidimensionalen Pfeilen auf Zufall, Risiko und Wahrscheinlichkeit: Stochastik!
 >
-> 🎧 **Alex:** Wie beim Qualitäts-Check in einer Fabrik: Teil ist gut oder Ausschuss! Und die Wahrscheinlichkeit für genau k Treffer ist dann n über k mal p hoch k mal eins minus p hoch n minus k.
+> 🎧 **Alex:** Endlich! Und denk dran, ich warte immer noch auf die Auflösung, warum ich trotz positivem Medizin-Test nicht mein Testament schreiben muss. Aber zuerst brauchen wir die Kunst des Zählens: Kombinatorik!
 >
-> 🎙️ **Lina:** Perfekt! Und der Erwartungswert, also wie viele Treffer du im Schnitt erwarten darfst, ist super simpel: einfach n mal p. Die Standardabweichung ist die Wurzel aus n mal p mal eins minus p.
+> 🎙️ **Lina:** Die gesamte Kombinatorik passt in ein einziges Urnenmodell mit genau zwei Fragen: Spielt die Reihenfolge eine Rolle? Und legen wir die gezogene Kugel wieder zurück oder nicht?
 >
-> 🎧 **Alex:** Jetzt erklär mir noch schnell die Drei-M-Aufgabe! Warum heisst die überhaupt so?
+> 🎧 **Alex:** Lass uns alle vier Fälle knallhart durchgehen! Fall eins: Reihenfolge wichtig, mit Zurücklegen. Wie ein vierstelliges Fahrradschloss mit Ziffern von Null bis Neun. Das ist einfach n hoch k, also zehn hoch vier, gleich zehntausend Codes.
 >
-> 🎙️ **Lina:** Weil im Aufgabentext dreimal das Wort mindestens steht! Zum Beispiel: Wie oft musst du mindestens würfeln, damit du mit mindestens fünfundneunzig Prozent Wahrscheinlichkeit mindestens eine Sechs erhältst?
+> 🎙️ **Lina:** Fall zwei: Reihenfolge wichtig, ohne Zurücklegen. Zum Beispiel Gold, Silber und Bronze bei zehn Sprinterinnen. Da rechnest du zehn mal neun mal acht, formal n Fakultät geteilt durch n minus k Fakultät. Zieht man alle, ist es einfach n Fakultät, die Permutation.
 >
-> 🎧 **Alex:** Oh, das Gegenereignis! Mindestens ein Treffer hat als Gegenereignis genau null Treffer!
+> 🎧 **Alex:** Fall drei ist der Klassiker: Reihenfolge egal, ohne Zurücklegen! Wie beim Schweizer Zahlenlotto, sechs aus zweiundvierzig. Dafür nehmen wir den Binomialkoeffizienten n über k!
 >
-> 🎙️ **Lina:** Bingo! Du rechnest eins minus die Wahrscheinlichkeit für null Treffer grösser gleich null Komma neun fünf. Dann löst du nach n auf, indem du am Ende den Logarithmus anwendest.
+> 🎙️ **Lina:** Fun Fact zum Lotto: Allein sechs aus zweiundvierzig ergibt über fünf Komma zwei Millionen Kombinationen, mit Glückszahl sogar über einunddreissig Millionen! Statistisch ist es wahrscheinlicher, auf dem Weg zum Kiosk vom Blitz getroffen zu werden.
 >
-> 🎧 **Alex:** Und hier lauert garantiert Prüfungsfallen-Alarm Nummer zwei, oder?
+> 🎧 **Alex:** Autsch, mein Traum von der eigenen Privatinsel ist gerade geplatzt! Was war noch mal der vierte, etwas seltenere Fall: Reihenfolge egal, aber mit Zurücklegen?
 >
-> 🎙️ **Lina:** Jawohl! Beim Auflösen mit dem Logarithmus teilst du durch den Logarithmus einer Zahl kleiner als eins, und der ist negativ! Deshalb dreht sich das Ungleichheitszeichen um, und am Ende musst du bei mindestens immer aufrunden!
+> 🎙️ **Lina:** Stell dir vor, du bestellst drei Kugeln Eis aus fünf Sorten und darfst auch dreimal Schokolade nehmen. Die Formel dafür lautet: n plus k minus eins über k. Damit sind alle vier Urnen-Fälle komplett!
 >
-> 🎧 **Alex:** Ach krass, genau da wäre ich reingefallen! Wenn da sechzehn Komma zwei rauskommt, reicht sechzehn noch nicht, ich muss siebzehn Mal würfeln!
+> 🎧 **Alex:** Super! Jetzt geht es um Wahrscheinlichkeiten mit zwei Ereignissen A und B. Sobald ich so eine Aufgabe sehe, zeichne ich sofort eine Vierfeldertafel oder ein Baumdiagramm.
 >
-> 🎙️ **Lina:** Ganz genau! Und jetzt testen wir dein Wissen im Schnell-Quiz! Drei knackige Prüfungsfragen, bist du bereit?
+> 🎙️ **Lina:** Absolut richtige Taktik! Denn daraus liest du sofort die bedingte Wahrscheinlichkeit ab: P von A unter der Bedingung B. Das ist die Wahrscheinlichkeit, dass beide gleichzeitig eintreten, geteilt durch die Wahrscheinlichkeit der Bedingung B.
 >
-> 🎧 **Alex:** Feuer frei, Lina!
+> 🎧 **Alex:** Und wann sind zwei Ereignisse stochastisch unabhängig? Genau dann, wenn das Wissen über B überhaupt nichts an der Wahrscheinlichkeit von A ändert! Als Prüf-Formel gilt: P von A geschnitten B ist gleich P von A mal P von B.
 >
-> 🎙️ **Lina:** Frage eins: Du hast zwei Vektoren im Raum und willst einen dritten Vektor finden, der senkrecht auf beiden steht. Welches Produkt benutzt du? Kurz überlegen.
+> 🎙️ **Lina:** Und jetzt, Trommelwirbel bitte, kommt der Satz von Bayes und die Lösung deines Medizin-Test-Paradoxons! Stell dir zehntausend Menschen vor. Die Krankheit ist selten, nur eine Person von tausend hat sie wirklich.
 >
-> 🎧 **Alex:** Das Kreuzprodukt! Das liefert direkt den Normalenvektor, und seine Länge gibt nebenbei noch die Parallelogrammfläche an.
+> 🎧 **Alex:** Okay, ich rechne mit! Bei zehntausend Menschen sind also zehn Personen wirklich krank und neuntausendneunhundertneunzig Personen sind komplett gesund.
 >
-> 🎙️ **Lina:** Perfekt! Frage zwei: Eine Ebene lautet zwei x minus y plus zwei z gleich sechs. Wie gross ist der Betrag ihres Normalenvektors für die Hessesche Normalform? Kurz überlegen.
+> 🎙️ **Lina:** Genau! Der Test ist zu neunundneunzig Prozent genau. Von den zehn wirklich Kranken erkennt er praktisch alle zehn als positiv. Aber er hat eben auch ein Prozent Fehlalarm bei den Gesunden!
 >
-> 🎧 **Alex:** Der Normalenvektor ist zwei, minus eins, zwei. Im Quadrat gibt das vier plus eins plus vier, also neun. Die Wurzel aus neun ist drei!
+> 🎧 **Alex:** Moment mal! Ein Prozent von fast zehntausend Gesunden sind ja rund hundert gesunde Leute, die fälschlicherweise ein positives Ergebnis kriegen! Das heisst, es gibt hundertundzehn positive Tests, aber nur zehn davon sind echt krank!
 >
-> 🎙️ **Lina:** Sauber im Kopf gelöst! Letzte Frage, Frage drei: Bei einer Drei-M-Aufgabe rechnest du über das Gegenereignis und erhältst n grösser gleich elf Komma eins. Wie viele Versuche brauchst du mindestens? Kurz überlegen.
+> 🎙️ **Lina:** Bumm! Zehn geteilt durch hundertundzehn sind gerade mal rund neun Prozent! Über neunzig Prozent der positiven Tests sind blinder Alarm! Genau das berechnet der Satz von Bayes: Er dreht die Bedingung um und berücksichtigt die Grundrate.
 >
-> 🎧 **Alex:** Zwölf Versuche! Immer aufrunden, weil elf noch knapp unter der geforderten Wahrscheinlichkeit liegt.
+> 🎧 **Alex:** Mein Kopf explodiert gerade! Die Grundrate der seltenen Krankheit dominiert einfach alles. Deshalb macht man bei positiven Tests immer einen zweiten, unabhängigen Bestätigungstest!
 >
-> 🎙️ **Lina:** Drei von drei Punkten, sensationell! Fassen wir kurz zusammen: In der Vektorgeometrie sind Skalarprodukt für Winkel, Kreuzprodukt für Normalenvektor und Fläche sowie die Hessesche Normalform für Abstände deine drei Hauptwerkzeuge. Und in der Stochastik regieren das Urnenmodell, die Vierfeldertafel für bedingte Wahrscheinlichkeiten und die Binomialverteilung inklusive Gegenereignis-Trick.
+> 🎙️ **Lina:** Genau! Und apropos Verrechnen: Kennst du den Erwartungswert und die Varianz? Der Erwartungswert, griechisch mü, ist der langfristige Durchschnitt eines Zufallsspiels: Jeder mögliche Wert mal seine Wahrscheinlichkeit, alles addiert.
 >
-> 🎧 **Alex:** Das sitzt jetzt wie gegossen! Danke, Lina, und bis zur nächsten Episode von Passerelle auf die Ohren!
+> 🎧 **Alex:** Wie beim europäischen Roulette im Casino! Es gibt achtzehn rote, achtzehn schwarze und eine grüne Null. Diese einzige winzige grüne Null sorgt dafür, dass der Erwartungswert für den Spieler negativ ist, nämlich minus zwei Komma sieben Prozent pro Einsatz!
+>
+> 🎙️ **Lina:** Deshalb haben Casinos goldene Kronleuchter und wir nicht! Und die Varianz, Sigma-Quadrat, misst, wie stark die Ergebnisse um den Erwartungswert streuen. Die Wurzel daraus ist die Standardabweichung Sigma.
+>
+> 🎧 **Alex:** Jetzt kommen die beiden grossen Königinnen der Verteilungen: Binomialverteilung und Normalverteilung! Die Binomialverteilung gilt für eine Bernoulli-Kette: Es gibt immer nur zwei Ausgänge, Erfolg oder Misserfolg, immer mit derselben Wahrscheinlichkeit p, unabhängig voneinander.
+>
+> 🎙️ **Lina:** Die Wahrscheinlichkeit für genau k Treffer bei n Versuchen ist n über k mal p hoch k mal eins minus p hoch n minus k. Und die Mega-Abkürzung für Binomialverteilungen: Erwartungswert ist n mal p, und Sigma ist die Wurzel aus n mal p mal eins minus p.
+>
+> 🎧 **Alex:** Und an der Prüfung lieben sie die sogenannten Drei-M-Aufgaben! Wie oft muss ich mindestens würfeln, um mit mindestens neunzig Prozent Wahrscheinlichkeit mindestens eine Sechs zu bekommen?
+>
+> 🎙️ **Lina:** Vierte Eselsbrücke: Drei-M heisst immer Gegenereignis und Logarithmus! Mindestens ein Treffer ist das Gegenteil von keinem einzigen Treffer. Also setzt du die Wahrscheinlichkeit für Null Treffer kleiner oder gleich zehn Prozent und löst nach n per Logarithmus auf!
+>
+> 🎧 **Alex:** Und wenn n sehr gross wird, nähert sich die Binomialverteilung der glockenförmigen Normalverteilung an, solange die Laplace-Bedingung erfüllt ist, also die Standardabweichung Sigma grösser als drei ist.
+>
+> 🎙️ **Lina:** Dabei musst du die drei heiligen Sigma-Regeln auswendig singen können! Im Bereich von plus minus einem Sigma um den Erwartungswert liegen rund achtundsechzig Prozent aller Werte. Bei zwei Sigma sind es gut fünfundneunzig Prozent, und bei drei Sigma fast alle, nämlich neunundneunzig Komma sieben Prozent!
+>
+> 🎧 **Alex:** Perfekt! Bevor wir ins Quiz starten, schalten wir die rote Sirene an: Prüfungsfallen-Alarm! Wo fliegen die meisten Passerelle-Kandidaten in diesem Kapitel raus?
+>
+> 🎙️ **Lina:** Falle eins: Skalarprodukt und Kreuzprodukt verwechseln oder versuchen, das Kreuzprodukt auf einen Schnittwinkel loszulassen. Denke immer an Zahl versus Pfeil! Falle zwei: Bei Geraden im Raum vergessen, auf windschief zu prüfen.
+>
+> 🎧 **Alex:** Falle drei in der Stochastik: P von A unter Bedingung B mit P von B unter Bedingung A verwechseln! Das haben wir beim Medizin-Test gesehen, das ist ein Unterschied wie Tag und Nacht!
+>
+> 🎙️ **Lina:** Und Falle vier: Bei einer Drei-M-Aufgabe kommt beim Logarithmus zum Beispiel zwölf Komma eins raus, und viele runden ab auf zwölf. Falsch! Bei mindestens musst du immer aufrunden, also auf dreizehn! Und Achtung beim Teilen durch einen negativen Logarithmus: Das Ungleichheitszeichen dreht sich um!
+>
+> 🎧 **Alex:** Goldwert! Jetzt her mit dem Vier-Fragen-Schnell-Quiz! Ich bin heiss!
+>
+> 🎙️ **Lina:** Frage eins: Zwei Vektoren u und v haben das Skalarprodukt Null. Was bedeutet das geometrisch? Kurz überlegen.
+>
+> 🎧 **Alex:** Easy! Skalarprodukt gleich Null heisst, die beiden Vektoren stehen exakt orthogonal, also im neunzig-Grad-Winkel aufeinander!
+>
+> 🎙️ **Lina:** Richtig! Frage zwei: Wie erkennst du an der Koordinatenform einer Ebene zwei x minus drei y plus fünf z gleich sieben sofort ihren Normalenvektor? Kurz überlegen.
+>
+> 🎧 **Alex:** Ich lese einfach die Zahlen vor x, y und z ab! Der Normalenvektor ist zwei, minus drei, fünf!
+>
+> 🎙️ **Lina:** Volltreffer! Frage drei: Beim Ziehen ohne Zurücklegen und ohne Beachtung der Reihenfolge, welche Formel aus dem Urnenmodell greift da? Kurz überlegen.
+>
+> 🎧 **Alex:** Das ist der Lotto-Fall, also Kombination ohne Wiederholung: der Binomialkoeffizient n über k!
+>
+> 🎙️ **Lina:** Drei von drei! Letzte Frage, Frage vier: Wie viel Prozent der Daten liegen bei einer Normalverteilung im Bereich von plus minus zwei Standardabweichungen um den Erwartungswert? Kurz überlegen.
+>
+> 🎧 **Alex:** Ein Sigma war rund achtundsechzig Prozent, zwei Sigma sind rund fünfundneunzig Prozent, genau gesagt fünfundneunzig Komma vier Prozent!
+>
+> 🎙️ **Lina:** Vier von vier, absolut prüfungsreif! Hier kommt dein kurzes Takeaway für den Kopf: In der Vektorgeometrie liefern Skalarprodukt den Winkel, Kreuzprodukt den Normalenvektor und die Fläche, und die Hessesche Normalform jeden Abstand im Schlaf.
+>
+> 🎧 **Alex:** In der Stochastik ordnest du jede Zählaufgabe ins Urnenmodell ein, löst Drei-M-Aufgaben über das Gegenereignis und lässt dich dank dem Satz von Bayes niemals von seltenen Grundraten täuschen. Bleib dran, in der nächsten Folge zünden wir die Physik!
 >
 
 ---

@@ -9,10 +9,10 @@ status: "offen"
 
 # 🎧 EP13: pH, Puffer, Daniell-Element, Funktionelle Gruppen & Biomoleküle
 
-> [!abstract] Audio-Episode (Lokal generiert mit Piper Neural TTS)
+> [!abstract] Audio-Episode (OverSimplified / Science-of-Everything Edition – Lokal generiert mit Chatterbox Multilingual AI)
 > - **Fach:** Chemie
 > - **Hosts:** Lina (Passerelle-Coachin) & Alex (GIBB-TALS-Absolvent)
-> - **Länge:** ca. 11 Minuten (58 Dialog-Wechsel, 1573 Wörter)
+> - **Länge:** ca. 16 Minuten (80 Dialog-Wechsel, 2342 Wörter)
 > - **Enthält:** Stoff-Erklärung mit Technik-Analogien, Eselsbrücken, Prüfungsfallen-Alarm & 3-Fragen-Schnell-Quiz!
 
 ## ▶️ Jetzt anhören
@@ -24,121 +24,165 @@ status: "offen"
 ---
 
 > [!note]- Vollständiges Transkript zum Mitlesen & Nachschlagen
-> 🎙️ **Lina:** Willkommen zu Passerelle auf die Ohren! Heute knacken wir den zweiten grossen Chemie-Block, nämlich Säuren und Basen, Redoxreaktionen, Elektrochemie und die gesamte Organik.
+> 🎙️ **Lina:** Alex, stell dir vor, du atmest jetzt aus lauter Prüfungsnervosität dreissig Sekunden lang viel zu schnell. Weisst du, was chemisch gerade in deinen Adern passiert?
 >
-> 🎧 **Alex:** Hallo zusammen! Ganz ehrlich, Lina, bei p H Werten, Spannungsreihen und diesen ganzen Endungen wie ol, al, on bekomme ich manchmal Knoten im Kopf. Aber genau dafür sind wir ja da.
+> 🎧 **Alex:** Ich kriege vermutlich Schwindel, kippe vom Stuhl und verpasse die Chemieprüfung? Aber sag mir nicht, dass ich mich gerade selbst vergifte!
 >
-> 🎙️ **Lina:** Absolut! Und das Geniale ist, du als Techniker wirst heute richtig aufblühen, weil fast alles auf dem Prinzip von Geben und Nehmen basiert. Fangen wir direkt mit den Säuren und Basen nach Brønsted und Lowry an.
+> 🎙️ **Lina:** Fast! Dein Blut hat normalerweise einen exakten pH-Wert von sieben komma vier. Wenn du hyperventilierst, bläst du zu viel Kohlenstoffdioxid ab, dein Blut wird basischer, und wenn es auf sieben komma acht klettert, ist Feierabend.
 >
-> 🎧 **Alex:** Okay, Brønsted-Lowry. Da geht es um Protonen, also um H plus Ionen, oder?
+> 🎧 **Alex:** Moment mal, sieben komma vier bis sieben komma acht sind nur null komma vier Punkte Unterschied! Mein Körper läuft also mit engeren Toleranzen als eine Schweizer Präzisionsfräse?
 >
-> 🎙️ **Lina:** Genau richtig! Eine Säure ist ein Protonendonator, sie gibt also ein Proton ab. Eine Base ist ein Protonenakzeptor, sie nimmt dieses Proton auf.
+> 🎙️ **Lina:** Genau deshalb überlebst du nur dank eines genialen chemischen Puffers! Willkommen zu Episode dreizehn: Säure-Base, Elektrochemie, Organik und Biomoleküle. Heute knacken wir den gesamten zweiten Chemie-Block der Passerelle.
 >
-> 🎧 **Alex:** Als Eselsbrücke merke ich mir immer: Donator klingt wie Blutspender, der gibt etwas ab. Und Akzeptor akzeptiert, nimmt also etwas an.
+> 🎧 **Alex:** Ich bin bereit! Schnallen wir uns an und starten direkt mit Säuren und Basen. Was muss ich an der Prüfung als allererstes über Brönsted und Lowry wissen?
 >
-> 🎙️ **Lina:** Perfekte Eselsbrücke! Und was ist mit Stoffen wie Wasser, die sowohl ein Proton abgeben als auch eines aufnehmen können?
+> 🎙️ **Lina:** Ganz simpel: Eine Säure nach Brönsted ist ein Protonendonator, sie gibt also ein Wasserstoff-Ion ab. Eine Base ist ein Protonenakzeptor, sie schnappt sich dieses Proton sofort weg.
 >
-> 🎧 **Alex:** Das sind die Ampholyte! Wie Amphibien, die an Land und im Wasser leben können, spielen Ampholyte in beiden Teams.
+> 🎧 **Alex:** Wie ein Rugby-Pass! Die Säure wirft den Ball, die Base fängt ihn. Und wer den Ball gerade losgeworden ist, könnte ihn theoretisch ja wieder fangen.
 >
-> 🎙️ **Lina:** Stark! Jetzt kommen wir zur p H Skala. Der p H Wert ist der negative dekadische Logarithmus der Oxoniumionen-Konzentration, also von H drei O plus. Was bedeutet das praktisch, wenn der p H Wert um eins sinkt?
+> 🎙️ **Lina:** Volltreffer! Genau das sind korrespondierende Säure-Base-Paare. Gibt Salzsäure ihr Proton ab, bleibt das Chlorid-Ion als korrespondierende Base übrig. Und es gibt sogar Doppelagenten, die beides können: die Ampholyte.
 >
-> 🎧 **Alex:** Weil es ein Logarithmus zur Basis zehn ist, heisst ein p H Schritt immer Faktor zehn! Wenn der p H von drei auf zwei sinkt, ist die Lösung zehnmal saurer.
+> 🎧 **Alex:** Lass mich raten: Wasser ist der berühmteste Ampholyt überhaupt! Es kann ein Proton aufnehmen und zum Oxonium-Ion werden, oder eines abgeben und zum Hydroxid-Ion werden.
 >
-> 🎙️ **Lina:** Volltreffer! Und genau da trennt sich die Spreu vom Weizen bei starken und schwachen Säuren. Starke Säuren wie Salzsäure oder Schwefelsäure geben ihre Protonen im Wasser praktisch vollständig ab.
+> 🎙️ **Lina:** Richtig! Selbst in völlig reinem Wasser spielen die Moleküle ständig Protonen-Pingpong miteinander. Das nennt man Autoprotolyse. Das Ionenprodukt des Wassers liegt bei fünfundzwanzig Grad Celsius bei zehn hoch minus vierzehn.
 >
-> 🎧 **Alex:** Und schwache Säuren wie Essigsäure oder Kohlensäure sind ein bisschen geiziger. Die geben nur einen kleinen Teil ihrer Protonen ab und stellen ein chemisches Gleichgewicht ein.
+> 🎧 **Alex:** Und genau aus diesem Exponenten vierzehn entsteht unsere pH-Skala von null bis vierzehn! Weil der pH-Wert der negative dekadische Logarithmus der Oxonium-Konzentration ist.
 >
-> 🎙️ **Lina:** Genau! Das misst man mit dem p K S Wert. Merk dir einfach: Je kleiner der p K S Wert, desto stärker ist die Säure. Genauso wie bei der p H Skala bedeutet klein gleich stark sauer.
+> 🎙️ **Lina:** Genau, und pH plus pOH ergibt immer vierzehn! Erste wichtige Merkhilfe: Weil die Skala logarithmisch ist, bedeutet ein einziger pH-Schritt nach unten eine zehnmal höhere Säurekonzentration. Zwei Schritte sind schon Faktor hundert!
 >
-> 🎧 **Alex:** Super logisch! Und wie finde ich im Labor heraus, wie viel Säure in einer unbekannten Lösung steckt? Mit einer Titration, oder?
+> 🎧 **Alex:** Krass, das ist wie bei Dezibel in der Akustik oder der Richterskala bei Erdbeben! Und wie unterscheide ich an der Prüfung eine starke Säure von einer schwachen?
 >
-> 🎙️ **Lina:** Richtig! Bei der Säure-Base-Titration tropfst du eine bekannte Base, zum Beispiel Natronlauge, langsam zur Säure, bis alle Säureteilchen genau neutralisiert sind. Diesen Punkt nennt man Äquivalenzpunkt.
+> 🎙️ **Lina:** Starke Säuren wie Salzsäure geben fast hundert Prozent ihrer Protonen ab. Schwache Säuren wie Essigsäure sind geizig, da bleibt ein Gleichgewicht bestehen. Gemessen wird das am pKs-Wert: Je kleiner der pKs-Wert, desto stärker die Säure!
 >
-> 🎧 **Alex:** Warte mal, da liegt doch immer ein p H Wert von sieben vor, oder etwa nicht?
+> 🎧 **Alex:** Eselsbrücke Nummer eins: Kleiner pKs bedeutet grosse Kraft! So wie ein kleines Rennauto mit riesigem Turbo. Aber was passiert, wenn ich eine Säure im Labor genau abmessen will?
 >
-> 🎙️ **Lina:** Prüfungsfallen-Alarm Nummer eins! Der Äquivalenzpunkt liegt nur dann bei p H sieben, wenn du eine starke Säure mit einer starken Base titrierst. Titrierst du aber eine schwache Säure wie Essigsäure mit starker Natronlauge, entsteht am Äquivalenzpunkt die konjugierte Base Acetat, und die reagiert leicht basisch.
+> 🎙️ **Lina:** Dann machst du eine Titration! Du tropfst eine Masslösung mit bekannter Konzentration langsam dazu und misst den pH-Wert. Am Äquivalenzpunkt sind Säure und Base exakt vollständig miteinander umgesetzt.
 >
-> 🎧 **Alex:** Ach krass, genau da wäre ich reingefallen! Dann liegt der Äquivalenzpunkt also über sieben, irgendwo bei acht bis neun, und man braucht einen Indikator wie Phenolphthalein.
+> 🎧 **Alex:** Und jetzt kommt sicher der legendäre Halbäquivalenzpunkt ins Spiel, den unsere Lehrer immer rot unterstreichen!
 >
-> 🎙️ **Lina:** Ganz genau! Und direkt daneben liegt ein Lieblings-Thema der Prüfungen: Pufferlösungen. Ein Puffer besteht aus einer schwachen Säure und ihrer konjugierten Base in ähnlicher Menge. Er fängt zugegebene Säuren oder Basen ab, sodass der p H Wert fast stabil bleibt.
+> 🎙️ **Lina:** Absolut! Wenn genau die Hälfte einer schwachen Säure neutralisiert ist, liegen gleich viel Säure und korrespondierende Base vor. Dort gilt die goldene Regel: pH ist exakt gleich pKs! Und genau in diesem flachen Bereich der Kurve wirkt ein Puffer.
 >
-> 🎧 **Alex:** Wie ein Stossdämpfer am Auto, der Schläge abfedert! Und das bekannteste Beispiel ist doch unser Blutpuffer.
+> 🎧 **Alex:** Ein Puffer ist also eine Mischung aus einer schwachen Säure und ihrer korrespondierenden Base, die kleine Mengen fremder Säure oder Base einfach wegschluckt, wie ein Stossdämpfer im Auto!
 >
-> 🎙️ **Lina:** Ja! Der Kohlensäure-Hydrogencarbonat-Puffer hält den p H Wert unseres Blutes extrem stabil zwischen sieben Komma drei fünf und sieben Komma vier fünf. Würde er stärker abweichen, würden unsere Enzyme denaturieren und es wäre lebensgefährlich.
+> 🎙️ **Lina:** Perfekter Vergleich! In deinem Blut macht das der Kohlensäure-Hydrogencarbonat-Puffer. Er hält dich eisern bei sieben komma vier. Kommt beim Sprinten Milchsäure ins Blut, fängt das Hydrogencarbonat die Protonen ab, und du atmest einfach mehr Kohlenstoffdioxid aus.
 >
-> 🎧 **Alex:** Mega spannend! Jetzt wechseln wir die Spielwiese: Bei Säure-Base fliegen Protonen hin und her, und bei Redoxreaktionen fliegen Elektronen.
+> 🎧 **Alex:** Mein Körper ist echt ein fahrendes Chemielabor! Aber wechseln wir das Thema, bevor ich wieder an Hyperventilation denke: Elektrochemie und Redoxreaktionen! Da fliegen keine Protonen mehr, sondern Elektronen.
 >
-> 🎙️ **Lina:** Genau! Redox steht für Reduktion und Oxidation. Bei der Oxidation gibt ein Teilchen Elektronen ab, seine Oxidationszahl steigt also. Bei der Reduktion nimmt ein Teilchen Elektronen auf, seine Oxidationszahl sinkt.
+> 🎙️ **Lina:** Exakt! Bei Redoxreaktionen findet immer eine Elektronenübertragung statt. Oxidation bedeutet Elektronenabgabe, Reduktion bedeutet Elektronenaufnahme. Beide laufen immer gekoppelt ab, denn Elektronen schweben nicht einfach frei in der Gegend herum.
 >
-> 🎧 **Alex:** Da habe ich eine geniale Eselsbrücke: Reduktion reduziert die Oxidationszahl! Und wenn die Zahl sinkt, müssen ja negativ geladene Elektronen dazugekommen sein.
+> 🎧 **Alex:** Hier habe ich meine Lieblings-Eselsbrücke aus der Berufsmaturität: O-A-R-A! Oxidation ist Abgabe, Reduktion ist Aufnahme. Und wer Elektronen abgibt, dessen Oxidationszahl steigt!
 >
-> 🎙️ **Lina:** Die ist goldwert! Und um Oxidationszahlen sicher zu bestimmen, reichen vier Basisregeln: Reine Elemente haben immer null. Fluor hat in Verbindungen immer minus eins. Wasserstoff hat fast immer plus eins, und Sauerstoff fast immer minus zwei.
+> 🎙️ **Lina:** Super! Für die Oxidationszahlen an der Prüfung brauchst du nur vier Blitzregeln: Reinstoffe haben null, Fluor hat immer minus eins, Wasserstoff fast immer plus eins und Sauerstoff fast immer minus zwei. Die Summe ergibt immer die Gesamtladung.
 >
-> 🎧 **Alex:** Und die Summe aller Oxidationszahlen in einem Molekül muss gleich seiner Gesamtladung sein. Damit kann man jede unbekannte Oxidationszahl einfach wie eine kleine Gleichung auflösen.
+> 🎧 **Alex:** Und wenn ich diese Elektronen nicht direkt überspringen lasse, sondern über ein Kabel zwinge, habe ich plötzlich eine Batterie gebaut! Das berühmte Daniell-Element.
 >
-> 🎙️ **Lina:** Absolut! Und wenn wir eine Redoxreaktion räumlich trennen und die Elektronen durch ein Kabel schicken, haben wir eine Batterie! Das Schulbuch-Beispiel ist das Daniell-Element aus einer Zink-Halbzelle und einer Kupfer-Halbzelle.
+> 🎙️ **Lina:** Genau! Links taucht ein Zinkstab in Zinksulfat-Lösung, rechts ein Kupferstab in Kupfersulfat-Lösung. Zink ist unedler als Kupfer, also löst sich Zink auf und schickt Elektronen durch das Kabel hinüber zum Kupfer.
 >
-> 🎧 **Alex:** Da kommt mein Elektrotechnik-Herz ins Hüpfen! Zink ist unedler als Kupfer, es hat also in der elektrochemischen Spannungsreihe das negativere Standardpotenzial, rund minus null Komma sieben sechs Volt.
+> 🎧 **Alex:** Moment, damit der Stromkreis nicht nach einer Millisekunde wegen Ladungsstau zusammenbricht, brauche ich dazwischen noch ein Diaphragma oder eine Salzbrücke, durch die Ionen wandern können!
 >
-> 🎙️ **Lina:** Richtig! Deshalb will Zink seine Elektronen unbedingt loswerden. Die Zinkelektrode wird oxidiert, sie löst sich langsam auf und liefert Elektronen. Sie ist der Minuspol und gleichzeitig die Anode.
+> 🎙️ **Lina:** Richtig gedacht, Techniker! Jetzt kommt eine superwichtige Eselsbrücke für die Elektroden: An der Anode findet immer die Oxidation statt, an der Kathode immer die Reduktion. Merkwort: AnOx und RedKat!
 >
-> 🎧 **Alex:** Die Elektronen fliessen dann durch das Kabel zur Kupferelektrode, dem Pluspol, wo Kupferionen aus der Lösung reduziert werden und sich als festes Kupfer abscheiden. Und die Gesamtspannung berechne ich mit E null Katode minus E null Anode, also plus null Komma drei vier minus minus null Komma sieben sechs gibt ein Komma eins Volt!
+> 🎧 **Alex:** AnOx und RedKat merke ich mir sofort! In der galvanischen Zelle wie dem Daniell-Element ist die Anode also der Minuspol, weil dort die Elektronen entstehen, und die Kathode der Pluspol.
 >
-> 🎙️ **Lina:** Perfekt gerechnet! Vergiss in der Prüfung bloss die Salzbrücke oder das Diaphragma nicht, die für den Ionenausgleich zwischen den beiden Halbzellen sorgen, sonst bricht der Stromfluss sofort ab.
+> 🎙️ **Lina:** Und wie gross die Spannung ist, verrät dir die elektrochemische Spannungsreihe! Du nimmst das Standardpotenzial der Kathode minus das Standardpotenzial der Anode. Bei Kupfer plus null komma drei vier Volt minus Zink minus null komma sieben sechs Volt gibt das genau eins komma eins Volt.
 >
-> 🎧 **Alex:** Und was passiert bei einer Elektrolyse, zum Beispiel wenn ich einen Akku wieder auflade oder Wasser in Wasserstoff und Sauerstoff spalte?
+> 🎧 **Alex:** Wait a second! Diese Werte gelten ja nur bei Standardbedingungen von einem Mol pro Liter. Was ist, wenn die Konzentration anders ist?
 >
-> 🎙️ **Lina:** Da zwingst du mit einer äusseren Stromquelle die Redoxreaktion in die umgekehrte Richtung. Und jetzt kommt Prüfungsfallen-Alarm Nummer zwei: Bei der Elektrolyse vertauschen sich Plus- und Minuspol im Vergleich zur Batterie!
+> 🎙️ **Lina:** Dann greift die Nernst-Gleichung! Du musst für die Passerelle vor allem die Idee dahinter verstehen: Verdünnst du die Ionenlösung an einer Halbzelle, sinkt ihr Potenzial. So kannst du sogar eine Batterie aus zwei gleichen Metallen mit verschiedenen Konzentrationen bauen!
 >
-> 🎧 **Alex:** Warte mal, wie merke ich mir dann, was Anode und was Katode ist?
+> 🎧 **Alex:** Eine Konzentrationszelle! Und im echten Leben steckt Elektrochemie ja überall: Im Lithium-Ionen-Akku meines Smartphones wandern Lithium-Ionen beim Laden und Entladen zwischen Graphit und Metalloxid hin und her.
 >
-> 🎙️ **Lina:** Ganz einfach mit dem eisernen Gesetz der Elektrochemie: Anode ist immer Oxidation, und Katode ist immer Reduktion! Merk dir die Vokale und Konsonanten: A und O sind beides Vokale, also Anode gleich Oxidation. K und R sind beides Konsonanten, also Katode gleich Reduktion.
+> 🎙️ **Lina:** Genau, und in einer Brennstoffzelle reagieren Wasserstoff und Sauerstoff kontrolliert zu reinem Wasser und elektrischem Strom. Fun Fact: Auf den Apollo-Mondmissionen haben die Astronauten tatsächlich das Abwasser aus ihren Brennstoffzellen getrunken!
 >
-> 🎧 **Alex:** A wie Anode, O wie Oxidation, K wie Katode, R wie Reduktion. Das vergesse ich in hundert Jahren nicht mehr!
+> 🎧 **Alex:** Weltraum-Recycling vom Feinsten! Aber Elektrochemie hat auch eine dunkle Seite: Korrosion. Wenn mein Fahrrad im Regen steht, bildet sich ein winziges Lokalelement und das Eisen rostet weg.
 >
-> 🎙️ **Lina:** Sehr gut! Dann machen wir jetzt den Sprung in die organische Chemie, die Chemie des Kohlenstoffs. Warum kann Kohlenstoff überhaupt Millionen verschiedener Moleküle bauen?
+> 🎙️ **Lina:** Und wie schützen Ingenieure riesige Ozeanschiffe aus Stahl vor genau diesem Rost? Sie schrauben fette Blöcke aus unedlerem Zink oder Magnesium an den Rumpf! Diese Opferanode oxidiert freiwillig zuerst und rettet den teuren Stahl.
 >
-> 🎧 **Alex:** Weil Kohlenstoff vierbindig ist! Er ist wie der ultimative Lego-Stein mit vier Noppen, mit dem man Ketten, Verzweigungen, Ringe und sogar Mehrfachbindungen bauen kann.
+> 🎧 **Alex:** Geniale Technik! Und wenn ich die ganze galvanische Zelle umdrehe und von aussen Strom hineinpresse, bin ich bei der Elektrolyse, richtig? Zum Beispiel um Aluminium zu gewinnen oder meinen Akku wieder aufzuladen.
 >
-> 🎙️ **Lina:** Genau! Bei den reinen Kohlenwasserstoffen unterscheiden wir drei Familien: Alkane haben nur Einfachbindungen und sind gesättigt, ihre Endung ist an, wie Methan oder Ethan. Alkene haben mindestens eine Doppelbindung und enden auf en. Alkine haben mindestens eine Dreifachbindung und enden auf in.
+> 🎙️ **Lina:** Exakt! Bei der Elektrolyse erzwingst du eine freiwillig nicht ablaufende Redoxreaktion. Und jetzt aufgepasst: AnOx und RedKat gelten immer noch, aber die Polung dreht sich um! Die Anode ist bei der Elektrolyse der Pluspol und die Kathode der Minuspol.
 >
-> 🎧 **Alex:** Super einfach nach dem Alphabet: A, E, I für eins, zwei, drei Bindungen! Und was war nochmal Isomerie?
+> 🎧 **Alex:** Und wie viel Metall sich dabei abscheidet, berechnet man mit dem Faraday-Gesetz: Die abgeschiedene Stoffmenge ist direkt proportional zur geflossenen elektrischen Ladung, also Stromstärke mal Zeit!
 >
-> 🎙️ **Lina:** Isomere sind Moleküle mit genau derselben Summenformel, aber unterschiedlicher Struktur oder räumlicher Anordnung. Wie wenn du aus denselben zehn Lego-Steinen einmal ein Haus und einmal ein Auto baust. Dadurch haben sie oft ganz andere Siedepunkte oder Eigenschaften.
+> 🎙️ **Lina:** Richtig! Für ein Mol einfach geladener Ionen brauchst du exakt eine Faraday-Konstante, das sind rund sechsundneunzigtausendfünfhundert Coulomb. Doppelte Ladung am Ion bedeutet doppelten Strombedarf.
 >
-> 🎧 **Alex:** Und richtig spannend wird es ja erst, wenn funktionelle Gruppen dazukommen, also Sauerstoff oder Stickstoff. Lass uns die wichtigsten im Schnelldurchlauf sortieren!
+> 🎧 **Alex:** Elektrochemie sitzt wie geschmiert! Jetzt machen wir den grossen Sprung in die Organische Chemie. Warum dreht sich dort eigentlich alles nur um das eine Element Kohlenstoff?
 >
-> 🎙️ **Lina:** Machen wir! Erstens: Alkohole haben eine Hydroxylgruppe, also O H, und enden auf ol, wie Ethanol. Zweitens: Aldehyde haben eine Carbonylgruppe, also ein doppelt gebundenes Sauerstoffatom am Kettenende, und enden auf al.
+> 🎙️ **Lina:** Weil Kohlenstoff der ultimative Lego-Stein des Universums ist! Er hat vier Valenzelektronen, bildet extrem stabile Bindungen zu sich selbst und kann je nach Hybridisierung drei völlig verschiedene Geometrien annehmen.
 >
-> 🎧 **Alex:** Und wenn diese Carbonylgruppe nicht am Ende, sondern mitten in der Kette sitzt, ist es ein Keton mit der Endung on, wie Aceton!
+> 🎧 **Alex:** Lass mich testen, ob ich die Hybridisierungen noch draufhabe: Einfachbindung ist s-p-drei, das gibt einen Tetraeder mit hundertneun komma fünf Grad. Doppelbindung ist s-p-zwei, flach trigonal-planar mit hundertzwanzig Grad. Dreifachbindung ist s-p, kerzengerade linear mit hundertachtzig Grad!
 >
-> 🎙️ **Lina:** Genau! Viertens: Carbonsäuren haben die Carboxylgruppe, also C O O H, und reagieren sauer, wie Essigsäure. Fünftens: Amine enthalten Stickstoff, ähnlich wie Ammoniak, und reagieren basisch.
+> 🎙️ **Lina:** Perfekt heruntergerattert! Und damit Chemiker weltweit nicht den Überblick über Millionen Moleküle verlieren, gibt es die Iupac-Nomenklatur: Längste Kohlenstoffkette suchen, so nummerieren, dass die Hauptgruppe die kleinste Zahl kriegt, und Seitenketten alphabetisch auflisten.
 >
-> 🎧 **Alex:** Und sechstens die Ester! Die entstehen, wenn eine Carbonsäure mit einem Alkohol reagiert und dabei Wasser abgespalten wird. Das ist eine Kondensationsreaktion, und viele Ester riechen super fruchtig nach Banane oder Apfel.
+> 🎧 **Alex:** Aber selbst mit gleicher Summenformel können völlig unterschiedliche Stoffe entstehen! Das nennt man Isomerie. Da gibt es drei Hauptarten, die an der Passerelle geliebt werden.
 >
-> 🎙️ **Lina:** Bravo! Und zum Schluss noch die drei grossen Biomolekül-Klassen, die alle auf genau diesen Gruppen aufbauen. Erstens Kohlenhydrate wie Glucose als Einfachzucker oder Stärke und Cellulose als lange Ketten aus Glucose.
+> 🎙️ **Lina:** Genau! Erstens die Konstitutionsisomerie: Die Atome sind einfach anders verknüpft, etwa gerade Kette statt verzweigt. Zweitens die Cis-Trans-Isomerie an starren Doppelbindungen: Stehen zwei Gruppen auf derselben Seite, heisst es cis, gegenüber heisst es trans.
 >
-> 🎧 **Alex:** Zweitens Fette! Chemisch gesehen sind Fette einfach Triester aus dem dreiwertigen Alkohol Glycerin und drei Fettsäuren. Haben die Fettsäuren Doppelbindungen, sind sie ungesättigt und meist flüssig wie Olivenöl.
+> 🎧 **Alex:** Und drittens die Enantiomerie, also die Chiralität! Ein Kohlenstoffatom mit vier verschiedenen Nachbarn bildet zwei Moleküle, die sich verhalten wie linke und rechte Hand: exakt spiegelbildlich, aber nicht deckungsgleich.
 >
-> 🎙️ **Lina:** Und drittens Proteine: Das sind lange Ketten aus Aminosäuren, die über Peptidbindungen verknüpft sind. Eine Peptidbindung ist übrigens auch eine Kondensation zwischen der Carboxylgruppe der einen und der Aminogruppe der nächsten Aminosäure.
+> 🎙️ **Lina:** Dazu ein krasser Fun Fact und eine tragische Geschichtslektion: Beim Duftstoff Limonen riecht das eine Spiegelbild nach Zitrone und das andere nach Orange! Beim Schlafmittel Contergan in den späten Fünfzigerjahren half das eine Spiegelbild gegen Schwangerschaftsübelkeit, während das andere schwerste Fehlbildungen bei Babys auslöste.
 >
-> 🎧 **Alex:** Warte mal, das ergibt plötzlich total Sinn! Die ganze Biochemie benutzt einfach die funktionellen Gruppen, die wir gerade gelernt haben.
+> 🎧 **Alex:** Das vergisst man nie wieder! Gleiche Atome, gleiche Bindungen, nur spiegelverkehrt, und der Effekt kippt von Heilung zu Katastrophe. Gehen wir kurz durch die wichtigsten Kohlenwasserstoffe!
 >
-> 🎙️ **Lina:** Genau so ist es! Zeit für unser Schnell-Quiz! Drei knackige Prüfungsfragen für dich, Alex. Frage eins: Eine Lösung hat den p H Wert vier, eine zweite hat den p H Wert sechs. Um welchen Faktor ist die erste Lösung saurer? Kurz überlegen...
+> 🎙️ **Lina:** Alkane haben nur Einfachbindungen und sind reaktionsträge. Alkene haben Doppelbindungen, Alkine Dreifachbindungen. Und dann gibt es noch den Superstar der Aromaten: Benzol, ein flacher Sechsring mit delokalisierten Pi-Elektronen.
 >
-> 🎧 **Alex:** Zwei p H Stufen Unterschied, jede Stufe ist Faktor zehn, also zehn mal zehn macht hundertmal saurer!
+> 🎧 **Alex:** Genau, bei Benzol gibt es keine echten einzelnen Doppelbindungen, sondern eine gemeinsame Elektronenwolke über und unter dem Ring. Das macht ihn durch Mesomerie extrem stabil!
 >
-> 🎙️ **Lina:** Richtig! Frage zwei: Bei einer Elektrolyse, an welcher Elektrode findet die Oxidation statt, an der Anode oder an der Katode? Kurz überlegen...
+> 🎙️ **Lina:** Wunderbar! Jetzt kommt der Speedrun durch alle funktionellen Gruppen, denn sie bestimmen den Charakter jedes Moleküls. Starten wir mit Sauerstoff: Eine Hydroxylgruppe macht einen Alkohol. Ein Sauerstoff zwischen zwei Kohlenstoffen ist ein Ether.
 >
-> 🎧 **Alex:** A und O sind Vokale: Immer an der Anode, egal ob Batterie oder Elektrolyse!
+> 🎧 **Alex:** Dann kommt die Carbonylgruppe, also ein doppelt gebundener Sauerstoff am Kohlenstoff. Sitzt sie am Kettenende, habe ich einen Aldehyd. Sitzt sie mitten in der Kette, ist es ein Keton wie Aceton!
 >
-> 🎙️ **Lina:** Perfekt! Und Frage drei: Welche zwei Stoffklassen reagieren bei einer Veresterung miteinander, und welches kleine Molekül wird dabei abgespalten? Kurz überlegen...
+> 🎙️ **Lina:** Weiter geht es: Die Carboxylgruppe macht eine Carbonsäure wie Essigsäure. Reagiert sie mit einem Alkohol, entsteht ein wunderbar fruchtig riechender Ester! Und mit Stickstoff bekommen wir Amine als organische Basen, sowie Amide, die unsere Proteine zusammenhalten.
 >
-> 🎧 **Alex:** Eine Carbonsäure reagiert mit einem Alkohol zu einem Ester, und dabei wird Wasser abgespalten!
+> 🎧 **Alex:** Okay, die Stoffklassen sitzen! Jetzt zu den fünf wichtigsten Reaktionstypen der Organik. Wenn ich ein Alkan mit Brom im hellen Licht mische, passiert eine radikalische Substitution: Ein Wasserstoff wird einfach gegen Brom ausgetauscht.
 >
-> 🎙️ **Lina:** Drei von drei Punkten! Fassen wir kurz zusammen: Säuren spenden Protonen, p H Schritte sind Zehnerpotenzen, Puffer stabilisieren den p H Wert, bei Redox fliessen Elektronen mit Anode gleich Oxidation, und in der Organik bestimmen Bindungen und funktionelle Gruppen alles von Alkan bis Protein. Bis zur nächsten Folge!
+> 🎙️ **Lina:** Genau! Bei einem Alken brauchst du nicht einmal Licht, da reicht braunes Bromwasser. Die Doppelbindung klappt auf und schnappt sich beide Bromatome: Das nennt man elektrophile Addition, und die sofortige Entfärbung ist der klassische Nachweis für Doppelbindungen!
 >
-> 🎧 **Alex:** Danke Lina, Chemie sitzt! Bis gleich in Geschichte!
+> 🎧 **Alex:** Und das Gegenteil der Addition ist die Eliminierung: Ich spalte kleine Moleküle wie Wasser ab und erzeuge dabei eine neue Doppelbindung. Was ist mit der Veresterung?
+>
+> 🎙️ **Lina:** Veresterung ist eine Kondensationsreaktion: Carbonsäure plus Alkohol reagieren unter Wasserabspaltung zum Ester. Und Achtung, das ist eine Gleichgewichtsreaktion! Die Rückreaktion heisst Esterhydrolyse oder Verseifung.
+>
+> 🎧 **Alex:** Bleibt noch die Alkoholoxidation, ein absoluter Lieblingsklassiker in Prüfungen! Ein primärer Alkohol wird erst zum Aldehyd und dann zur Carbonsäure oxidiert. Ein sekundärer Alkohol stoppt beim Keton.
+>
+> 🎙️ **Lina:** Und ein tertiärer Alkohol? Der weigert sich komplett, weil am entsprechenden Kohlenstoffatom kein einziges Wasserstoffatom mehr hängt! Fun Fact: Genau auf der Oxidation von Ethanol beruhten früher die ersten Alkohol-Pusteröhrchen der Polizei, die sich von orange nach grün färbten.
+>
+> 🎧 **Alex:** Chemie direkt aus der Verkehrskontrolle! Zum Finale schauen wir noch auf die Riesenmoleküle: Biomoleküle und Kunststoffe. Starten wir mit Kohlenhydraten, Fetten und Proteinen.
+>
+> 🎙️ **Lina:** Kohlenhydrate sind unsere schnellen Energielieferanten: Einfachzucker wie Glucose, Zweifachzucker wie Haushaltszucker Saccharose und Vielfachzucker wie Stärke in Kartoffeln oder Cellulose in Holz. Der Unterschied zwischen Stärke und Cellulose ist nur die räumliche Verknüpfung, aber wir können nur Stärke verdauen!
+>
+> 🎧 **Alex:** Und Fette sind eigentlich nur riesige Dreifach-Ester aus Glycerin und drei Fettsäuren! Haben die Fettsäuren Doppelbindungen, sind sie ungesättigt, geknickt und bei Raumtemperatur flüssig wie Olivenöl.
+>
+> 🎙️ **Lina:** Genau! Kochst du Fette mit starker Lauge, machst du Seife. Seifenmoleküle sind amphiphil: Sie haben einen wasserliebenden Kopf und einen fettliebenden Schwanz. Beim Händewaschen umschliessen sie Fetttropfen in winzigen Kugeln, den Mizellen, und spülen sie weg.
+>
+> 🎧 **Alex:** Und Proteine sind lange Ketten aus Aminosäuren, verknüpft über Peptidbindungen! Von der Primärstruktur über Faltungen bis zur komplexen Quartärstruktur. Wenn ich ein Ei in die heisse Pfanne haue, denaturieren diese Proteine und werden fest und weiss.
+>
+> 🎙️ **Lina:** Richtig, Hitze, Säure oder Schwermetalle zerstören die räumliche Struktur! Und ganz ähnlich sind Kunststoffe riesige Polymerketten. Bei der Polymerisation klappen Doppelbindungen auf, bei der Polykondensation wird Wasser abgespalten, und bei der Polyaddition lagern sich Monomere ohne Nebenprodukt zusammen.
+>
+> 🎧 **Alex:** Und bei den Eigenschaften unterscheiden wir drei Typen: Thermoplaste sind unvernetzt und schmelzbar wie Trinkflaschen, Elastomere sind weitmaschig vernetzt und dehnbar wie Autoreifen, und Duroplaste sind engmaschig vernetzt, steinhart und zersetzen sich beim Erhitzen!
+>
+> 🎙️ **Lina:** Achtung, jetzt schrillt der Prüfungsfallen-Alarm! Falle eins: Viele denken, am Äquivalenzpunkt einer Titration sei der pH-Wert immer genau sieben. Falsch! Titrierst du eine schwache Säure wie Essigsäure mit starker Natronlauge, entsteht eine schwache Base, und der Äquivalenzpunkt liegt im basischen Bereich über sieben!
+>
+> 🎧 **Alex:** Falle zwei: Verwechsle niemals Anode und Minuspol! In einer Batterie ist die Anode der Minuspol, aber bei der Elektrolyse ist sie der Pluspol. Halte dich stur an AnOx und RedKat, dann passiert dir nie ein Vorzeichenfehler!
+>
+> 🎙️ **Lina:** Zeit für unser Vier-Fragen-Schnell-Quiz! Frage eins: Welche Konzentration an Oxonium-Ionen hat eine Lösung mit pH-Wert drei im Vergleich zu einer Lösung mit pH-Wert fünf? Kurz überlegen.
+>
+> 🎧 **Alex:** Zwei pH-Stufen tiefer bedeutet zehn hoch zwei, also eine hundertmal höhere Oxonium-Konzentration!
+>
+> 🎙️ **Lina:** Perfekt! Frage zwei: Welches Metall ist in einer galvanischen Zelle aus Zink und Silber die Anode, und was passiert dort? Kurz überlegen.
+>
+> 🎧 **Alex:** Zink ist viel unedler als Silber, also ist Zink die Anode. Nach AnOx wird Zink dort oxidiert, gibt Elektronen ab und löst sich auf!
+>
+> 🎙️ **Lina:** Frage drei: Warum kann man einen tertiären Alkohol mit milden Oxidationsmitteln nicht zu einem Aldehyd oder Keton oxidieren? Kurz überlegen.
+>
+> 🎧 **Alex:** Weil am Kohlenstoffatom mit der Hydroxylgruppe drei andere Kohlenstoffatome hängen und kein einziges Wasserstoffatom mehr für die Abspaltung vorhanden ist!
+>
+> 🎙️ **Lina:** Letzte Frage: Zu welcher Kunststoffklasse gehört ein Gummiband, das nach dem Dehnen sofort wieder in seine alte Form zurückschnellt? Kurz überlegen.
+>
+> 🎧 **Alex:** Ganz klar ein Elastomer, wegen seiner weitmaschigen Vernetzung der Polymerketten!
+>
+> 🎙️ **Lina:** Vier von vier, du bist bereit für die Chemie-Passerelle! Hier dein kurzes Takeaway: Säuren geben Protonen ab und Puffer stabilisieren den pH-Wert rund um den pKs-Wert. Bei Redoxreaktionen wandern Elektronen von der unedleren Anode zur edleren Kathode.
+>
+> 🎧 **Alex:** Und in der Organik bestimmen Hybridisierung, räumliche Chiralität und funktionelle Gruppen, ob ein Molekül nach Orange duftet, dein Spiegelei stockt oder dein Leben rettet! Bis zur nächsten Episode!
 >
 
 ---
