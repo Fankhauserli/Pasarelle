@@ -18,6 +18,9 @@ estimated_hours: 14
 
 # 4. Reaktionskinetik, Energetik und Chemisches Gleichgewicht
 
+> [!abstract] 🖼️ Aktivierungsenergie mit/ohne Katalysator & Reaktionsenthalpie ΔH
+> ![[Grafik_Chemie_Katalysator_Bohr.png]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Aus der Physik kennst du Energieerhaltung, Wärmeenergie und Temperatur. In der Chemie kommen drei zentrale Fragen hinzu, die streng voneinander getrennt werden müssen:
 > 1. **Energetik / Thermodynamik:** *Läuft eine Reaktion freiwillig ab und setzt sie Energie frei?* ($\Delta H, \Delta S, \Delta G$)

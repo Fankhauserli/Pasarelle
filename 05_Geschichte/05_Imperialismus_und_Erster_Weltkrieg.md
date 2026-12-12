@@ -17,6 +17,12 @@ estimated_hours: 12
 
 # 5. Imperialismus und Erster Weltkrieg (ca. 1880–1919)
 
+> [!abstract] 🖼️ Stellungskrieg an der Somme, 1916 (Erster Weltkrieg)
+> ![[Foto_GS_Erster_Weltkrieg_Schuetzengraben.jpg]]
+
+> [!tip] 🎧 Kapitel-Podcast anhören: [[EP21_Geschichte_05_Imperialismus_und_Erster_Weltkrieg|Kapitel 5: Imperialismus & Erster Weltkrieg (1880–1918)]]
+> ![[EP21_Geschichte_05_Imperialismus_und_Erster_Weltkrieg.mp3]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Der Ausbruch des Ersten Weltkriegs 1914 gilt als die **«Urkatastrophe des 20. Jahrhunderts»** (George F. Kennan), weil er direkt die Russische Revolution, den Aufstieg von Faschismus und Nationalsozialismus sowie den Zweiten Weltkrieg nach sich zog. In der Passerelle musst du über das Attentat von Sarajevo hinausblicken: Entscheidend sind die **strukturellen Motive des Hochimperialismus**, der Umbau der **europäischen Bündnissysteme** (Bismarck vs. Wilhelm II.), die **Kriegsschulddebatte (Fischer-Kontroverse)** und die tiefgreifenden Folgen des **Versailler Vertrags (1919)**.
 

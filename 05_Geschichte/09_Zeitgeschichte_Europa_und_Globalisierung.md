@@ -18,6 +18,9 @@ estimated_hours: 12
 
 # 9. Zeitgeschichte, Europäische Integration und Globalisierung (ab 1950/1991)
 
+> [!tip] 🎧 Kapitel-Podcast anhören: [[EP25_Geschichte_09_Zeitgeschichte_Europa_und_Globalisierung|Kapitel 9: Zeitgeschichte, EU, Schweiz–EU & Globalisierung]]
+> ![[EP25_Geschichte_09_Zeitgeschichte_Europa_und_Globalisierung.mp3]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Die Zeitgeschichte verbindet die Vergangenheit direkt mit den Nachrichten von heute – und baut eine besonders enge Brücke zur **Geografie** (Globalisierung, China/USA, Wirtschaftsräume). In der Passerelle-Prüfung sind Themen wie der **europäische Einigungsprozess (inkl. Schweiz–EU)**, die **Weltordnung nach 1991** (Multipolarität, 11. September, Nahostkonflikt) sowie die **historische Einordnung von Globalisierung, Digitalisierung und Klimapolitik** beliebte Aufhänger für Erörterungen und aktuelle Karikatur- oder Quellenanalysen.
 

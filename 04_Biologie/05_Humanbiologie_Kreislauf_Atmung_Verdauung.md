@@ -19,6 +19,9 @@ estimated_hours: 12
 
 # ❤️ 05 Humanbiologie: Kreislauf, Atmung, Verdauung und Niere
 
+> [!abstract] 🖼️ Anatomie des menschlichen Herzens (Wikimedia Commons)
+> ![[Foto_Bio_Herz_Anatomie.png]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > In der Humanbiologie verbinden sich alle zellulären Grundlagen zu einem grossen technischen Gesamtsystem (**Gap: sehr hoch**): Das **Herz** ist eine zweistufige Verdrängerpumpe mit Rückschlagventilen (Klappen), die **Lunge** ein riesiger Gegenstrom-/Diffusions-Wärmetauscher für Gase, der **Verdauungstrakt** ein chemischer Bioreaktor mit verschiedenen pH-Zonen, und die **Niere** eine Ultrafiltrations- und Rückgewinnungsanlage. Wenn du diese vier Organsysteme als *Ver- und Entsorgungsnetzwerk der Zellen* denkst, greift alles logisch ineinander!
 

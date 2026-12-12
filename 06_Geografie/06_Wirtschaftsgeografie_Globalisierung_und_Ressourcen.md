@@ -12,6 +12,9 @@ estimated_hours: 14
 
 # 🌐 06 Wirtschaftsgeografie, Globalisierung und Ressourcen
 
+> [!abstract] 🖼️ Strukturwandel nach Fourastié & Schweizer Grosslandschaften
+> ![[Grafik_Geo_Schweiz_und_Fourastie.png]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Als TALS-Absolvent*in kennst du wirtschaftliche Grundbegriffe vielleicht aus deinem Lehrbetrieb (Industrie/MEM, Bau, IT, Energie), hattest aber keine systematische Wirtschaftsgeografie. Dieses Kapitel liefert dir die grossen Modelle (**Fourastié**, **Standortfaktoren**, **globale Wertschöpfungsketten**) sowie die Prüfungs-Dauerbrenner **Agrobusiness vs. Subsistenz**, **Energiewende** und **Seltene Erden / Ressourcenfluch** – die perfekte Brücke zu den Fallstudien **Schweiz** ([[07_Geografie_der_Schweiz]]) und **China/USA 2027** ([[08_Regionalgeografie_China_2027_und_USA]])!
 

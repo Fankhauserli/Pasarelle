@@ -18,6 +18,12 @@ estimated_hours: 12
 
 # 7. Zweiter Weltkrieg und Holocaust (1939–1945)
 
+> [!abstract] 🖼️ UNO-Hauptsitz in New York – Friedensordnung nach 1945
+> ![[Foto_GS_UNO_Hauptsitz.jpg]]
+
+> [!tip] 🎧 Kapitel-Podcast anhören: [[EP23_Geschichte_07_Zweiter_Weltkrieg_und_Holocaust|Kapitel 7: Zweiter Weltkrieg, Holocaust & Nachkriegsordnung]]
+> ![[EP23_Geschichte_07_Zweiter_Weltkrieg_und_Holocaust.mp3]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Der Zweite Weltkrieg (ca. 60–70 Millionen Tote) und der **Holocaust (Shoah)** bilden den tiefsten Zivilisationsbruch der modernen Geschichte. In der Passerelle-Prüfung geht es nicht um militärische Schlachtendetails, sondern um **grosse historische Zusammenhänge**: Warum scheiterte die westliche **Appeasement-Politik**? Was unterschied den **Vernichtungskrieg im Osten** von früheren Kriegen? Wie vollzog sich die **Radikalisierung der Judenverfolgung** von der Entrechtung (1933) bis zur industriellen Massenvernichtung (Auschwitz)? Und welche **Nachkriegsordnung** (Jalta, Potsdam, Nürnberger Prozesse, UNO) entstand 1945?
 

@@ -20,6 +20,17 @@ estimated_hours: 110
 >   ![[EP14_Geschichte_1789_bis_1945_und_Schweiz_1848.mp3]]
 > - [[EP15_Geschichte_Kalter_Krieg_bis_Heute_und_Quellenanalyse|Kalter Krieg bis heute & Quellenanalyse]]
 >   ![[EP15_Geschichte_Kalter_Krieg_bis_Heute_und_Quellenanalyse.mp3]]
+>
+> **Dedizierte Kapitel-Podcasts (Kapitel 1–9):**
+> - [[EP17_Geschichte_01_Quellenanalyse_und_Methodik|EP17: Kapitel 1: Historische Methodik & 3-Schritt-Quellenanalyse]]
+> - [[EP18_Geschichte_02_Aufklaerung_und_Franzoesische_Revolution|EP18: Kapitel 2: Aufklärung, Französische Revolution & Wiener Kongress]]
+> - [[EP19_Geschichte_03_Industrialisierung_und_Soziale_Frage|EP19: Kapitel 3: Industrialisierung, Schweiz & Soziale Frage]]
+> - [[EP20_Geschichte_04_Schweizer_Geschichte_1848_und_Moderne_Schweiz|EP20: Kapitel 4: Schweizer Geschichte 1848 bis heute]]
+> - [[EP21_Geschichte_05_Imperialismus_und_Erster_Weltkrieg|EP21: Kapitel 5: Imperialismus & Erster Weltkrieg (1880–1918)]]
+> - [[EP22_Geschichte_06_Zwischenkriegszeit_und_Totalitarismus|EP22: Kapitel 6: Zwischenkriegszeit & Totalitarismus (NS, Faschismus, Stalin)]]
+> - [[EP23_Geschichte_07_Zweiter_Weltkrieg_und_Holocaust|EP23: Kapitel 7: Zweiter Weltkrieg, Holocaust & Nachkriegsordnung]]
+> - [[EP24_Geschichte_08_Kalter_Krieg_und_Dekolonisation|EP24: Kapitel 8: Kalter Krieg, Mauerfall & Dekolonisation]]
+> - [[EP25_Geschichte_09_Zeitgeschichte_Europa_und_Globalisierung|EP25: Kapitel 9: Zeitgeschichte, EU, Schweiz–EU & Globalisierung]]
 
 > [!abstract] 🖼️ Visueller Überblick: Geschichte & Literatur-Epochen (1700–Heute)
 > ![[Grafik_Geschichte_Deutsch_Epochenstrahl.jpg]]

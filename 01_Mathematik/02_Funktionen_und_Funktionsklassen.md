@@ -14,6 +14,9 @@ estimated_hours: 12
 
 # 02 Funktionen und Funktionsklassen
 
+> [!abstract] 🖼️ Die 6 wichtigsten Funktionsklassen der Passerelle
+> ![[Grafik_Mathe_Funktionsklassen.png]]
+
 ⬅️ [[01_Algebra_Gleichungen_und_Grundlagen|01 Algebra & Gleichungen]] | 🏠 [[00_HOME_Passerelle_2027|Dashboard]] | 📐 [[00_MOC_Mathematik|MOC Mathematik]] | ➡️ [[03_Differentialrechnung_und_Kurvendiskussion|03 Differentialrechnung]]
 
 ---

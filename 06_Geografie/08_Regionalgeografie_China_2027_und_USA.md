@@ -12,6 +12,9 @@ estimated_hours: 20
 
 # 🌏 08 Regionalgeografie: China (Sommer 2027) & USA (Winter 2027)
 
+> [!abstract] 🖼️ Drei-Schluchten-Damm am Jangtse (China 2027)
+> ![[Foto_Geo_Drei_Schluchten_Damm_China.jpg]]
+
 > [!abstract] 🖼️ Visuelle Übersicht: China 2027 (3 Geländestufen & Hu-Linie)
 > ![[Grafik_Geo_China_2027_Strukturkarte.jpg]]
 

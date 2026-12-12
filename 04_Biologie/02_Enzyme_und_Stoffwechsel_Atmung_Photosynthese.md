@@ -18,6 +18,9 @@ estimated_hours: 14
 
 # ⚡ 02 Enzyme und Stoffwechsel (Atmung & Photosynthese)
 
+> [!abstract] 🖼️ Enzymkinetik, Denaturierung & Enzymhemmung
+> ![[Grafik_Bio_Enzymkinetik_Hemmung.png]]
+
 > [!abstract] 🖼️ Visuelle Übersicht: Stoffwechsel-Kreislauf (Photosynthese & Zellatmung)
 > ![[Grafik_Bio_Zellatmung_Photosynthese.jpg]]
 

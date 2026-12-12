@@ -12,6 +12,9 @@ estimated_hours: 12
 
 # 💧 03 Hydrologie, Gletscher und Naturgefahren
 
+> [!abstract] 🖼️ Grosser Aletschgletscher (Schweizer Alpen)
+> ![[Foto_Geo_Aletschgletscher_Schweiz.jpg]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Wasser ist das verbindende Element zwischen Klima, Geomorphologie und Mensch. Mit deinem technischen Verständnis von Bilanzgleichungen (Kontinuitätsgleichung, Dichteanomalie von Wasser, Phasenübergängen) kannst du Wasserbilanzen, Gletscher-Massenbilanzen, thermohaline Meeresströmungen und Risikomodelle sofort durchschauen. Für die **Schweiz** (Wasserschloss Europas, Gletscherschmelze, Naturgefahren im Alpenraum) ist dieses Kapitel zentral!
 

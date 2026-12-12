@@ -18,6 +18,9 @@ estimated_hours: 11
 
 # 🦕 08 Evolutionsbiologie und Artbildung
 
+> [!abstract] 🖼️ Evolution: Die 3 Selektionstypen im Vergleich
+> ![[Grafik_Bio_Evolution_Immunantwort.png]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > *"Nothing in biology makes sense except in the light of evolution."* (Dobzhansky). Evolution ist der grosse verbindende Rahmen der Biologie (**Gap: sehr hoch**). Gute Nachricht für TALS-Absolvent:innen: Neben den klassischen Argumentationsstrukturen (Lamarck vs. Darwin, Homologie vs. Analogie) enthält dieses Kapitel mit dem **Hardy-Weinberg-Gleichgewicht** ($p^2 + 2pq + q^2 = 1$) eine herrlich mathematische **Populationsgenetik-Rechnung**, bei der du mit deinem Algebra- und Stochastik-Wissen sichere Punkte abräumen kannst!
 

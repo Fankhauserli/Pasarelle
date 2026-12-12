@@ -16,6 +16,9 @@ estimated_hours: 5
 
 # 04 Elektrostatik und Elektrischer Strom
 
+> [!abstract] 🖼️ Kondensator Lade- & Entladekurve (Zeitkonstante τ = R·C)
+> ![[Grafik_Physik_Thermo_Kondensator.png]]
+
 > **Navigation:** [[03_Thermodynamik_und_Waermelehre|⬅️ Kapitel 03]] | [[00_MOC_Physik|📚 MOC Physik]] | [[05_Magnetismus_und_Elektromagnetische_Induktion|Nächstes Kapitel ➡️]] | [[00_HOME_Passerelle_2027|🏠 Home]]
 
 ---

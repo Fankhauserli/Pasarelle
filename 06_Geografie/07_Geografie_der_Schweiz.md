@@ -12,6 +12,9 @@ estimated_hours: 15
 
 # 🇨🇭 07 Geografie der Schweiz
 
+> [!abstract] 🖼️ Die 3 Grosslandschaften der Schweiz (Jura, Mittelland, Alpen)
+> ![[Grafik_Geo_Schweiz_und_Fourastie.png]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Die **Schweiz** ist in **jeder einzelnen Passerelle-Prüfung** ein garantierter Schwerpunkt! Hier laufen alle bisherigen Kapitel zusammen: Plattentektonik & Gesteine ([[01_Plattentektonik_Vulkanismus_und_Geomorphologie]]), Föhn & Inversion ([[02_Atmosphaere_Wetter_und_Klimazonen]]), Wasserschloss & Gletscher ([[03_Hydrologie_Gletscher_und_Naturgefahren]]), Demografie & Zuwanderung ([[04_Bevoelkerungsgeografie_und_Demografie]]), Raumplanung & RPG ([[05_Urbanisierung_Siedlungs_und_Raumplanung]]) sowie Wirtschaft & Energie ([[06_Wirtschaftsgeografie_Globalisierung_und_Ressourcen]]). Mit dem **Schweizer Weltatlas** (Schweiz-Karten ganz vorne!) kannst du hier extrem sicher punkten.
 

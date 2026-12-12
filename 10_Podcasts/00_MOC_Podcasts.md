@@ -1,15 +1,15 @@
 ---
-title: "Passerelle auf die Ohren – Alle 16 Audio-Podcasts"
+title: "Passerelle auf die Ohren – Alle 25 Audio-Podcasts"
 subject: "Podcasts"
 tags: [passerelle2027, moc, podcast, audio]
 ---
 
 [[00_HOME_Passerelle_2027|🏠 Master Dashboard]] | [[00_MOC_Grafiken_und_Infografiken|🖼️ Alle Grafiken]] | [[00_MOC_Probetests|📝 Probetests]]
 
-# 🎧 Passerelle auf die Ohren – Alle 16 Lern-Podcasts
+# 🎧 Passerelle auf die Ohren – Alle 25 Lern-Podcasts
 
 > [!tip] Perfekt für auditive Lerner (Zug, Bus, Gym, Spaziergang & iPad)
-> Alle **16 Episoden (~2.5 Stunden Gesamtspielzeit)** wurden **100 % lokal mit Neural-AI-TTS (Piper)** als lebendiges **2-Host-Gespräch** zwischen **Lina** (Passerelle-Coachin) und **Alex** (GIBB-TALS-Absolvent) produziert – komplett mit Technik-Analogien, Eselsbrücken, *Prüfungsfallen-Alarm* und *3-Fragen-Schnell-Quiz*!
+> Alle **25 Episoden (~4 Stunden Gesamtspielzeit — inkl. eigenem Podcast für jedes Geschichte-Kapitel!)** wurden **100 % lokal mit Neural-AI-TTS (Piper)** als lebendiges **2-Host-Gespräch** zwischen **Lina** (Passerelle-Coachin) und **Alex** (GIBB-TALS-Absolvent) produziert – komplett mit Technik-Analogien, Eselsbrücken, *Prüfungsfallen-Alarm* und *3-Fragen-Schnell-Quiz*!
 
 ---
 
@@ -56,6 +56,27 @@ tags: [passerelle2027, moc, podcast, audio]
   ![[EP15_Geschichte_Kalter_Krieg_bis_Heute_und_Quellenanalyse.mp3]]
 - **EP16:** [[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich|Deutsch-Epochen, Essay-Strategie, Englisch C1 & Mündliche Prüfung]]
   ![[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich.mp3]]
+
+
+### 🏛️ Geschichte Spezial – Alle 9 Kapitel einzeln (EP17–EP25)
+- **EP17:** [[EP17_Geschichte_01_Quellenanalyse_und_Methodik|Kapitel 1: Historische Methodik & 3-Schritt-Quellenanalyse]] (→ [[01_Historische_Methodik_und_Quellenanalyse]])
+  ![[EP17_Geschichte_01_Quellenanalyse_und_Methodik.mp3]]
+- **EP18:** [[EP18_Geschichte_02_Aufklaerung_und_Franzoesische_Revolution|Kapitel 2: Aufklärung, Französische Revolution & Wiener Kongress]] (→ [[02_Aufklaerung_und_Franzoesische_Revolution]])
+  ![[EP18_Geschichte_02_Aufklaerung_und_Franzoesische_Revolution.mp3]]
+- **EP19:** [[EP19_Geschichte_03_Industrialisierung_und_Soziale_Frage|Kapitel 3: Industrialisierung, Schweiz & Soziale Frage]] (→ [[03_Industrialisierung_und_Soziale_Frage]])
+  ![[EP19_Geschichte_03_Industrialisierung_und_Soziale_Frage.mp3]]
+- **EP20:** [[EP20_Geschichte_04_Schweizer_Geschichte_1848_und_Moderne_Schweiz|Kapitel 4: Schweizer Geschichte 1848 bis heute]] (→ [[04_Schweizer_Geschichte_1848_und_Moderne_Schweiz]])
+  ![[EP20_Geschichte_04_Schweizer_Geschichte_1848_und_Moderne_Schweiz.mp3]]
+- **EP21:** [[EP21_Geschichte_05_Imperialismus_und_Erster_Weltkrieg|Kapitel 5: Imperialismus & Erster Weltkrieg (1880–1918)]] (→ [[05_Imperialismus_und_Erster_Weltkrieg]])
+  ![[EP21_Geschichte_05_Imperialismus_und_Erster_Weltkrieg.mp3]]
+- **EP22:** [[EP22_Geschichte_06_Zwischenkriegszeit_und_Totalitarismus|Kapitel 6: Zwischenkriegszeit & Totalitarismus (NS, Faschismus, Stalin)]] (→ [[06_Zwischenkriegszeit_und_Totalitarismus]])
+  ![[EP22_Geschichte_06_Zwischenkriegszeit_und_Totalitarismus.mp3]]
+- **EP23:** [[EP23_Geschichte_07_Zweiter_Weltkrieg_und_Holocaust|Kapitel 7: Zweiter Weltkrieg, Holocaust & Nachkriegsordnung]] (→ [[07_Zweiter_Weltkrieg_und_Holocaust]])
+  ![[EP23_Geschichte_07_Zweiter_Weltkrieg_und_Holocaust.mp3]]
+- **EP24:** [[EP24_Geschichte_08_Kalter_Krieg_und_Dekolonisation|Kapitel 8: Kalter Krieg, Mauerfall & Dekolonisation]] (→ [[08_Kalter_Krieg_und_Dekolonisation]])
+  ![[EP24_Geschichte_08_Kalter_Krieg_und_Dekolonisation.mp3]]
+- **EP25:** [[EP25_Geschichte_09_Zeitgeschichte_Europa_und_Globalisierung|Kapitel 9: Zeitgeschichte, EU, Schweiz–EU & Globalisierung]] (→ [[09_Zeitgeschichte_Europa_und_Globalisierung]])
+  ![[EP25_Geschichte_09_Zeitgeschichte_Europa_und_Globalisierung.mp3]]
 
 ---
 

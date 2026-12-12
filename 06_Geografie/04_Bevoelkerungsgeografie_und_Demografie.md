@@ -12,6 +12,9 @@ estimated_hours: 12
 
 # 👥 04 Bevölkerungsgeografie und Demografie
 
+> [!abstract] 🖼️ Die 3 Grundtypen von Alterspyramiden (Pyramide, Glocke, Urne)
+> ![[Grafik_Geo_Bevoelkerungspyramiden.png]]
+
 > [!abstract] 🖼️ Visuelle Übersicht: 5-Phasen-Modell des Demografischen Übergangs
 > ![[Grafik_Geo_Demografischer_Uebergang.png]]
 

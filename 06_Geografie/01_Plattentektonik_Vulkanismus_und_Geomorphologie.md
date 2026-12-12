@@ -12,6 +12,9 @@ estimated_hours: 14
 
 # 🌋 01 Plattentektonik, Vulkanismus und Geomorphologie
 
+> [!abstract] 🖼️ Beispiel Schichtvulkan / Stratovulkan (Mount Fuji)
+> ![[Foto_Geo_Vulkan_Stratovulkan.jpg]]
+
 > [!abstract] 🖼️ Visuelle Übersicht: Plattentektonik & Subduktionszone
 > ![[Grafik_Geo_Plattentektonik_Subduktion.jpg]]
 

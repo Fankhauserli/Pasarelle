@@ -18,6 +18,12 @@ estimated_hours: 12
 
 # 8. Kalter Krieg und Dekolonisation (1945–1991)
 
+> [!abstract] 🖼️ Fall der Berliner Mauer, November 1989
+> ![[Foto_GS_Berliner_Mauer_1989.jpg]]
+
+> [!tip] 🎧 Kapitel-Podcast anhören: [[EP24_Geschichte_08_Kalter_Krieg_und_Dekolonisation|Kapitel 8: Kalter Krieg, Mauerfall & Dekolonisation]]
+> ![[EP24_Geschichte_08_Kalter_Krieg_und_Dekolonisation.mp3]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Der Kalte Krieg prägte über vier Jahrzehnte nicht nur Europa (Teilung Deutschlands, Berliner Mauer), sondern die gesamte Welt durch nukleare Abschreckung und blutige **Stellvertreterkriege** in Asien, Afrika und Lateinamerika. Parallel dazu zerbrachen die europäischen Kolonialreiche (**Dekolonisation**). In der Passerelle-Prüfung musst du die **Konjunktur des Kalten Krieges** (Konfrontation → Entspannung → Zweiter Kalter Krieg → friedliche Revolution 1989) als dynamischen Prozess erklären und den Zusammenhang zwischen **Ost-West-Konflikt** und **Nord-Süd-Konflikt (Dekolonisation)** herstellen können.
 

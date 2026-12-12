@@ -16,6 +16,9 @@ estimated_hours: 20
 
 # 01 Advanced Grammar: Complete C1 Reference
 
+> [!abstract] 🖼️ Complete Visual Map of All 12 English Tenses
+> ![[Grafik_Englisch_12_Tenses.png]]
+
 Grammatical accuracy at **CEFR C1** is not merely about avoiding basic errors; it is about using complex syntactic structures—such as inversion, participle clauses, mixed conditionals, and subtle aspectual contrasts—to express nuance, precision, and academic register.
 
 > [!tip] GIBB Technische BM (TALS) Kontext

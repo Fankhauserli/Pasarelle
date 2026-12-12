@@ -1,12 +1,12 @@
 ---
-title: "Visuelle Lern-Galerie – Alle 19 Grafiken & Diagramme"
+title: "Visuelle Lern-Galerie – Alle 38 Grafiken & Fotos & Diagramme"
 subject: "Grafiken"
 tags: [passerelle2027, moc, grafiken, visuell]
 ---
 
 [[00_HOME_Passerelle_2027|🏠 Master Dashboard]] | [[00_MOC_Podcasts|🎧 Alle Podcasts]] | [[00_MOC_Probetests|📝 Probetests]]
 
-# 🖼️ Visuelle Lern-Galerie – Alle 19 Infografiken & Diagramme
+# 🖼️ Visuelle Lern-Galerie – Alle 38 Infografiken, Diagramme & Historischen Fotos & Diagramme
 
 Alle Grafiken sind direkt in die jeweiligen Fachkapitel eingebettet und hier zusätzlich als schnelle visuelle Wiederholungs-Galerie gesammelt.
 
@@ -81,6 +81,35 @@ Alle Grafiken sind direkt in die jeweiligen Fachkapitel eingebettet und hier zus
 ## 🏛️ Geschichte & 📖 Deutsch
 ### Epochenstrahl: Geschichte & Deutsche Literatur (1700 – Heute) → [[00_MOC_Geschichte]] · [[01_Literaturgeschichte_Epochen_Ueberblick]]
 ![[Grafik_Geschichte_Deutsch_Epochenstrahl.jpg]]
+
+---
+
+## 🆕 Erweiterte Wissenschafts-Diagramme & Historische Fotos (19 weitere Bilder)
+
+### 🧬 Biologie & ⚡ Physik & 🧪 Chemie & 🧮 Mathe
+- **Enzymkinetik & Hemmung** ([[02_Enzyme_und_Stoffwechsel_Atmung_Photosynthese]]): ![[Grafik_Bio_Enzymkinetik_Hemmung.png]]
+- **Menschliches Herz** ([[05_Humanbiologie_Kreislauf_Atmung_Verdauung]]): ![[Foto_Bio_Herz_Anatomie.png]]
+- **Selektionstypen & Immunantwort** ([[07_Immunsystem_und_Gesundheit]] · [[08_Evolutionsbiologie_und_Artbildung]]): ![[Grafik_Bio_Evolution_Immunantwort.png]]
+- **Die 6 Funktionsklassen** ([[02_Funktionen_und_Funktionsklassen]]): ![[Grafik_Mathe_Funktionsklassen.png]]
+- **Thermodynamik p-V & Kondensator** ([[03_Thermodynamik_und_Waermelehre]] · [[04_Elektrostatik_und_Elektrischer_Strom]]): ![[Grafik_Physik_Thermo_Kondensator.png]]
+- **Aktivierungsenergie & Bohr-Atommodell** ([[01_Atombau_Orbitalmodell_und_PSE]] · [[04_Reaktionskinetik_Energetik_und_Gleichgewicht]]): ![[Grafik_Chemie_Katalysator_Bohr.png]]
+
+### 🌍 Geografie & 🏛️ Geschichte (Historische Originalfotos)
+- **Alterspyramiden** ([[04_Bevoelkerungsgeografie_und_Demografie]]): ![[Grafik_Geo_Bevoelkerungspyramiden.png]]
+- **Schweiz 3 Grosslandschaften & Fourastié** ([[06_Wirtschaftsgeografie_Globalisierung_und_Ressourcen]] · [[07_Geografie_der_Schweiz]]): ![[Grafik_Geo_Schweiz_und_Fourastie.png]]
+- **Schichtvulkan Mount Fuji** ([[01_Plattentektonik_Vulkanismus_und_Geomorphologie]]): ![[Foto_Geo_Vulkan_Stratovulkan.jpg]]
+- **Grosser Aletschgletscher** ([[03_Hydrologie_Gletscher_und_Naturgefahren]]): ![[Foto_Geo_Aletschgletscher_Schweiz.jpg]]
+- **Drei-Schluchten-Damm China 2027** ([[08_Regionalgeografie_China_2027_und_USA]]): ![[Foto_Geo_Drei_Schluchten_Damm_China.jpg]]
+- **Sturm auf die Bastille 1789** ([[02_Aufklaerung_und_Franzoesische_Revolution]]): ![[Foto_GS_Bastille_1789.jpg]]
+- **Dampfmaschine / Industrialisierung** ([[03_Industrialisierung_und_Soziale_Frage]]): ![[Foto_GS_Dampfmaschine_Industrialisierung.jpg]]
+- **Schweizer Bundesverfassung 1848** ([[04_Schweizer_Geschichte_1848_und_Moderne_Schweiz]]): ![[Foto_GS_Schweiz_Bundesverfassung_1848.jpg]]
+- **Schützengraben 1. Weltkrieg 1916** ([[05_Imperialismus_und_Erster_Weltkrieg]]): ![[Foto_GS_Erster_Weltkrieg_Schuetzengraben.jpg]]
+- **UNO-Hauptsitz nach 1945** ([[07_Zweiter_Weltkrieg_und_Holocaust]]): ![[Foto_GS_UNO_Hauptsitz.jpg]]
+- **Fall der Berliner Mauer 1989** ([[08_Kalter_Krieg_und_Dekolonisation]]): ![[Foto_GS_Berliner_Mauer_1989.jpg]]
+
+### 📖 Deutsch & 🇬🇧 Englisch
+- **Freytags Dramen-Pyramide** ([[03_Dramatik_Dramentheorie_und_Szenenanalyse]]): ![[Grafik_Deutsch_Freytag_Drama.png]]
+- **12 English Tenses Visual Map** ([[01_Advanced_Grammar_C1_Reference]]): ![[Grafik_Englisch_12_Tenses.png]]
 
 ---
 

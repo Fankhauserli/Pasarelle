@@ -18,6 +18,9 @@ estimated_hours: 10
 
 # 🛡️ 07 Immunsystem und Gesundheit
 
+> [!abstract] 🖼️ Immunantwort (Primär- vs. Sekundärantwort) & Selektionstypen
+> ![[Grafik_Bio_Evolution_Immunantwort.png]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Das Immunsystem war in der TALS kein Thema (**Gap: sehr hoch**), ist aber an der Passerelle äusserst beliebt – besonders seit den Debatten rund um **Viren, mRNA-Impfstoffe und Antibiotikaresistenzen**. Stell dir das Immunsystem wie eine **mehrstufige Cybersecurity-Architektur** vor: Zuerst die Firewall (Haut & Schleimhäute), dann ein allgemeiner Virenscanner (unspezifische Abwehr mit Fresszellen), und schliesslich ein hochspezialisiertes, lernfähiges Abwehrteam (spezifische Abwehr mit B- und T-Zellen) samt Langzeit-Signaturdatenbank (Gedächtniszellen)!
 

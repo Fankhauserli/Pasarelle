@@ -17,6 +17,9 @@ estimated_hours: 14
 
 # Kapitel 3: Dramatik — Dramentheorie und Szenenanalyse
 
+> [!abstract] 🖼️ Geschlossenes 5-Akt-Drama (Freytags Pyramide)
+> ![[Grafik_Deutsch_Freytag_Drama.png]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Während Romane oder Kurzgeschichten an der BM zumindest gelegentlich gelesen werden, kommt die systematische **Dramentheorie** (Aristoteles, Freytags Pyramide, offenes Drama, Brechts Episches Theater, Dürrenmatts Tragikomödie) an der TALS kaum vor (**BM-Gap: hoch**). Für die Passerelle ist Dramatik jedoch zentral — sowohl für die **mündliche Prüfung** (Fast jede Werkliste enthält mindestens ein Drama von Lessing, Goethe, Schiller, Büchner, Brecht, Frisch oder Dürrenmatt!) als auch als Option für die schriftliche Textanalyse.
 

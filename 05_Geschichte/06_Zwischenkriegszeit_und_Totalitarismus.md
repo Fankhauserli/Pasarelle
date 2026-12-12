@@ -19,6 +19,9 @@ estimated_hours: 14
 
 # 6. Zwischenkriegszeit und Totalitarismus (1918–1939)
 
+> [!tip] 🎧 Kapitel-Podcast anhören: [[EP22_Geschichte_06_Zwischenkriegszeit_und_Totalitarismus|Kapitel 6: Zwischenkriegszeit & Totalitarismus (NS, Faschismus, Stalin)]]
+> ![[EP22_Geschichte_06_Zwischenkriegszeit_und_Totalitarismus.mp3]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Dieses Kapitel hat den grössten BM-Gap im Fach Geschichte! In der Passerelle geht es weit über «Hitler kam 1933 an die Macht» hinaus. Du musst die **strukturellen Ursachen des Scheiterns der Weimarer Republik** präzise analysieren, die **Totalitarismustheorie** (Hannah Arendt, Carl J. Friedrich) anwenden und die drei grossen Diktaturen der Zwischenkriegszeit – **Nationalsozialismus (Deutschland)**, **Faschismus (Italien)** und **Stalinismus (UdSSR)** – systematisch anhand ihrer Ideologien, Herrschaftstechniken und Unterschiede vergleichen können.
 

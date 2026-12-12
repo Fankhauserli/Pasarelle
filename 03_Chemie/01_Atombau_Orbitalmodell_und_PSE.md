@@ -17,6 +17,9 @@ estimated_hours: 10
 
 # 1. Atombau, Orbitalmodell und Periodensystem (PSE)
 
+> [!abstract] 🖼️ Bohrsches Atommodell (Energieniveaus) & Aktivierungsenergie
+> ![[Grafik_Chemie_Katalysator_Bohr.png]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Aus dem Physik- und Werkstoffkundeunterricht kennst du bereits den grundlegenden Aufbau von Atomen (Protonen, Neutronen, Elektronen), Isotope sowie das Bohrsche Schalenmodell. **Neu bzw. deutlich vertieft für die Passerelle** sind das **quantenmechanische Orbitalmodell** (die vier Quantenzahlen $n, l, m_l, m_s$, Formen von s-, p- und d-Orbitalen), das systematische Aufstellen von **Elektronenkonfigurationen** (inklusive Ionen und Übergangsmetallen) sowie die physikalische Begründung der **periodischen Trends** im PSE (Atomradius, Ionisierungsenergie, Elektronegativität) über die effektive Kernladung.
 

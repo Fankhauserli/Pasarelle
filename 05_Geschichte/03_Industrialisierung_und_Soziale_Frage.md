@@ -18,6 +18,12 @@ estimated_hours: 12
 
 # 3. Industrialisierung und Soziale Frage (ca. 1760–1914)
 
+> [!abstract] 🖼️ Dampfmaschine nach James Watt – Motor der Industrialisierung
+> ![[Foto_GS_Dampfmaschine_Industrialisierung.jpg]]
+
+> [!tip] 🎧 Kapitel-Podcast anhören: [[EP19_Geschichte_03_Industrialisierung_und_Soziale_Frage|Kapitel 3: Industrialisierung, Schweiz & Soziale Frage]]
+> ![[EP19_Geschichte_03_Industrialisierung_und_Soziale_Frage.mp3]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Als technische BM-Absolventin oder -Absolvent hast du einen grossen Heimvorteil bei den technischen Innovationen der Industrialisierung (Dampfmaschine, Thermodynamik, Elektrotechnik, Maschinenbau). In der Passerelle-Prüfung liegt der Fokus jedoch auf der **Gesellschafts- und Wirtschaftsgeschichte**: Warum startete die Industrielle Revolution ausgerechnet in Grossbritannien? Wie veränderte die Fabrik die Arbeits- und Lebenswelt (Soziale Frage)? Und wie prallten **Wirtschaftsliberalismus** (Adam Smith) und **Sozialismus/Marxismus** (Karl Marx) als konkurrierende Antworten aufeinander?
 

@@ -18,6 +18,12 @@ estimated_hours: 14
 
 # 4. Schweizer Geschichte: Von 1798 über 1848 zur modernen Schweiz
 
+> [!abstract] 🖼️ Schweizerische Bundesverfassung von 1848
+> ![[Foto_GS_Schweiz_Bundesverfassung_1848.jpg]]
+
+> [!tip] 🎧 Kapitel-Podcast anhören: [[EP20_Geschichte_04_Schweizer_Geschichte_1848_und_Moderne_Schweiz|Kapitel 4: Schweizer Geschichte 1848 bis heute]]
+> ![[EP20_Geschichte_04_Schweizer_Geschichte_1848_und_Moderne_Schweiz.mp3]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Aus der Staatskunde der BM kennst du die Grundstrukturen der heutigen Schweiz (Bundesrat, National- und Ständerat, Referendum, Initiative). In der Passerelle Geschichte musst du jedoch **historisch erklären**, *wie* und *warum* diese Institutionen entstanden sind (Kompromiss nach dem Sonderbundskrieg 1847!), wie tief die sozialen Konflikte im **Generalstreik 1918** waren und wie kontrovers die **Rolle der Schweiz im Zweiten Weltkrieg** (Réduit, Flüchtlingspolitik, Bergier-Bericht) sowie die **Europapolitik** seit 1992 diskutiert werden. Schweizer Geschichte ist in der Passerelle-Prüfung fast immer stark vertreten!
 

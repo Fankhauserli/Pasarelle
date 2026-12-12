@@ -18,6 +18,12 @@ estimated_hours: 12
 
 # 2. Aufklärung, Französische Revolution und Wiener Kongress (ca. 1650–1815)
 
+> [!abstract] 🖼️ Sturm auf die Bastille, 14. Juli 1789 (Jean-Pierre Houël)
+> ![[Foto_GS_Bastille_1789.jpg]]
+
+> [!tip] 🎧 Kapitel-Podcast anhören: [[EP18_Geschichte_02_Aufklaerung_und_Franzoesische_Revolution|Kapitel 2: Aufklärung, Französische Revolution & Wiener Kongress]]
+> ![[EP18_Geschichte_02_Aufklaerung_und_Franzoesische_Revolution.mp3]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Die Schlagworte «Freiheit, Gleichheit, Brüderlichkeit», der Sturm auf die Bastille und Napoleon sind dir aus der Schule vertraut. Für die Passerelle reicht aber das blosse Nacherzählen der Ereignisse nicht aus. Du musst die **staatstheoretischen Ideen der Aufklärung** (Locke, Montesquieu, Rousseau) präzise unterscheiden können, die **Radikalisierungsdynamik** der Französischen Revolution (von der konstitutionellen Monarchie zum Jakobinerterror) erklären und die **langfristigen strukturellen Folgen** Napoleons und des Wiener Kongresses für Europa und die Schweiz einordnen können.
 

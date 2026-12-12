@@ -16,6 +16,9 @@ estimated_hours: 6
 
 # 03 Thermodynamik und Wärmelehre
 
+> [!abstract] 🖼️ p-V-Diagramm (Zustandsänderungen) & Kondensator-Kurven
+> ![[Grafik_Physik_Thermo_Kondensator.png]]
+
 > **Navigation:** [[02_Arbeit_Energie_Impuls_und_Drehbewegung|⬅️ Kapitel 02]] | [[00_MOC_Physik|📚 MOC Physik]] | [[04_Elektrostatik_und_Elektrischer_Strom|Nächstes Kapitel ➡️]] | [[00_HOME_Passerelle_2027|🏠 Home]]
 
 ---

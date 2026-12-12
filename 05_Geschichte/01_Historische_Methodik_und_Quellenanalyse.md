@@ -16,6 +16,9 @@ estimated_hours: 10
 
 # 1. Historische Methodik und Quellenanalyse
 
+> [!tip] 🎧 Kapitel-Podcast anhören: [[EP17_Geschichte_01_Quellenanalyse_und_Methodik|Kapitel 1: Historische Methodik & 3-Schritt-Quellenanalyse]]
+> ![[EP17_Geschichte_01_Quellenanalyse_und_Methodik.mp3]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > In der Technischen Berufsmaturität liegt der Fokus häufig auf dem Verstehen von Fakten, Abläufen und staatskundlichen Zusammenhängen. In der Passerelle-Prüfung Geschichte ist hingegen die **systematische Quellenanalyse** das wichtigste Handwerkszeug: Rund 50–70 % der Punkte hängen davon ab, ob du historische Texte, Reden, Karikaturen, Plakate oder Statistiken **methodisch sauber** auswerten und kritisch beurteilen kannst. Dieses Kapitel ist daher dein Fundament für alle folgenden Epochenkapitel.
 
