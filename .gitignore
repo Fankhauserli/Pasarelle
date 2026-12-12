@@ -1,0 +1,10 @@
+# Obsidian device-specific layout & cache (prevents Linux <-> iPad merge conflicts)
+.obsidian/workspace.json
+.obsidian/workspace-mobile.json
+.obsidian/cache
+.obsidian/plugins/obsidian-git/obsidian_askpass.sh
+
+# OS & trash files
+.trash/
+.DS_Store
+Thumbs.db
