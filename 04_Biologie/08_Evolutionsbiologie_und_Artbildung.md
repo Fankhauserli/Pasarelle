@@ -18,6 +18,9 @@ estimated_hours: 11
 
 # 🦕 08 Evolutionsbiologie und Artbildung
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP04_Biologie_Evolution_und_Oekologie|EP04: Evolution & Ökologie]]
+> ![[EP04_Biologie_Evolution_und_Oekologie.mp3]]
+
 > [!abstract] 🖼️ Evolution: Die 3 Selektionstypen im Vergleich
 > ![[Grafik_Bio_Evolution_Immunantwort.png]]
 

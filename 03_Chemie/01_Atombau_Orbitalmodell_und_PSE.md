@@ -17,6 +17,9 @@ estimated_hours: 10
 
 # 1. Atombau, Orbitalmodell und Periodensystem (PSE)
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP12_Chemie_Atombau_Bindungen_und_Gleichgewicht|EP12: Atombau, VSEPR & Gleichgewicht]]
+> ![[EP12_Chemie_Atombau_Bindungen_und_Gleichgewicht.mp3]]
+
 > [!abstract] 🖼️ Bohrsches Atommodell (Energieniveaus) & Aktivierungsenergie
 > ![[Grafik_Chemie_Katalysator_Bohr.png]]
 

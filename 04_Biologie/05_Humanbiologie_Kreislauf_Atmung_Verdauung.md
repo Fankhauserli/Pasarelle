@@ -19,6 +19,9 @@ estimated_hours: 12
 
 # ❤️ 05 Humanbiologie: Kreislauf, Atmung, Verdauung und Niere
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP03_Biologie_Mensch_Nerven_Hormone_Immunsystem|EP03: Mensch, Nerven, Hormone & Immunsystem]]
+> ![[EP03_Biologie_Mensch_Nerven_Hormone_Immunsystem.mp3]]
+
 > [!abstract] 🖼️ Anatomie des menschlichen Herzens (Wikimedia Commons)
 > ![[Foto_Bio_Herz_Anatomie.png]]
 

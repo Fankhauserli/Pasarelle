@@ -15,6 +15,9 @@ estimated_hours: 18
 
 # 05 Vektorgeometrie im Raum
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP09_Mathematik_Vektorgeometrie_und_Stochastik|EP09: 3D-Vektorgeometrie & Stochastik]]
+> ![[EP09_Mathematik_Vektorgeometrie_und_Stochastik.mp3]]
+
 > [!abstract] 🖼️ Visuelle Übersicht: Ebene, Normalenvektor & Abstand (HNF) im 3D-Raum
 > ![[Grafik_Mathe_Vektorgeometrie_3D.png]]
 

@@ -17,6 +17,9 @@ estimated_hours: 6
 
 # 05 Magnetismus und Elektromagnetische Induktion
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP10_Physik_Mechanik_Thermo_und_Elektrizitaet|EP10: Mechanik, Thermodynamik & Induktion]]
+> ![[EP10_Physik_Mechanik_Thermo_und_Elektrizitaet.mp3]]
+
 > [!abstract] 🖼️ Visuelle Übersicht: Induktion, Sammellinse & Doppelspalt
 > ![[Grafik_Physik_Induktion_Optik_Kern.jpg]]
 

@@ -12,6 +12,9 @@ estimated_hours: 20
 
 # 🌏 08 Regionalgeografie: China (Sommer 2027) & USA (Winter 2027)
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP07_Geografie_China_2027_und_USA_Spezial|EP07: China 2027 Spezial (+ USA)]]
+> ![[EP07_Geografie_China_2027_und_USA_Spezial.mp3]]
+
 > [!abstract] 🖼️ Drei-Schluchten-Damm am Jangtse (China 2027)
 > ![[Foto_Geo_Drei_Schluchten_Damm_China.jpg]]
 

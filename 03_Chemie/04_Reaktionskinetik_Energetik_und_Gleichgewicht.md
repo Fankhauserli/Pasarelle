@@ -18,6 +18,9 @@ estimated_hours: 14
 
 # 4. Reaktionskinetik, Energetik und Chemisches Gleichgewicht
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP12_Chemie_Atombau_Bindungen_und_Gleichgewicht|EP12: Atombau, VSEPR & Gleichgewicht]]
+> ![[EP12_Chemie_Atombau_Bindungen_und_Gleichgewicht.mp3]]
+
 > [!abstract] 🖼️ Aktivierungsenergie mit/ohne Katalysator & Reaktionsenthalpie ΔH
 > ![[Grafik_Chemie_Katalysator_Bohr.png]]
 

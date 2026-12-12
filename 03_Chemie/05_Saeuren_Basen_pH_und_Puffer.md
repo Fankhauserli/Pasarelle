@@ -18,6 +18,9 @@ estimated_hours: 16
 
 # 5. Säuren, Basen, pH-Berechnungen und Puffersysteme
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP13_Chemie_Saeure_Base_Redox_und_Organik|EP13: Säure-Base, Redox & Organik]]
+> ![[EP13_Chemie_Saeure_Base_Redox_und_Organik.mp3]]
+
 > [!abstract] 🖼️ Visuelle Übersicht: Exakte Säure-Base-Titrationskurve
 > ![[Grafik_Chemie_Titrationskurve_Exakt.png]]
 

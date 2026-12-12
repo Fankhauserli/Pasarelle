@@ -12,6 +12,9 @@ estimated_hours: 14
 
 # 🌐 06 Wirtschaftsgeografie, Globalisierung und Ressourcen
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP06_Geografie_Mensch_Stadt_Wirtschaft_Schweiz|EP06: Demografie, Stadt, Wirtschaft & Schweiz]]
+> ![[EP06_Geografie_Mensch_Stadt_Wirtschaft_Schweiz.mp3]]
+
 > [!abstract] 🖼️ Strukturwandel nach Fourastié & Schweizer Grosslandschaften
 > ![[Grafik_Geo_Schweiz_und_Fourastie.png]]
 

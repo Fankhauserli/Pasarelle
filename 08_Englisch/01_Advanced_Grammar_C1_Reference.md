@@ -16,6 +16,9 @@ estimated_hours: 20
 
 # 01 Advanced Grammar: Complete C1 Reference
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich|EP16: English C1 Tips, Essays & Oral Exam]]
+> ![[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich.mp3]]
+
 > [!abstract] 🖼️ Complete Visual Map of All 12 English Tenses
 > ![[Grafik_Englisch_12_Tenses.png]]
 

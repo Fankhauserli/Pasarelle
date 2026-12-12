@@ -17,6 +17,9 @@ estimated_hours: 12
 
 # 🔬 01 Zellbiologie und Biomembranen
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP01_Biologie_Zelle_und_Stoffwechsel|EP01: Zelle, Osmose, Enzyme & Stoffwechsel]]
+> ![[EP01_Biologie_Zelle_und_Stoffwechsel.mp3]]
+
 > [!abstract] 🖼️ Visuelle Übersicht: Tierzelle vs. Pflanzenzelle
 > ![[Grafik_Bio_Zelle_Tier_vs_Pflanze.jpg]]
 

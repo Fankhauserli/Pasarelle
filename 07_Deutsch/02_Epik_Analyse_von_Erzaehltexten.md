@@ -17,6 +17,12 @@ estimated_hours: 14
 
 # Kapitel 2: Epik — Analyse von Erzähltexten
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich|EP16: Deutsch-Epochen, Essay & Mündlich]]
+> ![[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich.mp3]]
+
+> [!abstract] 🖼️ Die 4 Erzählperspektiven (Stanzel / Genette)
+> ![[Grafik_Sprachen_Epik_PEEL.png]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > An der Technischen BM werden Erzähltexte meist inhaltlich besprochen («Was passiert?», grobe Unterscheidung von Ich- und Er-Erzähler). Für die **Passerelle** reicht das nicht aus (**BM-Gap: hoch**). Du musst das wissenschaftliche Analyseinstrumentarium der **Narratologie (Erzähltheorie nach Stanzel und Genette)** präzise beherrschen: Du unterscheidest sauber zwischen Autor, Erzähler und Figur, analysierst Zeitgestaltung, Raumsymbolik und Formen der Redewiedergabe (insbesondere die **erlebte Rede**!) und begründest stets deren **Wirkung und Deutungsfunktion**.
 

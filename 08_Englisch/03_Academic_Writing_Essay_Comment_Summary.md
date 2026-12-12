@@ -18,6 +18,12 @@ estimated_hours: 25
 
 # 03 Academic Writing: Essay, Comment & Summary
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich|EP16: English C1 Tips, Essays & Oral Exam]]
+> ![[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich.mp3]]
+
+> [!abstract] 🖼️ English C1 Writing: The PEEL Paragraph Blueprint
+> ![[Grafik_Sprachen_Epik_PEEL.png]]
+
 Text production typically accounts for **50% to 60% of the written Passerelle English exam**. Examiners do not expect native-speaker perfection, nor do they reward overly flowery, convoluted prose. They reward **clarity of thought, persuasive structure, academic register, cohesive paragraphing, and grammatical/lexical accuracy at C1 level**.
 
 > [!tip] GIBB Technische BM (TALS) Kontext

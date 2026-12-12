@@ -17,6 +17,12 @@ estimated_hours: 6
 
 # 02 Arbeit, Energie, Impuls, Drehbewegung und Hydrostatik
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP10_Physik_Mechanik_Thermo_und_Elektrizitaet|EP10: Mechanik, Thermodynamik & Induktion]]
+> ![[EP10_Physik_Mechanik_Thermo_und_Elektrizitaet.mp3]]
+
+> [!abstract] 🖼️ Energieerhaltung (E_pot + E_kin = konstant) & Wurfbewegung
+> ![[Grafik_Physik_Wurf_Energie.png]]
+
 > **Navigation:** [[01_Kinematik_und_Dynamik_Mechanik|⬅️ Kapitel 01]] | [[00_MOC_Physik|📚 MOC Physik]] | [[03_Thermodynamik_und_Waermelehre|Nächstes Kapitel ➡️]] | [[00_HOME_Passerelle_2027|🏠 Home]]
 
 ---

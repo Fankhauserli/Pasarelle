@@ -19,6 +19,12 @@ estimated_hours: 13
 
 # 🧪 04 Klassische Genetik, Meiose und Gentechnik
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP02_Biologie_Genetik_DNA_und_Gentechnik|EP02: DNA, Proteinbiosynthese, Mendel & CRISPR]]
+> ![[EP02_Biologie_Genetik_DNA_und_Gentechnik.mp3]]
+
+> [!abstract] 🖼️ 2. Mendelsche Regel (Punnett-Quadrat 3:1) & Mitose vs. Meiose
+> ![[Grafik_Bio_Mendel_Mitose_Meiose.png]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Dieses Kapitel ist dein **Punkte-Garant** an der Passerelle! Zwar ist es für dich inhaltlich neu (**Gap: sehr hoch**), aber die klassische Genetik (Mendel-Regeln, Kreuzungsschemata, Stammbaumanalysen) ist reine **angewandte Kombinatorik und Logik** (direkte Verbindung zu [[07_Stochastik_Kombinatorik_und_Wahrscheinlichkeit]]!). Wer das Ausschlussverfahren für Stammbäume und die Grundlagen der Meiose sauber beherrscht, holt hier nahezu 100 % der Punkte.
 

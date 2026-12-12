@@ -12,6 +12,9 @@ estimated_hours: 14
 
 # 🌋 01 Plattentektonik, Vulkanismus und Geomorphologie
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP05_Geografie_Erde_Klima_und_Wasser|EP05: Plattentektonik, Klima, Föhn & Wasser]]
+> ![[EP05_Geografie_Erde_Klima_und_Wasser.mp3]]
+
 > [!abstract] 🖼️ Beispiel Schichtvulkan / Stratovulkan (Mount Fuji)
 > ![[Foto_Geo_Vulkan_Stratovulkan.jpg]]
 

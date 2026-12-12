@@ -17,6 +17,9 @@ estimated_hours: 12
 
 # 3. Stöchiometrie und Chemische Reaktionen
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP12_Chemie_Atombau_Bindungen_und_Gleichgewicht|EP12: Atombau, VSEPR & Gleichgewicht]]
+> ![[EP12_Chemie_Atombau_Bindungen_und_Gleichgewicht.mp3]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Als TALS-Absolvent bist du im Umgang mit Gleichungen, Verhältnissen und physikalischen Einheiten sehr stark. Das ist dein grösster Vorteil in diesem Kapitel! **Neu bzw. entscheidend für die Passerelle** ist die konsequente Übersetzung zwischen makroskopischen Messgrössen (Masse $m$, Gasvolumen $V$, Konzentration $c$) und der zentralen chemischen Grösse **Stoffmenge $n$ (in $\text{mol}$)** sowie das sichere Erkennen von **limitierenden Reaktanden (Unterschuss/Überschuss)** und **prozentualer Ausbeute**.
 

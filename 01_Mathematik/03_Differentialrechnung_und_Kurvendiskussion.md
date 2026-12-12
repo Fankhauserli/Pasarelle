@@ -15,6 +15,9 @@ estimated_hours: 20
 
 # 03 Differentialrechnung und Kurvendiskussion
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP08_Mathematik_Analysis_Differential_und_Integral|EP08: Analysis – Ableiten & Integrieren]]
+> ![[EP08_Mathematik_Analysis_Differential_und_Integral.mp3]]
+
 > [!abstract] 🖼️ Visuelle Übersicht: Zusammenhang f(x), f'(x), f''(x) & Integral
 > ![[Grafik_Mathe_Kurvendiskussion_Integral.jpg]]
 

@@ -14,6 +14,9 @@ estimated_hours: 12
 
 # 02 Funktionen und Funktionsklassen
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP08_Mathematik_Analysis_Differential_und_Integral|EP08: Analysis – Ableiten & Integrieren]]
+> ![[EP08_Mathematik_Analysis_Differential_und_Integral.mp3]]
+
 > [!abstract] 🖼️ Die 6 wichtigsten Funktionsklassen der Passerelle
 > ![[Grafik_Mathe_Funktionsklassen.png]]
 

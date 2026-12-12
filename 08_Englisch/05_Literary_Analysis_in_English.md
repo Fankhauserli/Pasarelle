@@ -17,6 +17,9 @@ estimated_hours: 20
 
 # 05 Literary Analysis in English
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich|EP16: English C1 Tips, Essays & Oral Exam]]
+> ![[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich.mp3]]
+
 In both the **oral exam** (50% of your final English grade!) and literary prompts in the written exam, you must move far beyond simple plot retelling (*"First X happens, then Y happens"*). Literary analysis asks **HOW** an author constructs meaning through narrative perspective, characterization, symbolism, irony, and historical context—and **WHY** those choices affect the reader.
 
 > [!tip] GIBB Technische BM (TALS) Kontext

@@ -16,6 +16,12 @@ estimated_hours: 6
 
 # 01 Kinematik und Dynamik (Mechanik)
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP10_Physik_Mechanik_Thermo_und_Elektrizitaet|EP10: Mechanik, Thermodynamik & Induktion]]
+> ![[EP10_Physik_Mechanik_Thermo_und_Elektrizitaet.mp3]]
+
+> [!abstract] 🖼️ Schiefer Wurf (Wurfparabeln) & Energieerhaltung
+> ![[Grafik_Physik_Wurf_Energie.png]]
+
 > **Navigation:** [[00_MOC_Physik|⬅️ MOC Physik]] | [[02_Arbeit_Energie_Impuls_und_Drehbewegung|Nächstes Kapitel ➡️]] | [[00_HOME_Passerelle_2027|🏠 Home]]
 
 ---

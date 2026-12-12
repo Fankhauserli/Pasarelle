@@ -17,6 +17,9 @@ estimated_hours: 20
 
 # Kapitel 7: Mündliche Prüfung und Lektüreliste 2027
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich|EP16: Deutsch-Epochen, Essay & Mündlich]]
+> ![[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich.mp3]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Die mündliche Deutschprüfung zählt **50 % der Deutschnote** und stellt für TALS-Absolventinnen und -Absolventen eine völlig neue Prüfungssituation dar (**BM-Gap: sehr hoch**). Du bereitest **3–4 anspruchsvolle literarische Werke** aus mindestens **drei verschiedenen Epochen** selbstständig vor, analysierst unter Zeitdruck (15 min) einen vorgelegten Textauszug und führst anschliessend ein 15-minütiges Fachgespräch auf gymnasialem Maturaniveau. Die gute Nachricht: **Diese Prüfung ist extrem gut planbar!** Wer seine 3–4 Werke wirklich tief durchdrungen hat, holt sich hier sehr zuverlässig eine 5.0–6.0.
 

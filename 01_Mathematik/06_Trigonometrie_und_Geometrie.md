@@ -15,6 +15,12 @@ estimated_hours: 8
 
 # 06 Trigonometrie und Geometrie
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP09_Mathematik_Vektorgeometrie_und_Stochastik|EP09: 3D-Vektorgeometrie & Stochastik]]
+> ![[EP09_Mathematik_Vektorgeometrie_und_Stochastik.mp3]]
+
+> [!abstract] 🖼️ Trigonometrie am Einheitskreis & Wachstumsmodelle
+> ![[Grafik_Mathe_Trigonometrie_Wachstum.png]]
+
 ⬅️ [[05_Vektorgeometrie_im_Raum|05 Vektorgeometrie im Raum]] | 🏠 [[00_HOME_Passerelle_2027|Dashboard]] | 📐 [[00_MOC_Mathematik|MOC Mathematik]] | ➡️ [[07_Stochastik_Kombinatorik_und_Wahrscheinlichkeit|07 Stochastik]]
 
 ---

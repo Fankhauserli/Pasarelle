@@ -18,6 +18,9 @@ estimated_hours: 14
 
 # Kapitel 4: Lyrik — Gedichtanalyse und Stilmittel
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich|EP16: Deutsch-Epochen, Essay & Mündlich]]
+> ![[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich.mp3]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Lyrik (Metrik, Verslehre, Reimschemata, systematische Stilmittelanalyse und Deutung von Gedichten) wird an der Technischen BM in der Regel nur gestreift oder gar nicht geprüft (**BM-Gap: sehr hoch**). Dabei ist die Gedichtinterpretation an der Passerelle eine äusserst dankbare Aufgabe — wenn du das Handwerkszeug (Metrum bestimmen, Reim erkennen, Stilmittel funktional deuten) sicher beherrschst! Denn bei einem kurzen Gedicht kannst du in 4 Stunden **jedes einzelne Detail** tiefgehend erschliessen.
 

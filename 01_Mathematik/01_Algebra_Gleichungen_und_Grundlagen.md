@@ -15,6 +15,9 @@ estimated_hours: 10
 
 # 01 Algebra, Gleichungen und Grundlagen
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP08_Mathematik_Analysis_Differential_und_Integral|EP08: Analysis – Ableiten & Integrieren]]
+> ![[EP08_Mathematik_Analysis_Differential_und_Integral.mp3]]
+
 ⬅️ [[00_MOC_Mathematik|MOC Mathematik]] | 🏠 [[00_HOME_Passerelle_2027|Dashboard]] | ➡️ [[02_Funktionen_und_Funktionsklassen|02 Funktionen & Funktionsklassen]]
 
 ---

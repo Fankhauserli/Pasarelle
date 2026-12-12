@@ -15,6 +15,9 @@ estimated_hours: 18
 
 # 04 Integralrechnung und Flächen
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP08_Mathematik_Analysis_Differential_und_Integral|EP08: Analysis – Ableiten & Integrieren]]
+> ![[EP08_Mathematik_Analysis_Differential_und_Integral.mp3]]
+
 > [!abstract] 🖼️ Visuelle Übersicht: Zusammenhang Ableitung & Integral-Fläche
 > ![[Grafik_Mathe_Kurvendiskussion_Integral.jpg]]
 

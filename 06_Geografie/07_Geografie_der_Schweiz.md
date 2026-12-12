@@ -12,6 +12,9 @@ estimated_hours: 15
 
 # 🇨🇭 07 Geografie der Schweiz
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP06_Geografie_Mensch_Stadt_Wirtschaft_Schweiz|EP06: Demografie, Stadt, Wirtschaft & Schweiz]]
+> ![[EP06_Geografie_Mensch_Stadt_Wirtschaft_Schweiz.mp3]]
+
 > [!abstract] 🖼️ Die 3 Grosslandschaften der Schweiz (Jura, Mittelland, Alpen)
 > ![[Grafik_Geo_Schweiz_und_Fourastie.png]]
 

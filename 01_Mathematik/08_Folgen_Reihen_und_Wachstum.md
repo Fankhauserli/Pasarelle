@@ -16,6 +16,12 @@ estimated_hours: 10
 
 # 08 Folgen, Reihen und Wachstum
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP08_Mathematik_Analysis_Differential_und_Integral|EP08: Analysis – Ableiten & Integrieren]]
+> ![[EP08_Mathematik_Analysis_Differential_und_Integral.mp3]]
+
+> [!abstract] 🖼️ Die 4 Wachstumsmodelle (Linear, Exponentiell, Beschränkt, Logistisch)
+> ![[Grafik_Mathe_Trigonometrie_Wachstum.png]]
+
 ⬅️ [[07_Stochastik_Kombinatorik_und_Wahrscheinlichkeit|07 Stochastik]] | 🏠 [[00_HOME_Passerelle_2027|Dashboard]] | 📐 [[00_MOC_Mathematik|MOC Mathematik]] | 📝 [[01_Probetest_Mathematik_Schriftlich_und_Muendlich|Probetest Mathematik]]
 
 ---

@@ -18,6 +18,12 @@ estimated_hours: 14
 
 # 6. Redoxreaktionen und Elektrochemie
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP13_Chemie_Saeure_Base_Redox_und_Organik|EP13: Säure-Base, Redox & Organik]]
+> ![[EP13_Chemie_Saeure_Base_Redox_und_Organik.mp3]]
+
+> [!abstract] 🖼️ Elektrochemische Spannungsreihe (Daniell-Element ΔE⁰ = 1.10 V)
+> ![[Grafik_Chemie_Redox_Organik.png]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Aus der Physik (Elektrizitätslehre) und deinem technischen Beruf kennst du Spannung $U$, Stromstärke $I$, Ladung $Q = I \cdot t$, Batterien/Akkus und vielleicht Korrosion. **Neu und zentral für die Passerelle** sind das systematische Bestimmen von **Oxidationszahlen**, das Aufstellen komplexer **Redoxgleichungen im sauren und basischen Milieu**, die **elektrochemische Spannungsreihe** (Standardelektrodenpotentiale $E^0$), die **Nernst-Gleichung** (Konzentrationsabhängigkeit) sowie quantitative **Elektrolyse-Berechnungen mit dem Faraday-Gesetz**.
 

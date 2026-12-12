@@ -18,6 +18,9 @@ estimated_hours: 14
 
 # ⚡ 02 Enzyme und Stoffwechsel (Atmung & Photosynthese)
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP01_Biologie_Zelle_und_Stoffwechsel|EP01: Zelle, Osmose, Enzyme & Stoffwechsel]]
+> ![[EP01_Biologie_Zelle_und_Stoffwechsel.mp3]]
+
 > [!abstract] 🖼️ Enzymkinetik, Denaturierung & Enzymhemmung
 > ![[Grafik_Bio_Enzymkinetik_Hemmung.png]]
 

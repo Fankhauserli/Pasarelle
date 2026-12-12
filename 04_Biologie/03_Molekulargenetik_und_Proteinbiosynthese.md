@@ -18,6 +18,9 @@ estimated_hours: 14
 
 # 🧬 03 Molekulargenetik und Proteinbiosynthese
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP02_Biologie_Genetik_DNA_und_Gentechnik|EP02: DNA, Proteinbiosynthese, Mendel & CRISPR]]
+> ![[EP02_Biologie_Genetik_DNA_und_Gentechnik.mp3]]
+
 > [!abstract] 🖼️ Visuelle Übersicht: Proteinbiosynthese (Transkription & Translation)
 > ![[Grafik_Bio_DNA_Proteinbiosynthese.jpg]]
 

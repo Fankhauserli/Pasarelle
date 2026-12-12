@@ -18,6 +18,9 @@ estimated_hours: 10
 
 # 🛡️ 07 Immunsystem und Gesundheit
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP03_Biologie_Mensch_Nerven_Hormone_Immunsystem|EP03: Mensch, Nerven, Hormone & Immunsystem]]
+> ![[EP03_Biologie_Mensch_Nerven_Hormone_Immunsystem.mp3]]
+
 > [!abstract] 🖼️ Immunantwort (Primär- vs. Sekundärantwort) & Selektionstypen
 > ![[Grafik_Bio_Evolution_Immunantwort.png]]
 

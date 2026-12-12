@@ -16,6 +16,9 @@ estimated_hours: 18
 
 # Kapitel 1: Literaturgeschichte — Epochen im Überblick
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich|EP16: Deutsch-Epochen, Essay & Mündlich]]
+> ![[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich.mp3]]
+
 > [!abstract] 🖼️ Visueller Überblick: Deutsche Literatur-Epochen & Geschichte (1700–Heute)
 > ![[Grafik_Geschichte_Deutsch_Epochenstrahl.jpg]]
 

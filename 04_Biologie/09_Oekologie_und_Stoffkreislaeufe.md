@@ -18,6 +18,9 @@ estimated_hours: 10
 
 # 🌍 09 Ökologie und Stoffkreisläufe
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP04_Biologie_Evolution_und_Oekologie|EP04: Evolution & Ökologie]]
+> ![[EP04_Biologie_Evolution_und_Oekologie.mp3]]
+
 > [!abstract] 🖼️ Visuelle Übersicht: Populationswachstum & Lotka-Volterra
 > ![[Grafik_Bio_Oekologie_Lotka_Volterra.png]]
 

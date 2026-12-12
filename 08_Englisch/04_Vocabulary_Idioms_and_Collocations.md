@@ -17,6 +17,9 @@ estimated_hours: 20
 
 # 04 Vocabulary, Idioms & Collocations (C1 Lexis)
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich|EP16: English C1 Tips, Essays & Oral Exam]]
+> ![[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich.mp3]]
+
 At **CEFR C1**, lexical competence is measured not by memorizing obscure dictionary words, but by mastering **collocations** (natural word partnerships like *alleviate poverty*, *pose a threat*, *staunch opponent*), **academic precision**, **word families**, and avoiding **German-English False Friends**.
 
 > [!tip] GIBB Technische BM (TALS) Kontext

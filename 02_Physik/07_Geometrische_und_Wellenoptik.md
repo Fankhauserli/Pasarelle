@@ -17,6 +17,9 @@ estimated_hours: 6
 
 # 07 Geometrische und Wellenoptik
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP11_Physik_Wellen_Optik_und_Kernphysik|EP11: Wellen, Optik & Kernphysik]]
+> ![[EP11_Physik_Wellen_Optik_und_Kernphysik.mp3]]
+
 > [!abstract] 🖼️ Visuelle Übersicht: Doppelspalt-Interferenz & Radioaktiver Zerfall
 > ![[Grafik_Physik_Optik_Doppelspalt_Zerfall.png]]
 

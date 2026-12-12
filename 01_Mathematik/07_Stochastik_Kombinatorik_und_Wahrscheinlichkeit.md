@@ -15,6 +15,9 @@ estimated_hours: 14
 
 # 07 Stochastik, Kombinatorik und Wahrscheinlichkeit
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP09_Mathematik_Vektorgeometrie_und_Stochastik|EP09: 3D-Vektorgeometrie & Stochastik]]
+> ![[EP09_Mathematik_Vektorgeometrie_und_Stochastik.mp3]]
+
 > [!abstract] 🖼️ Visuelle Übersicht: Binomial- & Standardnormalverteilung
 > ![[Grafik_Mathe_Binomial_Normalverteilung.png]]
 

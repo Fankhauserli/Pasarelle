@@ -12,6 +12,9 @@ estimated_hours: 12
 
 # 👥 04 Bevölkerungsgeografie und Demografie
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP06_Geografie_Mensch_Stadt_Wirtschaft_Schweiz|EP06: Demografie, Stadt, Wirtschaft & Schweiz]]
+> ![[EP06_Geografie_Mensch_Stadt_Wirtschaft_Schweiz.mp3]]
+
 > [!abstract] 🖼️ Die 3 Grundtypen von Alterspyramiden (Pyramide, Glocke, Urne)
 > ![[Grafik_Geo_Bevoelkerungspyramiden.png]]
 

@@ -16,6 +16,9 @@ estimated_hours: 6
 
 # 03 Thermodynamik und Wärmelehre
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP10_Physik_Mechanik_Thermo_und_Elektrizitaet|EP10: Mechanik, Thermodynamik & Induktion]]
+> ![[EP10_Physik_Mechanik_Thermo_und_Elektrizitaet.mp3]]
+
 > [!abstract] 🖼️ p-V-Diagramm (Zustandsänderungen) & Kondensator-Kurven
 > ![[Grafik_Physik_Thermo_Kondensator.png]]
 

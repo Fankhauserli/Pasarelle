@@ -12,6 +12,12 @@ estimated_hours: 12
 
 # 💧 03 Hydrologie, Gletscher und Naturgefahren
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP05_Geografie_Erde_Klima_und_Wasser|EP05: Plattentektonik, Klima, Föhn & Wasser]]
+> ![[EP05_Geografie_Erde_Klima_und_Wasser.mp3]]
+
+> [!abstract] 🖼️ Abflussregimes der Schweiz (Glazial, Nival, Pluvial)
+> ![[Grafik_Geo_Abflussregimes_Stadt.png]]
+
 > [!abstract] 🖼️ Grosser Aletschgletscher (Schweizer Alpen)
 > ![[Foto_Geo_Aletschgletscher_Schweiz.jpg]]
 

@@ -17,6 +17,9 @@ estimated_hours: 14
 
 # Kapitel 3: Dramatik — Dramentheorie und Szenenanalyse
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich|EP16: Deutsch-Epochen, Essay & Mündlich]]
+> ![[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich.mp3]]
+
 > [!abstract] 🖼️ Geschlossenes 5-Akt-Drama (Freytags Pyramide)
 > ![[Grafik_Deutsch_Freytag_Drama.png]]
 

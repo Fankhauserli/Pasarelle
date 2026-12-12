@@ -1,12 +1,12 @@
 ---
-title: "Visuelle Lern-Galerie – Alle 38 Grafiken & Fotos & Diagramme"
+title: "Visuelle Lern-Galerie – Alle 44 Grafiken & Fotos & Diagramme"
 subject: "Grafiken"
 tags: [passerelle2027, moc, grafiken, visuell]
 ---
 
 [[00_HOME_Passerelle_2027|🏠 Master Dashboard]] | [[00_MOC_Podcasts|🎧 Alle Podcasts]] | [[00_MOC_Probetests|📝 Probetests]]
 
-# 🖼️ Visuelle Lern-Galerie – Alle 38 Infografiken, Diagramme & Historischen Fotos & Diagramme
+# 🖼️ Visuelle Lern-Galerie – Alle 44 Infografiken, Diagramme & Historischen Fotos & Diagramme
 
 Alle Grafiken sind direkt in die jeweiligen Fachkapitel eingebettet und hier zusätzlich als schnelle visuelle Wiederholungs-Galerie gesammelt.
 
@@ -110,6 +110,14 @@ Alle Grafiken sind direkt in die jeweiligen Fachkapitel eingebettet und hier zus
 ### 📖 Deutsch & 🇬🇧 Englisch
 - **Freytags Dramen-Pyramide** ([[03_Dramatik_Dramentheorie_und_Szenenanalyse]]): ![[Grafik_Deutsch_Freytag_Drama.png]]
 - **12 English Tenses Visual Map** ([[01_Advanced_Grammar_C1_Reference]]): ![[Grafik_Englisch_12_Tenses.png]]
+
+### ➕ 6 Weitere Fach-Infografiken (Mathe, Physik, Chemie, Bio, Geo, Sprachen)
+- **Trigonometrie & 4 Wachstumsmodelle** ([[06_Trigonometrie_und_Geometrie]] · [[08_Folgen_Reihen_und_Wachstum]]): ![[Grafik_Mathe_Trigonometrie_Wachstum.png]]
+- **Schiefer Wurf & Energieerhaltung** ([[01_Kinematik_und_Dynamik_Mechanik]] · [[02_Arbeit_Energie_Impuls_und_Drehbewegung]]): ![[Grafik_Physik_Wurf_Energie.png]]
+- **Spannungsreihe & Funktionelle Gruppen** ([[06_Redoxreaktionen_und_Elektrochemie]] · [[07_Organische_Chemie_Stoffklassen_und_Reaktionen]]): ![[Grafik_Chemie_Redox_Organik.png]]
+- **Mendel 2. Regel & Mitose vs. Meiose** ([[04_Klassische_Genetik_Meiose_und_Gentechnik]]): ![[Grafik_Bio_Mendel_Mitose_Meiose.png]]
+- **Abflussregimes Schweiz & Stadtmodell** ([[03_Hydrologie_Gletscher_und_Naturgefahren]] · [[05_Urbanisierung_Siedlungs_und_Raumplanung]]): ![[Grafik_Geo_Abflussregimes_Stadt.png]]
+- **Erzählperspektiven & English PEEL Blueprint** ([[02_Epik_Analyse_von_Erzaehltexten]] · [[03_Academic_Writing_Essay_Comment_Summary]]): ![[Grafik_Sprachen_Epik_PEEL.png]]
 
 ---
 

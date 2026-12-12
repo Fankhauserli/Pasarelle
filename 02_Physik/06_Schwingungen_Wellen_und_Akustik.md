@@ -16,6 +16,9 @@ estimated_hours: 5
 
 # 06 Schwingungen, Wellen und Akustik
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP11_Physik_Wellen_Optik_und_Kernphysik|EP11: Wellen, Optik & Kernphysik]]
+> ![[EP11_Physik_Wellen_Optik_und_Kernphysik.mp3]]
+
 > [!abstract] 🖼️ Visuelle Übersicht: Harmonische Schwingung & Resonanzkurve
 > ![[Grafik_Physik_Induktion_Schwingung.png]]
 

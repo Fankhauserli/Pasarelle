@@ -19,6 +19,9 @@ estimated_hours: 14
 
 # 8. Biomoleküle und Kunststoffe (Makromoleküle)
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP13_Chemie_Saeure_Base_Redox_und_Organik|EP13: Säure-Base, Redox & Organik]]
+> ![[EP13_Chemie_Saeure_Base_Redox_und_Organik.mp3]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Dieses Kapitel ist die **goldene Brücke zwischen Chemie und Biologie** (Biomoleküle) sowie zu deinem technischen Hintergrund (Kunststoffe/Werkstoffkunde). Während du Thermoplaste, Duroplaste und Elastomere vielleicht schon grob aus der Werkstoffkunde kennst, sind die **chemische Struktur und die Reaktionen von Kohlenhydraten, Lipiden, Proteinen und Nukleinsäuren** sowie die **drei Polymerisationsmechanismen** (Polymerisation, Polykondensation, Polyaddition) in der Passerelle hochgradig prüfungsrelevant – oft auch als fächerübergreifende Transferaufgaben mit Biologie!
 

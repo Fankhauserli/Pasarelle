@@ -18,6 +18,9 @@ estimated_hours: 14
 
 # ⚡ 06 Nervensystem, Sinnesorgane und Hormonsystem
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP03_Biologie_Mensch_Nerven_Hormone_Immunsystem|EP03: Mensch, Nerven, Hormone & Immunsystem]]
+> ![[EP03_Biologie_Mensch_Nerven_Hormone_Immunsystem.mp3]]
+
 > [!abstract] 🖼️ Visuelle Übersicht: Aktionspotential & Chemische Synapse
 > ![[Grafik_Bio_Aktionspotential_Synapse.jpg]]
 

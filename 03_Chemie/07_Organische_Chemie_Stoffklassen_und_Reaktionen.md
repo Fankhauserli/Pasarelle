@@ -18,6 +18,12 @@ estimated_hours: 18
 
 # 7. Organische Chemie: Stoffklassen, Isomerie und Reaktionen
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP13_Chemie_Saeure_Base_Redox_und_Organik|EP13: Säure-Base, Redox & Organik]]
+> ![[EP13_Chemie_Saeure_Base_Redox_und_Organik.mp3]]
+
+> [!abstract] 🖼️ Die 6 wichtigsten funktionellen Gruppen der Organischen Chemie
+> ![[Grafik_Chemie_Redox_Organik.png]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Die Organische Chemie ist für TALS-Absolventen fast vollständig **Neuland (BM-Gap: sehr hoch)**, aber extrem logisch und systematisch aufgebaut! Wenn du einmal die **Hybridisierung des Kohlenstoffs**, die **IUPAC-Nomenklatur**, die **10 wichtigsten funktionellen Gruppen** und die **5 zentralen Reaktionstypen** ($S_R$, $A_E$, Eliminierung, Veresterung/Verseifung, Alkoholoxidation) verinnerlicht hast, kannst du sehr zuverlässig Punkte sammeln – und verstehst gleichzeitig Kapitel 8 (Biomoleküle & Kunststoffe) mühelos.
 

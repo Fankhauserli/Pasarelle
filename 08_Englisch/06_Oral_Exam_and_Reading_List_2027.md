@@ -18,6 +18,9 @@ estimated_hours: 20
 
 # 06 Oral Exam & Official Reading List (Passerelle 2027)
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich|EP16: English C1 Tips, Essays & Oral Exam]]
+> ![[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich.mp3]]
+
 The oral examination accounts for **50% of your final Passerelle English grade**. It is not a casual chat: it is a structured **15-minute academic and literary discussion at CEFR C1 level**, preceded by **15 minutes of supervised preparation** on an unseen excerpt from one of your three selected books.
 
 > [!tip] GIBB Technische BM (TALS) Kontext

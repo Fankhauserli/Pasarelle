@@ -18,6 +18,9 @@ estimated_hours: 10
 
 # Kapitel 6: Sprachreflexion, Rhetorik und Stilistik
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich|EP16: Deutsch-Epochen, Essay & Mündlich]]
+> ![[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich.mp3]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Grammatik, Rechtschreibung, Kommaregeln und Kommunikationsmodelle sind dir aus der Technischen BM bereits teilweise vertraut (**BM-Gap: mittel**). An der Passerelle zählen Sprachrichtigkeit, stilistische Präzision und analytische Sicherheit in der **schriftlichen Prüfung rund 30–40 % der Gesamtnote**! Besonders entscheidend sind der **fehlerfreie Konjunktiv I/II**, sichere **Kommasetzung**, das **Erkennen von Scheinargumenten** in Sachtexten sowie die Anwendung von **Kommunikationsmodellen** (Bühler, Schulz von Thun, Watzlawick) in der Dramen- und Textanalyse.
 

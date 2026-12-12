@@ -17,6 +17,9 @@ estimated_hours: 15
 
 # 02 Reading Comprehension & Non-Fiction Text Analysis
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich|EP16: English C1 Tips, Essays & Oral Exam]]
+> ![[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich.mp3]]
+
 In the Passerelle written exam, the Reading Comprehension section typically features a **700–1,200 word authentic text**—often an opinion column, feature article, or essay from publications like *The Economist*, *The Guardian*, *The Atlantic*, or *The New York Times*, or an excerpt from a contemporary non-fiction book. Success requires more than understanding surface facts: you must decode **tone, irony, implicit arguments**, and express your answers **in your own words without lifting**.
 
 > [!tip] GIBB Technische BM (TALS) Kontext

@@ -12,6 +12,12 @@ estimated_hours: 12
 
 # 🏙️ 05 Urbanisierung, Siedlungs- und Raumplanung
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP06_Geografie_Mensch_Stadt_Wirtschaft_Schweiz|EP06: Demografie, Stadt, Wirtschaft & Schweiz]]
+> ![[EP06_Geografie_Mensch_Stadt_Wirtschaft_Schweiz.mp3]]
+
+> [!abstract] 🖼️ Funktionale Gliederung der Stadt (CBD, Suburban, Periurban)
+> ![[Grafik_Geo_Abflussregimes_Stadt.png]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Seit 2007 leben erstmals mehr als **50 % der Weltbevölkerung** in Städten (heute ca. 57 %, Tendenz stark steigend; in der Schweiz ca. 74 % bzw. über 84 % inkl. Agglomerationen). Dieses Kapitel verknüpft die Demografie ([[04_Bevoelkerungsgeografie_und_Demografie]]) mit der konkreten Raumnutzung – von den **Megacities** in Asien und Afrika über **Gentrifizierung** bis zum **Schweizer Raumplanungsgesetz (RPG)** und der **Verdichtung nach innen**.
 

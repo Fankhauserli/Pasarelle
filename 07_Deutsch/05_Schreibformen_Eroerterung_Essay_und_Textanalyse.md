@@ -18,6 +18,9 @@ estimated_hours: 20
 
 # Kapitel 5: Schreibformen — Erörterung, Essay und Textanalyse
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich|EP16: Deutsch-Epochen, Essay & Mündlich]]
+> ![[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich.mp3]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Die schriftliche Passerelle-Prüfung dauert **4 Stunden (240 Minuten)** und macht **50 %** deiner Deutschnote aus. An der Technischen BM sind Aufsätze meist kürzer (90–120 Minuten) und stärker angeleitet. An der Passerelle musst du aus mehreren anspruchsvollen Aufgabenstellungen selbstständig wählen und einen **eigenständigen, tiefgründigen, sprachlich präzisen Text** (Richtwert: ca. 1000–1600 Wörter / 4–6 handgeschriebene Seiten) verfassen (**BM-Gap: hoch**). Dein technischer Hintergrund hilft dir enorm bei der **logischen Gliederung** — trainiere besonders die **gedankliche Tiefe**, die saubere **Textkohärenz** und das **4-Stunden-Zeitmanagement**.
 

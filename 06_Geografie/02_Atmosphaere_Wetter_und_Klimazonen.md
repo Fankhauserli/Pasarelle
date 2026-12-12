@@ -12,6 +12,9 @@ estimated_hours: 16
 
 # 🌦️ 02 Atmosphäre, Wetter und Klimazonen
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP05_Geografie_Erde_Klima_und_Wasser|EP05: Plattentektonik, Klima, Föhn & Wasser]]
+> ![[EP05_Geografie_Erde_Klima_und_Wasser.mp3]]
+
 > [!abstract] 🖼️ Visuelle Übersicht: Walter-Lieth-Klimadiagramme (Bern, Peking, Kairo)
 > ![[Grafik_Geo_Klimadiagramm_Walter_Lieth.png]]
 

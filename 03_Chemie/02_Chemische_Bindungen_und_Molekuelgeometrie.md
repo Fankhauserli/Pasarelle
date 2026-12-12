@@ -17,6 +17,9 @@ estimated_hours: 12
 
 # 2. Chemische Bindungen und Molekülgeometrie
 
+> [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP12_Chemie_Atombau_Bindungen_und_Gleichgewicht|EP12: Atombau, VSEPR & Gleichgewicht]]
+> ![[EP12_Chemie_Atombau_Bindungen_und_Gleichgewicht.mp3]]
+
 > [!abstract] 🖼️ Visuelle Übersicht: VSEPR-Molekülgeometrie
 > ![[Grafik_Chemie_VSEPR_Titrationskurve.jpg]]
 
