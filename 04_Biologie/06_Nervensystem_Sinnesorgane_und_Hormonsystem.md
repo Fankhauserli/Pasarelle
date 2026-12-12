@@ -18,6 +18,9 @@ estimated_hours: 14
 
 # ⚡ 06 Nervensystem, Sinnesorgane und Hormonsystem
 
+> [!abstract] 🖼️ Visuelle Übersicht: Aktionspotential & Chemische Synapse
+> ![[Grafik_Bio_Aktionspotential_Synapse.jpg]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Hier kannst du dein **Elektrotechnik-, Physik- und Regelungstechnik-Wissen** voll ausspielen! Das Nervensystem ist ein **digital-elektrisches Datennetzwerk**: Aktionspotentiale sind normierte Spannungspulse ("Alles-oder-Nichts"-Bits, codiert über Pulsfrequenz!), Synapsen sind chemisch geschaltete Relais mit Signalverarbeitung (Summation von + und - Eingängen), das Auge ist eine Kamera mit variabler Linsenbrechkraft ([[07_Geometrische_und_Wellenoptik]]), und das Hormonsystem arbeitet mit klassischen **Regelkreisen und negativer Rückkopplung**!
 

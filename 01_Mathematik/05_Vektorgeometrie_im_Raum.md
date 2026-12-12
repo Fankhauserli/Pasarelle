@@ -15,6 +15,9 @@ estimated_hours: 18
 
 # 05 Vektorgeometrie im Raum
 
+> [!abstract] 🖼️ Visuelle Übersicht: Ebene, Normalenvektor & Abstand (HNF) im 3D-Raum
+> ![[Grafik_Mathe_Vektorgeometrie_3D.png]]
+
 ⬅️ [[04_Integralrechnung_und_Flaechen|04 Integralrechnung]] | 🏠 [[00_HOME_Passerelle_2027|Dashboard]] | 📐 [[00_MOC_Mathematik|MOC Mathematik]] | ➡️ [[06_Trigonometrie_und_Geometrie|06 Trigonometrie & Geometrie]]
 
 ---

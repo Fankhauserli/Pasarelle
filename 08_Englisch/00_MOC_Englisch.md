@@ -16,6 +16,10 @@ estimated_hours: 120
 
 # 🇬🇧 Englisch — Map of Content (Passerelle 2027)
 
+> [!tip] 🎧 Passerelle auf die Ohren – Audio-Podcasts zu diesem Fach
+> - [[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich|English C1 Tips, Essays & Oral Exam]]
+>   ![[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich.mp3]]
+
 Welcome to the complete self-contained **English (C1)** study hub for the Swiss Passerelle 2027 examination (*Ergänzungsprüfung Passerelle Berufsmaturität – universitäre Hochschulen*). Unlike vocational English (B1/B2), the Passerelle requires **CEFR C1 (Effective Operational Proficiency)**: nuanced grammatical control, analytical reading of complex non-fiction and fiction, structured academic essay writing, and literary interpretation of unabridged English works.
 
 > [!tip] GIBB Technische BM (TALS) Kontext

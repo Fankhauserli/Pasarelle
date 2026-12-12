@@ -18,6 +18,9 @@ estimated_hours: 10
 
 # 🌍 09 Ökologie und Stoffkreisläufe
 
+> [!abstract] 🖼️ Visuelle Übersicht: Populationswachstum & Lotka-Volterra
+> ![[Grafik_Bio_Oekologie_Lotka_Volterra.png]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Im Schlusskapitel zoomen wir ganz heraus auf die Ebene von Populationen, Ökosystemen und der gesamten Biosphäre (**Gap: hoch**). Hier glänzt du als TALS-Absolvent:in bei der **Systemanalyse**: Logistisches vs. exponentielles Wachstum kennst du aus der Mathematik ([[08_Folgen_Reihen_und_Wachstum]]), die **Bergmann-Regel** (Oberflächen-Volumen-Verhältnis) ist reine Geometrie & Thermodynamik ([[03_Thermodynamik_und_Waermelehre]]), und Stoffkreisläufe (C- und N-Kreislauf) verbinden Biologie direkt mit Chemie und Geografie!
 

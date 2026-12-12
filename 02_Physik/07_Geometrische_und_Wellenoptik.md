@@ -17,6 +17,9 @@ estimated_hours: 6
 
 # 07 Geometrische und Wellenoptik
 
+> [!abstract] 🖼️ Visuelle Übersicht: Doppelspalt-Interferenz & Radioaktiver Zerfall
+> ![[Grafik_Physik_Optik_Doppelspalt_Zerfall.png]]
+
 > **Navigation:** [[06_Schwingungen_Wellen_und_Akustik|⬅️ Kapitel 06]] | [[00_MOC_Physik|📚 MOC Physik]] | [[08_Atom_Kernphysik_und_Radioaktivitaet|Nächstes Kapitel ➡️]] | [[00_HOME_Passerelle_2027|🏠 Home]]
 
 ---

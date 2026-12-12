@@ -76,6 +76,20 @@
         "a": 1,
         "rgb": 16776960
       }
+    },
+    {
+      "query": "path:10_Podcasts",
+      "color": {
+        "a": 1,
+        "rgb": 16738740
+      }
+    },
+    {
+      "query": "path:98_Skizzen",
+      "color": {
+        "a": 1,
+        "rgb": 65535
+      }
     }
   ],
   "collapse-display": false,

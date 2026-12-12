@@ -16,6 +16,12 @@ estimated_hours: 110
 
 # 🧪 Chemie – Map of Content (Passerelle 2027)
 
+> [!tip] 🎧 Passerelle auf die Ohren – Audio-Podcasts zu diesem Fach
+> - [[EP12_Chemie_Atombau_Bindungen_und_Gleichgewicht|Atombau, VSEPR & Gleichgewicht]]
+>   ![[EP12_Chemie_Atombau_Bindungen_und_Gleichgewicht.mp3]]
+> - [[EP13_Chemie_Saeure_Base_Redox_und_Organik|Säure-Base, Redox & Organik]]
+>   ![[EP13_Chemie_Saeure_Base_Redox_und_Organik.mp3]]
+
 > [!info] Prüfungsformat gemäss SMK-Richtlinien
 > Chemie ist **Teil der 4-stündigen schriftlichen Gesamtprüfung Naturwissenschaften** (Biologie, Chemie, Physik).
 > - **Richtzeit Chemie-Teil:** ca. **80 Minuten** (ein Drittel der 240 Minuten Gesamtzeit).

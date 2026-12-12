@@ -14,6 +14,12 @@ estimated_hours: 45
 
 # ⚛️ Physik – Map of Content (Passerelle 2027)
 
+> [!tip] 🎧 Passerelle auf die Ohren – Audio-Podcasts zu diesem Fach
+> - [[EP10_Physik_Mechanik_Thermo_und_Elektrizitaet|Mechanik, Thermodynamik & Induktion]]
+>   ![[EP10_Physik_Mechanik_Thermo_und_Elektrizitaet.mp3]]
+> - [[EP11_Physik_Wellen_Optik_und_Kernphysik|Wellen, Optik & Kernphysik]]
+>   ![[EP11_Physik_Wellen_Optik_und_Kernphysik.mp3]]
+
 > **Navigation:** [[00_HOME_Passerelle_2027|🏠 Home]] | [[01_Pruefungsreglement_und_Strategie|📋 Prüfungsreglement]] | [[02_GIBB_TALS_Gap_Analyse|📊 TALS Gap-Analyse]] | [[02_Probetest_Naturwissenschaften_Bio_Chemie_Physik|🧪 Probetest NaWi]]
 
 ---

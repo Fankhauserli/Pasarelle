@@ -12,6 +12,12 @@ estimated_hours: 16
 
 # 🌦️ 02 Atmosphäre, Wetter und Klimazonen
 
+> [!abstract] 🖼️ Visuelle Übersicht: Walter-Lieth-Klimadiagramme (Bern, Peking, Kairo)
+> ![[Grafik_Geo_Klimadiagramm_Walter_Lieth.png]]
+
+> [!abstract] 🖼️ Visuelle Übersicht: Planetarische Zirkulation & Alpen-Föhn
+> ![[Grafik_Geo_Atmosphaerische_Zirkulation_Foehn.jpg]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Dies ist eines der **prüfungsrelevantesten Kapitel** der gesamten Geografie – und gleichzeitig dein grösster Heimvorteil als TALS-Absolvent*in! Strahlungshaushalt, Albedo, adiabatische Abkühlung beim Föhn, Luftdruck und Phasenübergänge (Kondensationswärme) sind reine **Thermodynamik** ([[03_Thermodynamik_und_Waermelehre]]). Neu für dich sind die **planetarische Windzirkulation**, **Wetterlagen in Mitteleuropa**, **Klimadiagramme nach Walter-Lieth** und die **Klimazonen der Erde**.
 

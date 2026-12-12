@@ -15,6 +15,15 @@ estimated_hours: 110
 
 # 🏛️ Geschichte (Passerelle 2027 – SMK/SBFI)
 
+> [!tip] 🎧 Passerelle auf die Ohren – Audio-Podcasts zu diesem Fach
+> - [[EP14_Geschichte_1789_bis_1945_und_Schweiz_1848|1789–1945 & Schweizer Bundesstaat 1848]]
+>   ![[EP14_Geschichte_1789_bis_1945_und_Schweiz_1848.mp3]]
+> - [[EP15_Geschichte_Kalter_Krieg_bis_Heute_und_Quellenanalyse|Kalter Krieg bis heute & Quellenanalyse]]
+>   ![[EP15_Geschichte_Kalter_Krieg_bis_Heute_und_Quellenanalyse.mp3]]
+
+> [!abstract] 🖼️ Visueller Überblick: Geschichte & Literatur-Epochen (1700–Heute)
+> ![[Grafik_Geschichte_Deutsch_Epochenstrahl.jpg]]
+
 Willkommen im Fachbereich **Geschichte**. Geschichte ist zusammen mit **Geografie** Teil des Prüfungsfachs **Geistes- und Sozialwissenschaften (GS/GG)**. Im Gegensatz zum oft faktenorientierten Geschichtsunterricht der Sekundarstufe I verlangt die Passerelle **historisches Denken auf Gymnasialniveau**: Du musst historische Quellen quellenkritisch analysieren, komplexe Ursache-Wirkungs-Zusammenhänge (Strukturgeschichte) herleiten, Multiperspektivität einnehmen und fundierte historische Urteile fällen können.
 
 ---

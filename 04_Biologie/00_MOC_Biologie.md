@@ -16,6 +16,16 @@ estimated_hours: 110
 
 # 🧬 Biologie – Map of Content (Passerelle 2027)
 
+> [!tip] 🎧 Passerelle auf die Ohren – Audio-Podcasts zu diesem Fach
+> - [[EP01_Biologie_Zelle_und_Stoffwechsel|Zelle, Enzyme, Zellatmung & Photosynthese]]
+>   ![[EP01_Biologie_Zelle_und_Stoffwechsel.mp3]]
+> - [[EP02_Biologie_Genetik_DNA_und_Gentechnik|DNA, Proteinbiosynthese, Mendel & CRISPR]]
+>   ![[EP02_Biologie_Genetik_DNA_und_Gentechnik.mp3]]
+> - [[EP03_Biologie_Mensch_Nerven_Hormone_Immunsystem|Humanbiologie, Nerven, Hormone & Immunsystem]]
+>   ![[EP03_Biologie_Mensch_Nerven_Hormone_Immunsystem.mp3]]
+> - [[EP04_Biologie_Evolution_und_Oekologie|Evolution & Ökologie]]
+>   ![[EP04_Biologie_Evolution_und_Oekologie.mp3]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext – PRIORITÄT 1!
 > In der Technischen Berufsmaturität (TALS, GIBB Bern) ist **Biologie kein Prüfungsfach** (und im Lehrplan kaum bis gar nicht vertreten). Dein Vorwissen aus der BM beträgt hier faktisch **0 %** – gleichzeitig zählt Biologie an der Passerelle exakt **gleich viel wie Physik oder Chemie** (je ein Drittel der Naturwissenschaften-Note)!
 >

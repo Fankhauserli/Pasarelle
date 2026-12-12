@@ -12,6 +12,9 @@ estimated_hours: 14
 
 # 🌋 01 Plattentektonik, Vulkanismus und Geomorphologie
 
+> [!abstract] 🖼️ Visuelle Übersicht: Plattentektonik & Subduktionszone
+> ![[Grafik_Geo_Plattentektonik_Subduktion.jpg]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > In der TALS hattest du **keine Geografie**, aber du kennst aus der **Physik** Dichte ($\rho = m/V$), Konvektion, Wellenausbreitung und Druck sowie aus der **Chemie** Säuren, Carbonate und Redoxreaktionen. Genau diese Prinzipien steuern die Erde: **Endogene Kräfte** (aus dem Erdinneren, getrieben durch Wärme und Dichteunterschiede) bauen Gebirge auf; **exogene Kräfte** (von aussen, getrieben durch Sonnenenergie und Schwerkraft) tragen sie wieder ab.
 

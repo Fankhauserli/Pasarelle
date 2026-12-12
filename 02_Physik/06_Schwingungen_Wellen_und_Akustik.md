@@ -16,6 +16,9 @@ estimated_hours: 5
 
 # 06 Schwingungen, Wellen und Akustik
 
+> [!abstract] 🖼️ Visuelle Übersicht: Harmonische Schwingung & Resonanzkurve
+> ![[Grafik_Physik_Induktion_Schwingung.png]]
+
 > **Navigation:** [[05_Magnetismus_und_Elektromagnetische_Induktion|⬅️ Kapitel 05]] | [[00_MOC_Physik|📚 MOC Physik]] | [[07_Geometrische_und_Wellenoptik|Nächstes Kapitel ➡️]] | [[00_HOME_Passerelle_2027|🏠 Home]]
 
 ---

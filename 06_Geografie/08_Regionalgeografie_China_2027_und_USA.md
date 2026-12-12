@@ -12,6 +12,9 @@ estimated_hours: 20
 
 # 🌏 08 Regionalgeografie: China (Sommer 2027) & USA (Winter 2027)
 
+> [!abstract] 🖼️ Visuelle Übersicht: China 2027 (3 Geländestufen & Hu-Linie)
+> ![[Grafik_Geo_China_2027_Strukturkarte.jpg]]
+
 > [!important] OFFIZIELLER PRÜFUNGSSCHWERPUNKT 2027 (SBFI / SMK)
 > - **Sommersession 2027:** **CHINA** (Hauptschwerpunkt dieses Kapitels – lerne jedes Detail!)
 > - **Wintersession 2027:** **USA** (vollständig im zweiten Teil dieses Kapitels abgedeckt!)

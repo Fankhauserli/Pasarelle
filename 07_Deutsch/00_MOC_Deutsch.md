@@ -15,6 +15,10 @@ estimated_hours: 110
 
 # 📚 Deutsch (Erstsprache) — Passerelle 2027
 
+> [!tip] 🎧 Passerelle auf die Ohren – Audio-Podcasts zu diesem Fach
+> - [[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich|Epochen, Aufsatz-Strategie & Mündliche Prüfung]]
+>   ![[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich.mp3]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > In der Technischen Berufsmaturität (TALS) liegt der Fokus im Fach Deutsch stark auf der berufsorientierten Kommunikation, Sachtexten und einer soliden Sprachkompetenz. Für die **Passerelle (SMK/SBFI)** steigt das Anforderungsniveau jedoch deutlich an (**BM-Gap: hoch**):
 > - **Neu bzw. massiv vertieft:** Systematische **Literaturgeschichte** vom Barock bis zur Gegenwart, wissenschaftlich fundierte **Textanalyse** (Epik nach Stanzel/Genette, Dramentheorie, Metrik & Stilmittel in der Lyrik) sowie anspruchsvolle **Schreibformen** (dialektische Erörterung, literarische Interpretation, Essay über 4 Stunden).

@@ -13,6 +13,12 @@ estimated_hours: 110
 
 # 📐 Mathematik – Map of Content (Passerelle 2027)
 
+> [!tip] 🎧 Passerelle auf die Ohren – Audio-Podcasts zu diesem Fach
+> - [[EP08_Mathematik_Analysis_Differential_und_Integral|Analysis: Ableiten & Integrieren]]
+>   ![[EP08_Mathematik_Analysis_Differential_und_Integral.mp3]]
+> - [[EP09_Mathematik_Vektorgeometrie_und_Stochastik|3D-Vektorgeometrie & Stochastik]]
+>   ![[EP09_Mathematik_Vektorgeometrie_und_Stochastik.mp3]]
+
 🏠 [[00_HOME_Passerelle_2027|Dashboard]] | 📋 [[01_Pruefungsreglement_und_Strategie|Prüfungsreglement]] | 🔍 [[02_GIBB_TALS_Gap_Analyse|GIBB TALS Gap-Analyse]] | 📝 [[01_Probetest_Mathematik_Schriftlich_und_Muendlich|Probetest Mathematik]]
 
 ---

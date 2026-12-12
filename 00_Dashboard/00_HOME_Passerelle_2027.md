@@ -23,6 +23,8 @@ aliases: ["Home", "Dashboard", "Passerelle 2027"]
 | [[03_Zeitplan_Passerelle_2027]] | 34-Wochen-Masterplan (Dez 2026 – Aug 2027) inkl. Wochenrhythmus, Meilensteine & Spaced Repetition |
 | [[04_Vernetzung_Interdisziplinaer]] | Fächerübergreifende Querverbindungen für tiefes Verständnis & Graph-View |
 | [[05_Lernmethoden_und_Obsidian_Guide]] | Anleitung für Active Recall, Feynman-Technik, Dataview, Callouts & Fehlerprotokoll |
+| [[00_MOC_Podcasts]] | **🎧 16 lokale 2-Host-Lernpodcasts (~2.5 Std. Audio)** für auditives Lernen + Transkripte |
+| [[00_MOC_Grafiken_und_Infografiken]] | **🖼️ 19 hochauflösende Infografiken & Diagramme** über alle 8 Fächer |
 
 ---
 

@@ -18,6 +18,9 @@ estimated_hours: 14
 
 # 🧬 03 Molekulargenetik und Proteinbiosynthese
 
+> [!abstract] 🖼️ Visuelle Übersicht: Proteinbiosynthese (Transkription & Translation)
+> ![[Grafik_Bio_DNA_Proteinbiosynthese.jpg]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Die Molekulargenetik ist wie **Informatik auf molekularer Ebene**! Du hast zwar kein Vorwissen aus der TALS (**Gap: sehr hoch**), aber als Techniker:in wirst du die Logik sofort durchschauen: Die **DNA** ist die schreibgeschützte Festplatte mit dem Quellcode (4 Zeichen: A, T, G, C), die **mRNA** ist eine temporäre Arbeitskopie, die **Codesonne** ist die Übersetzungstabelle (3 Basen = 1 Aminosäure), und die **Ribosomen** sind die 3D-Drucker, die daraus fertige Proteine bauen. Mutationen sind schlicht Bit-Flips oder Bit-Shifts im Code!
 

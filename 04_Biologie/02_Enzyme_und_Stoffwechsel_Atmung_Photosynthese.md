@@ -18,6 +18,9 @@ estimated_hours: 14
 
 # ⚡ 02 Enzyme und Stoffwechsel (Atmung & Photosynthese)
 
+> [!abstract] 🖼️ Visuelle Übersicht: Stoffwechsel-Kreislauf (Photosynthese & Zellatmung)
+> ![[Grafik_Bio_Zellatmung_Photosynthese.jpg]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Stoffwechsel ist das Herzstück der Biochemie und ein **absoluter Prüfungsklassiker** an der Passerelle. Auch wenn du in der TALS keine Zellatmung oder Photosynthese hattest (**Gap: sehr hoch**), kannst du hier enorm von deinem **Chemie- und Physikwissen** profitieren: Enzyme sind schlicht **Katalysatoren** (senken $E_A$, ändern aber nicht $\Delta G$), die Zellatmung ist eine kontrollierte **Redoxreaktion** (Oxidation von Glucose zu $\text{CO}_2$, Reduktion von $\text{O}_2$ zu $\text{H}_2\text{O}$), und die ATP-Synthase funktioniert wie eine molekulare **Turbine**, angetrieben durch einen Protonengradienten!
 

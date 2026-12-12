@@ -15,6 +15,9 @@ estimated_hours: 18
 
 # 04 Integralrechnung und Flächen
 
+> [!abstract] 🖼️ Visuelle Übersicht: Zusammenhang Ableitung & Integral-Fläche
+> ![[Grafik_Mathe_Kurvendiskussion_Integral.jpg]]
+
 ⬅️ [[03_Differentialrechnung_und_Kurvendiskussion|03 Differentialrechnung]] | 🏠 [[00_HOME_Passerelle_2027|Dashboard]] | 📐 [[00_MOC_Mathematik|MOC Mathematik]] | ➡️ [[05_Vektorgeometrie_im_Raum|05 Vektorgeometrie im Raum]]
 
 ---

@@ -15,6 +15,9 @@ estimated_hours: 14
 
 # 07 Stochastik, Kombinatorik und Wahrscheinlichkeit
 
+> [!abstract] 🖼️ Visuelle Übersicht: Binomial- & Standardnormalverteilung
+> ![[Grafik_Mathe_Binomial_Normalverteilung.png]]
+
 ⬅️ [[06_Trigonometrie_und_Geometrie|06 Trigonometrie & Geometrie]] | 🏠 [[00_HOME_Passerelle_2027|Dashboard]] | 📐 [[00_MOC_Mathematik|MOC Mathematik]] | ➡️ [[08_Folgen_Reihen_und_Wachstum|08 Folgen, Reihen & Wachstum]]
 
 ---

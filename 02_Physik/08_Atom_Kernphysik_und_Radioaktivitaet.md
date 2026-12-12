@@ -16,6 +16,9 @@ estimated_hours: 5
 
 # 08 Atom-, Kernphysik und Radioaktivität
 
+> [!abstract] 🖼️ Visuelle Übersicht: Radioaktiver Zerfall & Halbwertszeit
+> ![[Grafik_Physik_Optik_Doppelspalt_Zerfall.png]]
+
 > **Navigation:** [[07_Geometrische_und_Wellenoptik|⬅️ Kapitel 07]] | [[00_MOC_Physik|📚 MOC Physik]] | [[02_Probetest_Naturwissenschaften_Bio_Chemie_Physik|🧪 Probetest NaWi]] | [[00_HOME_Passerelle_2027|🏠 Home]]
 
 ---

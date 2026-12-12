@@ -12,6 +12,9 @@ estimated_hours: 12
 
 # 👥 04 Bevölkerungsgeografie und Demografie
 
+> [!abstract] 🖼️ Visuelle Übersicht: 5-Phasen-Modell des Demografischen Übergangs
+> ![[Grafik_Geo_Demografischer_Uebergang.png]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Willkommen in der **Humangeografie**! Auch wenn du keine Geografie in der TALS hattest, bringen dir deine Mathematikkenntnisse ([[08_Folgen_Reihen_und_Wachstum]]: exponentielles Wachstum, Verdopplungszeit, Raten und Prozente) hier sofort Sicherheit. Demografie-Aufgaben (Bevölkerungspyramiden auswerten, Phasen des demografischen Übergangs bestimmen, Push-/Pull-Faktoren analysieren) kommen in **fast jeder Passerelle-Prüfung** vor – besonders im Zusammenhang mit **China 2027** ([[08_Regionalgeografie_China_2027_und_USA]])!
 

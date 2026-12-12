@@ -17,6 +17,9 @@ estimated_hours: 12
 
 # 2. Chemische Bindungen und Molekülgeometrie
 
+> [!abstract] 🖼️ Visuelle Übersicht: VSEPR-Molekülgeometrie
+> ![[Grafik_Chemie_VSEPR_Titrationskurve.jpg]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Die Begriffe Ionen-, Atom- und Metallbindung sind dir aus der Grundbildung oder Werkstoffkunde möglicherweise qualitativ bekannt. Für die Passerelle musst du jedoch **sicher Lewis-Formeln zeichnen (inkl. Formalladungen und Mesomerie)**, aus der Elektronenpaarabstossung (**VSEPR-Modell**) die exakte dreidimensionale Molekülgeometrie und die **Dipoleigenschaft** vorhersagen sowie **Siedepunkte und Löslichkeiten** systematisch aus zwischenmolekularen Kräften begründen können. Dies ist das Fundament für fast die gesamte organische Chemie und Biochemie!
 

@@ -17,6 +17,9 @@ estimated_hours: 6
 
 # 05 Magnetismus und Elektromagnetische Induktion
 
+> [!abstract] 🖼️ Visuelle Übersicht: Induktion, Sammellinse & Doppelspalt
+> ![[Grafik_Physik_Induktion_Optik_Kern.jpg]]
+
 > **Navigation:** [[04_Elektrostatik_und_Elektrischer_Strom|⬅️ Kapitel 04]] | [[00_MOC_Physik|📚 MOC Physik]] | [[06_Schwingungen_Wellen_und_Akustik|Nächstes Kapitel ➡️]] | [[00_HOME_Passerelle_2027|🏠 Home]]
 
 ---

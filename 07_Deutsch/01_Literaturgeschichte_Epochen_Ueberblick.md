@@ -16,6 +16,9 @@ estimated_hours: 18
 
 # Kapitel 1: Literaturgeschichte — Epochen im Überblick
 
+> [!abstract] 🖼️ Visueller Überblick: Deutsche Literatur-Epochen & Geschichte (1700–Heute)
+> ![[Grafik_Geschichte_Deutsch_Epochenstrahl.jpg]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Die systematische Literaturgeschichte ist eines der **grössten Gaps** gegenüber der Technischen BM (**BM-Gap: sehr hoch**). An der Passerelle wird erwartet, dass du unbekannte Texte (Gedichte, Kurzprosa, Dramenauszüge) begründet einer Epoche zuordnen und deine 3–4 mündlichen Prüfungslektüren präzise in ihren historischen, gesellschaftlichen und geistesgeschichtlichen Kontext einbetten kannst. Merke dir nicht bloss Jahreszahlen, sondern verstehe die **Gegenbewegungen** (Pendelbewegung zwischen Vernunft/Ordnung und Gefühl/Individuum).
 

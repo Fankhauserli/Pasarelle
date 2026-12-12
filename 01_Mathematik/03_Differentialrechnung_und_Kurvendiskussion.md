@@ -15,6 +15,9 @@ estimated_hours: 20
 
 # 03 Differentialrechnung und Kurvendiskussion
 
+> [!abstract] 🖼️ Visuelle Übersicht: Zusammenhang f(x), f'(x), f''(x) & Integral
+> ![[Grafik_Mathe_Kurvendiskussion_Integral.jpg]]
+
 ⬅️ [[02_Funktionen_und_Funktionsklassen|02 Funktionen & Funktionsklassen]] | 🏠 [[00_HOME_Passerelle_2027|Dashboard]] | 📐 [[00_MOC_Mathematik|MOC Mathematik]] | ➡️ [[04_Integralrechnung_und_Flaechen|04 Integralrechnung]]
 
 ---

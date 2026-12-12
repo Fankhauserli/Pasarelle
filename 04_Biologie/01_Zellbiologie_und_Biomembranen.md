@@ -17,6 +17,9 @@ estimated_hours: 12
 
 # 🔬 01 Zellbiologie und Biomembranen
 
+> [!abstract] 🖼️ Visuelle Übersicht: Tierzelle vs. Pflanzenzelle
+> ![[Grafik_Bio_Zelle_Tier_vs_Pflanze.jpg]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Dieses Kapitel ist das absolute Fundament der gesamten Biologie – in der TALS wurde es nicht behandelt (**Gap: sehr hoch**). Nutze dein technisches Verständnis: Eine Zelle ist im Kern eine **hochautomatisierte biochemische Fabrik** mit Kraftwerken (Mitochondrien), Bauplan-Archiv (Zellkern), Fertigungsstrassen (ER/Ribosomen), Verpackungs- und Versandabteilung (Golgi-Apparat) und einer selektiven Sicherheitsmauer (Biomembran). Osmose und Diffusion lassen sich direkt mit physikalischer Thermodynamik (Brownsche Molekularbewegung, Konzentrationsgradienten) verstehen.
 

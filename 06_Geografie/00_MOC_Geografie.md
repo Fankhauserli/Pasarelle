@@ -12,6 +12,14 @@ estimated_hours: 115
 
 # 🌍 Geografie – Passerelle 2027 (SBFI / SMK)
 
+> [!tip] 🎧 Passerelle auf die Ohren – Audio-Podcasts zu diesem Fach
+> - [[EP05_Geografie_Erde_Klima_und_Wasser|Plattentektonik, Klima, Föhn & Wasser]]
+>   ![[EP05_Geografie_Erde_Klima_und_Wasser.mp3]]
+> - [[EP06_Geografie_Mensch_Stadt_Wirtschaft_Schweiz|Demografie, Stadt, Wirtschaft & Schweiz]]
+>   ![[EP06_Geografie_Mensch_Stadt_Wirtschaft_Schweiz.mp3]]
+> - [[EP07_Geografie_China_2027_und_USA_Spezial|China 2027 Spezial (+ USA)]]
+>   ![[EP07_Geografie_China_2027_und_USA_Spezial.mp3]]
+
 > [!danger] GIBB Technische BM (TALS) – Priorität 1 (BM-Gap: SEHR HOCH)
 > In der **Technischen Berufsmaturität (TALS, GIBB Bern)** wird Geografie **nicht** unterrichtet. Du startest hier bei **null schulischem Vorwissen** auf Gymnasialniveau. Gleichzeitig macht Geografie **50 % der Note im Prüfungsbereich Geistes- und Sozialwissenschaften** aus!
 >

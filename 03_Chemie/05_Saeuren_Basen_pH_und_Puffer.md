@@ -18,6 +18,9 @@ estimated_hours: 16
 
 # 5. Säuren, Basen, pH-Berechnungen und Puffersysteme
 
+> [!abstract] 🖼️ Visuelle Übersicht: Exakte Säure-Base-Titrationskurve
+> ![[Grafik_Chemie_Titrationskurve_Exakt.png]]
+
 > [!tip] GIBB Technische BM (TALS) Kontext
 > Dieses Kapitel hat für TALS-Absolventen ein **sehr hohes BM-Gap** und gehört gleichzeitig zu den **absoluten Schwerpunkten jeder Passerelle-Chemieprüfung**. Du bringst aus der Mathematik den sicheren Umgang mit dem Zehnerlogarithmus ($\lg$) mit. Neu und intensiv zu trainieren sind das **Brønsted-Konzept**, der Umgang mit der $pK_S$/$pK_B$-Tabelle im Formelbuch, die **vier pH-Berechnungsfälle** (starke/schwache Säure bzw. Base), **Titrationskurven** (inkl. Äquivalenz- und Halbäquivalenzpunkt) sowie **Puffersysteme** (Henderson-Hasselbalch-Gleichung, Blutpuffer).
 
