@@ -198,18 +198,14 @@ flowchart TD
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Worin unterscheiden sich $\alpha$-D-Glucose und $\beta$-D-Glucose in der Haworth-Projektion?
-   *Antwort:* An der Stellung der $\text{OH}$-Gruppe am anomeren C-1-Atom: bei $\alpha$ zeigt sie nach unten, bei $\beta$ nach oben.
-2. **Frage:** Warum gibt Saccharose eine negative Fehling-Probe, Maltose aber eine positive?
-   *Antwort:* In Maltose ist am zweiten Glucosering noch ein freies Halbacetal (C-1) vorhanden, das sich zur reduzierenden Aldehydgruppe öffnen kann; in Saccharose sind beide anomeren C-Atome in der $\alpha$-1,2-glykosidischen Bindung blockiert.
-3. **Frage:** Was bedeutet der Begriff «amphiphil» am Beispiel einer Seife?
-   *Antwort:* Das Molekül besitzt gleichzeitig einen polaren, wasserliebenden (hydrophilen) Teil ($-\text{COO}^-$) und einen unpolaren, fettliebenden (lipophilen/hydrophoben) Teil (lange Alkylkette).
-4. **Frage:** Welche chemischen Wechselwirkungen stabilisieren die Sekundärstruktur eines Proteins?
-   *Antwort:* Wasserstoffbrückenbindungen zwischen der $\text{C}=\text{O}$-Gruppe und der $\text{N}-\text{H}$-Gruppe des Peptidrückgrats.
-5. **Frage:** Worin unterscheiden sich Elastomere und Duroplaste in ihrer molekularen Struktur?
-   *Antwort:* Beide sind dreidimensional kovalent vernetzt (daher nicht schmelzbar); Elastomere sind jedoch **weitmaschig** vernetzt (elastisch dehnbar), während Duroplaste **engmaschig** vernetzt sind (hart und spröde).
-6. **Frage:** Welche Bindungsart verbindet die einzelnen Monomere in Nylon (Polyamid) – und wo kommt genau diese Bindung in der Biologie vor?
-   *Antwort:* Die Amidbindung ($-\text{CO}-\text{NH}-$); in der Biologie entspricht sie exakt der **Peptidbindung** in Proteinen.
+#flashcards
+
+**Worin unterscheiden sich $\alpha$-D-Glucose und $\beta$-D-Glucose in der Haworth-Projektion?** :: An der Stellung der $\text{OH}$-Gruppe am anomeren C-1-Atom: bei $\alpha$ zeigt sie nach unten, bei $\beta$ nach oben.
+**Warum gibt Saccharose eine negative Fehling-Probe, Maltose aber eine positive?** :: In Maltose ist am zweiten Glucosering noch ein freies Halbacetal (C-1) vorhanden, das sich zur reduzierenden Aldehydgruppe öffnen kann; in Saccharose sind beide anomeren C-Atome in der $\alpha$-1,2-glykosidischen Bindung blockiert.
+**Was bedeutet der Begriff «amphiphil» am Beispiel einer Seife?** :: Das Molekül besitzt gleichzeitig einen polaren, wasserliebenden (hydrophilen) Teil ($-\text{COO}^-$) und einen unpolaren, fettliebenden (lipophilen/hydrophoben) Teil (lange Alkylkette).
+**Welche chemischen Wechselwirkungen stabilisieren die Sekundärstruktur eines Proteins?** :: Wasserstoffbrückenbindungen zwischen der $\text{C}=\text{O}$-Gruppe und der $\text{N}-\text{H}$-Gruppe des Peptidrückgrats.
+**Worin unterscheiden sich Elastomere und Duroplaste in ihrer molekularen Struktur?** :: Beide sind dreidimensional kovalent vernetzt (daher nicht schmelzbar); Elastomere sind jedoch **weitmaschig** vernetzt (elastisch dehnbar), während Duroplaste **engmaschig** vernetzt sind (hart und spröde).
+**Welche Bindungsart verbindet die einzelnen Monomere in Nylon (Polyamid) – und wo kommt genau diese Bindung in der Biologie vor?** :: Die Amidbindung ($-\text{CO}-\text{NH}-$); in der Biologie entspricht sie exakt der **Peptidbindung** in Proteinen.
 
 ---
 

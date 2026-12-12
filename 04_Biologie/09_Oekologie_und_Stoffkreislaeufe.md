@@ -208,20 +208,15 @@ Durch übermässigen Eintrag von **Phosphat ($\text{PO}_4^{3-}$)** und **Nitrat 
 
 ## 🧠 Active Recall (Selbsttest)
 
-1. **Frage:** Was ist der Unterschied zwischen Biotop, Biozönose und Ökosystem?
-   - *Antwort:* **Biotop** = unbelebter Lebensraum; **Biozönose** = Lebensgemeinschaft aller Organismen; **Ökosystem** = Biotop + Biozönose.
-2. **Frage:** Worin unterscheiden sich stenöke und euryöke Arten?
-   - *Antwort:* **Stenök** = enger Toleranzbereich (Spezialist, guter Bioindikator); **euryök** = weiter Toleranzbereich (Generalist).
-3. **Frage:** Erkläre kurz die Bergmannsche und die Allensche Regel.
-   - *Antwort:* **Bergmann:** Gleichwarme Tiere sind in kalten Gebieten grösser (kleineres $A/V$-Verhältnis). **Allen:** Körperanhänge (Ohren, Schwanz) sind in kalten Gebieten kleiner → beides minimiert Wärmeverlust.
-4. **Frage:** Wie verhalten sich Räuber- und Beutekurve in der 1. Lotka-Volterra-Regel?
-   - *Antwort:* Periodische Schwankungen, wobei das **Räubermaximum zeitlich verzögert** auf das Beutemaximum folgt.
-5. **Frage:** Nenne drei Unterschiede zwischen r-Strategen und K-Strategen.
-   - *Antwort:* r-Strategen: viele Nachkommen, keine Brutpflege, kurze Lebensdauer (z. B. Mäuse). K-Strategen: wenige Nachkommen, intensive Brutpflege, lange Lebensdauer (z. B. Elefanten).
-6. **Frage:** Warum können Stoffe in einem Ökosystem im Kreislauf geführt werden, Energie aber nicht?
-   - *Antwort:* Destruenten mineralisieren tote Biomasse wieder zu Nährsalzen/$\text{CO}_2$ (Kreislauf). Energie hingegen wird bei der Zellatmung auf jeder Stufe als nicht weiter nutzbare **Wärme** abgegeben (Einbahnstrasse, braucht ständigen Nachschub durch Sonnenlicht).
-7. **Frage:** Welche zwei Bakteriengruppen machen Luftstickstoff ($\text{N}_2$) letztlich als Nitrat ($\text{NO}_3^-$) für Pflanzen verfügbar?
-   - *Antwort:* 1. **Knöllchenbakterien** (Stickstofffixierung: $\text{N}_2 \rightarrow \text{NH}_4^+$), 2. **Nitrifizierende Bakterien** (Nitrifikation: $\text{NH}_4^+ \rightarrow \text{NO}_2^- \rightarrow \text{NO}_3^-$).
+#flashcards
+
+**Was ist der Unterschied zwischen Biotop, Biozönose und Ökosystem?** :: **Biotop** = unbelebter Lebensraum; **Biozönose** = Lebensgemeinschaft aller Organismen; **Ökosystem** = Biotop + Biozönose.
+**Worin unterscheiden sich stenöke und euryöke Arten?** :: **Stenök** = enger Toleranzbereich (Spezialist, guter Bioindikator); **euryök** = weiter Toleranzbereich (Generalist).
+**Erkläre kurz die Bergmannsche und die Allensche Regel.** :: **Bergmann:** Gleichwarme Tiere sind in kalten Gebieten grösser (kleineres $A/V$-Verhältnis). **Allen:** Körperanhänge (Ohren, Schwanz) sind in kalten Gebieten kleiner → beides minimiert Wärmeverlust.
+**Wie verhalten sich Räuber- und Beutekurve in der 1. Lotka-Volterra-Regel?** :: Periodische Schwankungen, wobei das **Räubermaximum zeitlich verzögert** auf das Beutemaximum folgt.
+**Nenne drei Unterschiede zwischen r-Strategen und K-Strategen.** :: r-Strategen: viele Nachkommen, keine Brutpflege, kurze Lebensdauer (z. B. Mäuse). K-Strategen: wenige Nachkommen, intensive Brutpflege, lange Lebensdauer (z. B. Elefanten).
+**Warum können Stoffe in einem Ökosystem im Kreislauf geführt werden, Energie aber nicht?** :: Destruenten mineralisieren tote Biomasse wieder zu Nährsalzen/$\text{CO}_2$ (Kreislauf). Energie hingegen wird bei der Zellatmung auf jeder Stufe als nicht weiter nutzbare **Wärme** abgegeben (Einbahnstrasse, braucht ständigen Nachschub durch Sonnenlicht).
+**Welche zwei Bakteriengruppen machen Luftstickstoff ($\text{N}_2$) letztlich als Nitrat ($\text{NO}_3^-$) für Pflanzen verfügbar?** :: 1. **Knöllchenbakterien** (Stickstofffixierung: $\text{N}_2 \rightarrow \text{NH}_4^+$), 2. **Nitrifizierende Bakterien** (Nitrifikation: $\text{NH}_4^+ \rightarrow \text{NO}_2^- \rightarrow \text{NO}_3^-$).
 
 ---
 

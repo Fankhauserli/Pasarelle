@@ -221,18 +221,14 @@ $$\text{N}_2\,(g) + 3\,\text{H}_2\,(g) \rightleftharpoons 2\,\text{NH}_3\,(g) \q
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Welches Vorzeichen hat $\Delta_R H$ bei einer exothermen Reaktion, und wie liegen Edukte und Produkte im Energiediagramm?
-   *Antwort:* $\Delta_R H < 0$; die Produkte liegen energetisch tiefer als die Edukte.
-2. **Frage:** Welchen Wert hat $\Delta_f H^0$ für $\text{O}_2\,(g)$, $\text{Fe}\,(s)$ und $\text{C}\text{ (Graphit)}$?
-   *Antwort:* Exakt $0\,\text{kJ}\,\text{mol}^{-1}$ (Definition für Elemente in ihrem stabilsten Standardzustand).
-3. **Frage:** Wann ist eine Reaktion bei jeder Temperatur freiwillig?
-   *Antwort:* Wenn sie exotherm ist ($\Delta H < 0$) und die Entropie zunimmt ($\Delta S > 0$), denn dann ist $\Delta G = \Delta H - T\Delta S$ immer negativ.
-4. **Frage:** Warum ändert eine Konzentrations- oder Druckänderung die Gleichgewichtskonstante $K_c$ nicht?
-   *Antwort:* $K_c$ ist eine rein temperaturabhängige Konstante; das System verschiebt lediglich die Einzelkonzentrationen so, dass der Quotient $K_c$ wieder exakt denselben Wert annimmt.
-5. **Frage:** Warum werden Feststoffe im Massenwirkungsgesetz weggelassen?
-   *Antwort:* Weil ein reiner Feststoff eine konstante Dichte und damit eine konstante Stoffmengenkonzentration besitzt, die bereits in die Konstante $K_c$ einbezogen ist.
-6. **Frage:** Was besagt die RGT-Regel?
-   *Antwort:* Eine Temperaturerhöhung um $10\,\text{K}$ erhöht die Reaktionsgeschwindigkeit (bei vielen Reaktionen nahe Raumtemperatur) um etwa das 2- bis 4-Fache.
+#flashcards
+
+**Welches Vorzeichen hat $\Delta_R H$ bei einer exothermen Reaktion, und wie liegen Edukte und Produkte im Energiediagramm?** :: $\Delta_R H < 0$; die Produkte liegen energetisch tiefer als die Edukte.
+**Welchen Wert hat $\Delta_f H^0$ für $\text{O}_2\,(g)$, $\text{Fe}\,(s)$ und $\text{C}\text{ (Graphit)}$?** :: Exakt $0\,\text{kJ}\,\text{mol}^{-1}$ (Definition für Elemente in ihrem stabilsten Standardzustand).
+**Wann ist eine Reaktion bei jeder Temperatur freiwillig?** :: Wenn sie exotherm ist ($\Delta H < 0$) und die Entropie zunimmt ($\Delta S > 0$), denn dann ist $\Delta G = \Delta H - T\Delta S$ immer negativ.
+**Warum ändert eine Konzentrations- oder Druckänderung die Gleichgewichtskonstante $K_c$ nicht?** :: $K_c$ ist eine rein temperaturabhängige Konstante; das System verschiebt lediglich die Einzelkonzentrationen so, dass der Quotient $K_c$ wieder exakt denselben Wert annimmt.
+**Warum werden Feststoffe im Massenwirkungsgesetz weggelassen?** :: Weil ein reiner Feststoff eine konstante Dichte und damit eine konstante Stoffmengenkonzentration besitzt, die bereits in die Konstante $K_c$ einbezogen ist.
+**Was besagt die RGT-Regel?** :: Eine Temperaturerhöhung um $10\,\text{K}$ erhöht die Reaktionsgeschwindigkeit (bei vielen Reaktionen nahe Raumtemperatur) um etwa das 2- bis 4-Fache.
 
 ---
 

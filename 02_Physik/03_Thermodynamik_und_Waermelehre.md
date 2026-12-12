@@ -261,20 +261,15 @@ Der maximal theoretisch erreichbare Wirkungsgrad einer Wärmekraftmaschine zwisc
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Warum bleibt die Temperatur beim Kochen von Wasser konstant bei $100^\circ\text{C}$, obwohl der Herd ständig Energie zuführt?
-   **Antwort:** Die zugeführte Wärmeenergie (Verdampfungswärme $L_V$) wird vollständig benötigt, um die Wasserstoffbrücken zwischen den Wassermolekülen aufzubrechen, nicht zur Erhöhung der mittleren kinetischen Energie.
-2. **Frage:** Wie hängen Längenausdehnungskoeffizient $\alpha$ und Volumenausdehnungskoeffizient $\gamma$ bei isotropen Festkörpern zusammen?
-   **Antwort:** $\gamma \approx 3\alpha$.
-3. **Frage:** Warum verläuft eine Adiabate im $p$-$V$-Diagramm steiler als eine Isotherme?
-   **Antwort:** Bei adiabatischer Expansion verrichtet das Gas Arbeit auf Kosten seiner inneren Energie ($Q=0 \implies \Delta U = W < 0$). Daher sinkt die Temperatur $T$, sodass der Druck $p$ stärker abfällt als bei konstanter Temperatur.
-4. **Frage:** Welches Gesetz beschreibt die abgestrahlte Leistung eines Körpers in Abhängigkeit von seiner absoluten Temperatur?
-   **Antwort:** Das Stefan-Boltzmann-Gesetz: $P = \varepsilon \sigma A T^4$. Verdoppelt man die absolute Temperatur $T$, versechzehnfacht ($2^4$) sich die Strahlungsleistung.
-5. **Frage:** Warum ist die molare Wärmekapazität $C_p$ bei konstantem Druck grösser als $C_V$ bei konstantem Volumen?
-   **Antwort:** Bei isobarer Erwärmung dehnt sich das Gas aus und leistet zusätzlich Volumenarbeit gegen den Aussendruck; diese Energie muss zusätzlich als Wärme zugeführt werden ($C_p = C_V + R$).
-6. **Frage:** Was besagt der 2. Hauptsatz der Thermodynamik für den Wirkungsgrad jeder Wärmekraftmaschine?
-   **Antwort:** Kein realer Kreisprozess kann Wärme vollständig in Arbeit umwandeln ($\eta < 1$). Der maximale Wirkungsgrad ist durch den Carnot-Wirkungsgrad $\eta_C = 1 - T_C/T_H$ begrenzt.
-7. **Frage:** Warum kann eine Wärmepumpe aus $1\text{ kWh}$ Strom $3.5\text{ kWh}$ Heizwärme erzeugen, ohne den Energieerhaltungssatz zu verletzen?
-   **Antwort:** Weil sie die fehlenden $2.5\text{ kWh}$ als Umweltwärme aus Luft, Boden oder Grundwasser aufnimmt und auf ein höheres Temperaturniveau «pumpt».
+#flashcards
+
+**Warum bleibt die Temperatur beim Kochen von Wasser konstant bei $100^\circ\text{C}$, obwohl der Herd ständig Energie zuführt?** :: Die zugeführte Wärmeenergie (Verdampfungswärme $L_V$) wird vollständig benötigt, um die Wasserstoffbrücken zwischen den Wassermolekülen aufzubrechen, nicht zur Erhöhung der mittleren kinetischen Energie.
+**Wie hängen Längenausdehnungskoeffizient $\alpha$ und Volumenausdehnungskoeffizient $\gamma$ bei isotropen Festkörpern zusammen?** :: $\gamma \approx 3\alpha$.
+**Warum verläuft eine Adiabate im $p$-$V$-Diagramm steiler als eine Isotherme?** :: Bei adiabatischer Expansion verrichtet das Gas Arbeit auf Kosten seiner inneren Energie ($Q=0 \implies \Delta U = W < 0$). Daher sinkt die Temperatur $T$, sodass der Druck $p$ stärker abfällt als bei konstanter Temperatur.
+**Welches Gesetz beschreibt die abgestrahlte Leistung eines Körpers in Abhängigkeit von seiner absoluten Temperatur?** :: Das Stefan-Boltzmann-Gesetz: $P = \varepsilon \sigma A T^4$. Verdoppelt man die absolute Temperatur $T$, versechzehnfacht ($2^4$) sich die Strahlungsleistung.
+**Warum ist die molare Wärmekapazität $C_p$ bei konstantem Druck grösser als $C_V$ bei konstantem Volumen?** :: Bei isobarer Erwärmung dehnt sich das Gas aus und leistet zusätzlich Volumenarbeit gegen den Aussendruck; diese Energie muss zusätzlich als Wärme zugeführt werden ($C_p = C_V + R$).
+**Was besagt der 2. Hauptsatz der Thermodynamik für den Wirkungsgrad jeder Wärmekraftmaschine?** :: Kein realer Kreisprozess kann Wärme vollständig in Arbeit umwandeln ($\eta < 1$). Der maximale Wirkungsgrad ist durch den Carnot-Wirkungsgrad $\eta_C = 1 - T_C/T_H$ begrenzt.
+**Warum kann eine Wärmepumpe aus $1\text{ kWh}$ Strom $3.5\text{ kWh}$ Heizwärme erzeugen, ohne den Energieerhaltungssatz zu verletzen?** :: Weil sie die fehlenden $2.5\text{ kWh}$ als Umweltwärme aus Luft, Boden oder Grundwasser aufnimmt und auf ein höheres Temperaturniveau «pumpt».
 
 ---
 

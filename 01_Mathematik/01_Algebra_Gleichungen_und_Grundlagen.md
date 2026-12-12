@@ -347,20 +347,15 @@ Bei Ungleichungen gilt dieselbe Regel wie bei Gleichungen, mit **einer zentralen
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Warum ist das Quadrieren beider Seiten einer Gleichung keine Äquivalenzumformung?
-   - *Antwort:* Weil $(-a)^2 = a^2$ gilt; aus einer falschen Gleichung wie $-3 = 3$ entsteht nach dem Quadrieren die wahre Aussage $9 = 9$. Deshalb können Scheinlösungen entstehen und die Probe in der Ursprungsgleichung ist Pflicht.
-2. **Frage:** Welchen Wert hat $\sqrt{x^2}$ für beliebige $x \in \mathbb{R}$?
-   - *Antwort:* $\sqrt{x^2} = |x|$ (da die Quadratwurzel per Definition immer nicht-negativ ist).
-3. **Frage:** Wie lautet die Basiswechselformel für $\log_a(b)$?
-   - *Antwort:* $\log_a(b) = \frac{\ln(b)}{\ln(a)} = \frac{\lg(b)}{\lg(a)}$ (für $a > 0, a \neq 1, b > 0$).
-4. **Frage:** Wann darf man bei einer Ungleichung beide Seiten mit einem Term $T(x)$ multiplizieren?
-   - *Antwort:* Nur wenn das Vorzeichen von $T(x)$ bekannt ist (bei $T(x) > 0$ bleibt das Zeichen gleich, bei $T(x) < 0$ dreht es sich um). Besser: Alles auf eine Seite bringen und eine Vorzeichentabelle verwenden.
-5. **Frage:** Woran erkennt man im Gauss-Verfahren, dass ein LGS unendlich viele Lösungen hat?
-   - *Antwort:* In der Zeilenstufenform entsteht eine Nullzeile $(0 \; 0 \; 0 \mid 0)$ (ohne Widerspruchszeile), sodass weniger linear unabhängige Gleichungen als Unbekannte vorliegen und mindestens ein Parameter frei wählbar ist.
-6. **Frage:** Was besagt der Satz vom Nullprodukt?
-   - *Antwort:* Ein Produkt reeller Zahlen ist genau dann null, wenn mindestens einer der Faktoren null ist: $A \cdot B = 0 \iff A = 0 \lor B = 0$.
-7. **Frage:** Welche Bedingung muss das Argument $u$ in $\ln(u)$ erfüllen?
-   - *Antwort:* $u > 0$ (strikt positiv; $\ln(0)$ und Logarithmen negativer Zahlen sind in $\mathbb{R}$ nicht definiert).
+#flashcards
+
+**Warum ist das Quadrieren beider Seiten einer Gleichung keine Äquivalenzumformung?** :: Weil $(-a)^2 = a^2$ gilt; aus einer falschen Gleichung wie $-3 = 3$ entsteht nach dem Quadrieren die wahre Aussage $9 = 9$. Deshalb können Scheinlösungen entstehen und die Probe in der Ursprungsgleichung ist Pflicht.
+**Welchen Wert hat $\sqrt{x^2}$ für beliebige $x \in \mathbb{R}$?** :: $\sqrt{x^2} = |x|$ (da die Quadratwurzel per Definition immer nicht-negativ ist).
+**Wie lautet die Basiswechselformel für $\log_a(b)$?** :: $\log_a(b) = \frac{\ln(b)}{\ln(a)} = \frac{\lg(b)}{\lg(a)}$ (für $a > 0, a \neq 1, b > 0$).
+**Wann darf man bei einer Ungleichung beide Seiten mit einem Term $T(x)$ multiplizieren?** :: Nur wenn das Vorzeichen von $T(x)$ bekannt ist (bei $T(x) > 0$ bleibt das Zeichen gleich, bei $T(x) < 0$ dreht es sich um). Besser: Alles auf eine Seite bringen und eine Vorzeichentabelle verwenden.
+**Woran erkennt man im Gauss-Verfahren, dass ein LGS unendlich viele Lösungen hat?** :: In der Zeilenstufenform entsteht eine Nullzeile $(0 \; 0 \; 0 \mid 0)$ (ohne Widerspruchszeile), sodass weniger linear unabhängige Gleichungen als Unbekannte vorliegen und mindestens ein Parameter frei wählbar ist.
+**Was besagt der Satz vom Nullprodukt?** :: Ein Produkt reeller Zahlen ist genau dann null, wenn mindestens einer der Faktoren null ist: $A \cdot B = 0 \iff A = 0 \lor B = 0$.
+**Welche Bedingung muss das Argument $u$ in $\ln(u)$ erfüllen?** :: $u > 0$ (strikt positiv; $\ln(0)$ und Logarithmen negativer Zahlen sind in $\mathbb{R}$ nicht definiert).
 
 ---
 

@@ -190,22 +190,16 @@ Wie misst man den Entwicklungsstand eines Landes? Rein wirtschaftliche Masse rei
 
 ## 🧠 Active Recall (Selbsttest)
 
-1. **Warum liegt das Bestandserhaltungsniveau bei $\text{TFR} \approx 2{,}1$ Kindern pro Frau und nicht bei $2{,}0$?**
-   > Weil statistisch etwas mehr Knaben als Mädchen geboren werden und ein kleiner Teil der Kinder das gebärfähige Alter nicht erreicht.
-2. **In welcher Phase des demografischen Übergangs wächst die Bevölkerung am schnellsten?**
-   > Am Übergang von Phase 2 zu Phase 3 (wenn die Schere zwischen hoher Geburtenrate und stark gesunkener Sterberate am weitesten geöffnet ist).
-3. **Welche Form hat die Bevölkerungspyramide eines Landes in Phase 5?**
-   > Urnen- oder Pilzform (sehr schmale Basis, breite ältere Jahrgänge).
-4. **Was versteht man unter der «demografischen Dividende»?**
-   > Eine vorübergehende Phase nach raschem Geburtenrückgang, in der der Anteil der Menschen im erwerbsfähigen Alter besonders hoch ist (wenig Kinder, noch wenig Rentner) $\rightarrow$ grosses Wachstumspotenzial.
-5. **Nenne die drei Dimensionen des HDI.**
-   > Gesundheit (Lebenserwartung), Bildung (Schuljahre) und Lebensstandard (BNE pro Kopf in KKP).
-6. **Was bedeutet ein Gini-Koeffizient von $0{,}60$ im Vergleich zu $0{,}28$?**
-   > $0{,}60$ zeigt eine sehr starke Einkommensungleichheit an (z. B. Südafrika), $0{,}28$ eine relativ gleiche Verteilung (z. B. Skandinavien).
-7. **Was sind Remittances?**
-   > Geldüberweisungen von Migrant*innen im Ausland an ihre Familien in den Herkunftsländern.
-8. **Wie rechnet man die Verdopplungszeit aus einer jährlichen Wachstumsrate $w$ (in %) schnell aus?**
-   > Mit der 70er-Regel: $T_2 \approx 70 / w$.
+#flashcards
+
+**Warum liegt das Bestandserhaltungsniveau bei $\text{TFR} \approx 2{,}1$ Kindern pro Frau und nicht bei $2{,}0$?** :: Weil statistisch etwas mehr Knaben als Mädchen geboren werden und ein kleiner Teil der Kinder das gebärfähige Alter nicht erreicht.
+**In welcher Phase des demografischen Übergangs wächst die Bevölkerung am schnellsten?** :: Am Übergang von Phase 2 zu Phase 3 (wenn die Schere zwischen hoher Geburtenrate und stark gesunkener Sterberate am weitesten geöffnet ist).
+**Welche Form hat die Bevölkerungspyramide eines Landes in Phase 5?** :: Urnen- oder Pilzform (sehr schmale Basis, breite ältere Jahrgänge).
+**Was versteht man unter der «demografischen Dividende»?** :: Eine vorübergehende Phase nach raschem Geburtenrückgang, in der der Anteil der Menschen im erwerbsfähigen Alter besonders hoch ist (wenig Kinder, noch wenig Rentner) $\rightarrow$ grosses Wachstumspotenzial.
+**Nenne die drei Dimensionen des HDI.** :: Gesundheit (Lebenserwartung), Bildung (Schuljahre) und Lebensstandard (BNE pro Kopf in KKP).
+**Was bedeutet ein Gini-Koeffizient von $0{,}60$ im Vergleich zu $0{,}28$?** :: $0{,}60$ zeigt eine sehr starke Einkommensungleichheit an (z. B. Südafrika), $0{,}28$ eine relativ gleiche Verteilung (z. B. Skandinavien).
+**Was sind Remittances?** :: Geldüberweisungen von Migrant*innen im Ausland an ihre Familien in den Herkunftsländern.
+**Wie rechnet man die Verdopplungszeit aus einer jährlichen Wachstumsrate $w$ (in %) schnell aus?** :: Mit der 70er-Regel: $T_2 \approx 70 / w$.
 
 ---
 

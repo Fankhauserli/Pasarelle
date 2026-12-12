@@ -213,22 +213,16 @@ Die beiden Nieren filtern täglich ca. **$1500 - 1800\,\text{L}$ Blut** und regu
 
 ## 🧠 Active Recall (Selbsttest)
 
-1. **Frage:** Welche Arterie im menschlichen Körper führt sauerstoffarmes Blut, und welche Vene führt sauerstoffreiches Blut?
-   - *Antwort:* **Lungenarterie** ($\text{O}_2$-arm, vom rechten Ventrikel zur Lunge) und **Lungenvene** ($\text{O}_2$-reich, von der Lunge zum linken Vorhof).
-2. **Frage:** Warum ist die Muskelwand der linken Herzkammer viel dicker als die der rechten?
-   - *Antwort:* Die linke Kammer muss das Blut mit viel höherem Druck durch den gesamten grossen Körperkreislauf pumpen (rechte Kammer nur durch den kurzen Lungenkreislauf).
-3. **Frage:** Welche Funktion hat die Galle bei der Fettverdauung, und wo wird sie produziert?
-   - *Antwort:* Sie wird in der **Leber** produziert (in der Gallenblase gespeichert) und **emulgiert Fette** in winzige Tröpfchen (Oberflächenvergrösserung für Lipasen; enthält keine Enzyme!).
-4. **Frage:** Welches Enzym spaltet Proteine im Magen, und welches spaltet Stärke im Mund?
-   - *Antwort:* Magen: **Pepsin** (bei pH 2); Mund: **Speichel-Amylase** (bei pH 7).
-5. **Frage:** Warum ist die Dünndarmwand mit Falten, Zotten und Mikrovilli ausgestattet?
-   - *Antwort:* Extreme **Oberflächenvergrösserung** ($\approx 200\,\text{m}^2$) für eine schnelle und vollständige Resorption der Nährstoffe.
-6. **Frage:** Wie viel Primärharn entsteht pro Tag, und wie viel Endharn wird ausgeschieden?
-   - *Antwort:* Ca. **$180\,\text{L}$ Primärharn** → durch $99\,\%$ Rückresorption nur ca. **$1{,}5\,\text{L}$ Endharn**.
-7. **Frage:** Wie wirkt das Hormon ADH auf die Niere?
-   - *Antwort:* Es baut **Aquaporine** (Wasserkanäle) ins Sammelrohr ein → mehr Wasser wird osmotisch zurückgewonnen → konzentrierter Urin.
-8. **Frage:** Warum kann eine Person mit Blutgruppe 0 als Universalspender (für Erythrozyten), aber nicht als Universalempfänger dienen?
-   - *Antwort:* Erythrozyten der Gruppe 0 tragen **keine Antigene (A/B)** (werden von fremden Antikörpern nicht angegriffen). Im eigenen Plasma besitzt Gruppe 0 aber **sowohl Anti-A als auch Anti-B**, sodass fremde Erythrozyten mit A oder B sofort verklumpen würden.
+#flashcards
+
+**Welche Arterie im menschlichen Körper führt sauerstoffarmes Blut, und welche Vene führt sauerstoffreiches Blut?** :: **Lungenarterie** ($\text{O}_2$-arm, vom rechten Ventrikel zur Lunge) und **Lungenvene** ($\text{O}_2$-reich, von der Lunge zum linken Vorhof).
+**Warum ist die Muskelwand der linken Herzkammer viel dicker als die der rechten?** :: Die linke Kammer muss das Blut mit viel höherem Druck durch den gesamten grossen Körperkreislauf pumpen (rechte Kammer nur durch den kurzen Lungenkreislauf).
+**Welche Funktion hat die Galle bei der Fettverdauung, und wo wird sie produziert?** :: Sie wird in der **Leber** produziert (in der Gallenblase gespeichert) und **emulgiert Fette** in winzige Tröpfchen (Oberflächenvergrösserung für Lipasen; enthält keine Enzyme!).
+**Welches Enzym spaltet Proteine im Magen, und welches spaltet Stärke im Mund?** :: Magen: **Pepsin** (bei pH 2); Mund: **Speichel-Amylase** (bei pH 7).
+**Warum ist die Dünndarmwand mit Falten, Zotten und Mikrovilli ausgestattet?** :: Extreme **Oberflächenvergrösserung** ($\approx 200\,\text{m}^2$) für eine schnelle und vollständige Resorption der Nährstoffe.
+**Wie viel Primärharn entsteht pro Tag, und wie viel Endharn wird ausgeschieden?** :: Ca. **$180\,\text{L}$ Primärharn** → durch $99\,\%$ Rückresorption nur ca. **$1{,}5\,\text{L}$ Endharn**.
+**Wie wirkt das Hormon ADH auf die Niere?** :: Es baut **Aquaporine** (Wasserkanäle) ins Sammelrohr ein → mehr Wasser wird osmotisch zurückgewonnen → konzentrierter Urin.
+**Warum kann eine Person mit Blutgruppe 0 als Universalspender (für Erythrozyten), aber nicht als Universalempfänger dienen?** :: Erythrozyten der Gruppe 0 tragen **keine Antigene (A/B)** (werden von fremden Antikörpern nicht angegriffen). Im eigenen Plasma besitzt Gruppe 0 aber **sowohl Anti-A als auch Anti-B**, sodass fremde Erythrozyten mit A oder B sofort verklumpen würden.
 
 ---
 

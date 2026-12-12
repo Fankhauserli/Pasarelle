@@ -171,22 +171,16 @@ Widerstand in einer totalitären Diktatur bedeutete fast immer Lebensgefahr für
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Was wurde im geheimen Zusatzprotokoll des Hitler-Stalin-Pakts (August 1939) vereinbart?
-   - **Antwort:** Die Aufteilung Osteuropas (Polen, Baltikum, Finnland, Bessarabien) in eine deutsche und eine sowjetische Interessensphäre.
-2. **Frage:** Welche drei Schlachten (1942/43) markierten die entscheidende militärische Wende des Zweiten Weltkriegs?
-   - **Antwort:** Midway (Pazifik, Juni 1942), El Alamein (Nordafrika, Nov. 1942) und Stalingrad (Ostfront, Feb. 1943).
-3. **Frage:** Was war der *D-Day* (6. Juni 1944)?
-   - **Antwort:** Die Landung der Westalliierten (USA, GB, Kanada) in der Normandie, die die lang geforderte Zweite Front gegen Deutschland im Westen eröffnete.
-4. **Frage:** Was regelten die Nürnberger Gesetze (1935)?
-   - **Antwort:** Sie machten deutsche Juden zu Staatsangehörigen minderen Rechts (Verlust des Bürgerrechts) und verboten Ehen zwischen Juden und Nichtjuden («Blutschutzgesetz»).
-5. **Frage:** Was war die tatsächliche Funktion der Wannseekonferenz (20. Januar 1942)?
-   - **Antwort:** Nicht der erstmalige Beschluss zum Mord, sondern die bürokratische und logistische Koordination der bereits laufenden systematischen Vernichtung aller europäischen Juden («Endlösung») zwischen SS und Ministerien.
-6. **Frage:** Nenne drei unterschiedliche Widerstandsgruppen oder -personen gegen den Nationalsozialismus in Deutschland.
-   - **Antwort:** Z. B. Georg Elser (Einzelattentäter), Weisse Rose / Geschwister Scholl (Studierende), Kreis um Stauffenberg / 20. Juli 1944 (Militär), SPD/KPD (Arbeiterbewegung), Dietrich Bonhoeffer (Kirche).
-7. **Frage:** Wofür stehen die «4 D's» der Potsdamer Konferenz (1945)?
-   - **Antwort:** Denazifizierung (Entnazifizierung), Demilitarisierung, Demokratisierung und Dezentralisierung Deutschlands.
-8. **Frage:** Warum waren die Nürnberger Prozesse (1945/46) ein Meilenstein des Völkerrechts?
-   - **Antwort:** Weil erstmals staatliche Amtsträger und Militärs persönlich vor einem internationalen Gericht für Angriffskrieg, Kriegsverbrechen und Verbrechen gegen die Menschlichkeit verurteilt wurden.
+#flashcards
+
+**Was wurde im geheimen Zusatzprotokoll des Hitler-Stalin-Pakts (August 1939) vereinbart?** :: Die Aufteilung Osteuropas (Polen, Baltikum, Finnland, Bessarabien) in eine deutsche und eine sowjetische Interessensphäre.
+**Welche drei Schlachten (1942/43) markierten die entscheidende militärische Wende des Zweiten Weltkriegs?** :: Midway (Pazifik, Juni 1942), El Alamein (Nordafrika, Nov. 1942) und Stalingrad (Ostfront, Feb. 1943).
+**Was war der *D-Day* (6. Juni 1944)?** :: Die Landung der Westalliierten (USA, GB, Kanada) in der Normandie, die die lang geforderte Zweite Front gegen Deutschland im Westen eröffnete.
+**Was regelten die Nürnberger Gesetze (1935)?** :: Sie machten deutsche Juden zu Staatsangehörigen minderen Rechts (Verlust des Bürgerrechts) und verboten Ehen zwischen Juden und Nichtjuden («Blutschutzgesetz»).
+**Was war die tatsächliche Funktion der Wannseekonferenz (20. Januar 1942)?** :: Nicht der erstmalige Beschluss zum Mord, sondern die bürokratische und logistische Koordination der bereits laufenden systematischen Vernichtung aller europäischen Juden («Endlösung») zwischen SS und Ministerien.
+**Nenne drei unterschiedliche Widerstandsgruppen oder -personen gegen den Nationalsozialismus in Deutschland.** :: Z. B. Georg Elser (Einzelattentäter), Weisse Rose / Geschwister Scholl (Studierende), Kreis um Stauffenberg / 20. Juli 1944 (Militär), SPD/KPD (Arbeiterbewegung), Dietrich Bonhoeffer (Kirche).
+**Wofür stehen die «4 D's» der Potsdamer Konferenz (1945)?** :: Denazifizierung (Entnazifizierung), Demilitarisierung, Demokratisierung und Dezentralisierung Deutschlands.
+**Warum waren die Nürnberger Prozesse (1945/46) ein Meilenstein des Völkerrechts?** :: Weil erstmals staatliche Amtsträger und Militärs persönlich vor einem internationalen Gericht für Angriffskrieg, Kriegsverbrechen und Verbrechen gegen die Menschlichkeit verurteilt wurden.
 
 ---
 

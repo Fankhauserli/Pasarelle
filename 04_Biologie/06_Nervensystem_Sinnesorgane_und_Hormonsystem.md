@@ -226,22 +226,16 @@ Der normale Blutzuckerspiegel liegt bei ca. **$80 - 100\,\text{mg/dL}$** ($\appr
 
 ## 🧠 Active Recall (Selbsttest)
 
-1. **Frage:** Welche Ionenkanäle öffnen sich bei der Depolarisation und welche bei der Repolarisation eines Aktionspotentials?
-   - *Antwort:* Depolarisation: spannungsgesteuerte **$\text{Na}^+$-Kanäle** ($\text{Na}^+$-Einstrom). Repolarisation: spannungsgesteuerte **$\text{K}^+$-Kanäle** ($\text{K}^+$-Ausstrom), während $\text{Na}^+$-Kanäle inaktivieren.
-2. **Frage:** Welche zwei Funktionen hat die Refraktärzeit?
-   - *Antwort:* Verhindert das Zurücklaufen des APs (gerichtete Leitung) und begrenzt die maximale Impulsfrequenz.
-3. **Frage:** Warum ist die saltatorische Erregungsleitung so viel schneller als die kontinuierliche?
-   - *Antwort:* Die Myelinscheide isoliert das Axon; das AP muss nur an den weit auseinanderliegenden Ranvierschen Schnürringen neu aufgebaut werden ("springt").
-4. **Frage:** Welche Rolle spielen $\text{Ca}^{2+}$-Ionen an der chemischen Synapse?
-   - *Antwort:* Der $\text{Ca}^{2+}$-Einstrom ins Endknöpfchen löst die **Exozytose** der Neurotransmitter-Vesikel in den synaptischen Spalt aus.
-5. **Frage:** Nenne 3 typische Wirkungen des Sympathikus.
-   - *Antwort:* Herzfrequenz steigt, Bronchien erweitern sich, Pupillen erweitern sich, Blutzucker steigt, Verdauung wird gehemmt.
-6. **Frage:** Worin unterscheiden sich Stäbchen und Zapfen in der Netzhaut?
-   - *Antwort:* **Stäbchen:** sehr lichtempfindlich, Hell-Dunkel-Sehen. **Zapfen:** brauchen viel Licht, Farbsehen und hohe Sehschärfe.
-7. **Frage:** Wie regulieren Insulin und Glucagon den Blutzuckerspiegel?
-   - *Antwort:* **Insulin** senkt ihn (Glucose-Aufnahme in Zellen & Glykogenaufbau in der Leber); **Glucagon** erhöht ihn (Glykogenabbau in der Leber).
-8. **Frage:** Welches Hormon löst direkt den Eisprung (Ovulation) aus?
-   - *Antwort:* Der steile Anstieg (Peak) von **LH** (Luteinisierendes Hormon) aus der Hypophyse.
+#flashcards
+
+**Welche Ionenkanäle öffnen sich bei der Depolarisation und welche bei der Repolarisation eines Aktionspotentials?** :: Depolarisation: spannungsgesteuerte **$\text{Na}^+$-Kanäle** ($\text{Na}^+$-Einstrom). Repolarisation: spannungsgesteuerte **$\text{K}^+$-Kanäle** ($\text{K}^+$-Ausstrom), während $\text{Na}^+$-Kanäle inaktivieren.
+**Welche zwei Funktionen hat die Refraktärzeit?** :: Verhindert das Zurücklaufen des APs (gerichtete Leitung) und begrenzt die maximale Impulsfrequenz.
+**Warum ist die saltatorische Erregungsleitung so viel schneller als die kontinuierliche?** :: Die Myelinscheide isoliert das Axon; das AP muss nur an den weit auseinanderliegenden Ranvierschen Schnürringen neu aufgebaut werden ("springt").
+**Welche Rolle spielen $\text{Ca}^{2+}$-Ionen an der chemischen Synapse?** :: Der $\text{Ca}^{2+}$-Einstrom ins Endknöpfchen löst die **Exozytose** der Neurotransmitter-Vesikel in den synaptischen Spalt aus.
+**Nenne 3 typische Wirkungen des Sympathikus.** :: Herzfrequenz steigt, Bronchien erweitern sich, Pupillen erweitern sich, Blutzucker steigt, Verdauung wird gehemmt.
+**Worin unterscheiden sich Stäbchen und Zapfen in der Netzhaut?** :: **Stäbchen:** sehr lichtempfindlich, Hell-Dunkel-Sehen. **Zapfen:** brauchen viel Licht, Farbsehen und hohe Sehschärfe.
+**Wie regulieren Insulin und Glucagon den Blutzuckerspiegel?** :: **Insulin** senkt ihn (Glucose-Aufnahme in Zellen & Glykogenaufbau in der Leber); **Glucagon** erhöht ihn (Glykogenabbau in der Leber).
+**Welches Hormon löst direkt den Eisprung (Ovulation) aus?** :: Der steile Anstieg (Peak) von **LH** (Luteinisierendes Hormon) aus der Hypophyse.
 
 ---
 

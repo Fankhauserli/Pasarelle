@@ -245,22 +245,16 @@ Da in der Mitte keine Ost-West-Gebirgsbarriere existiert, prallen eiskalte polar
 
 ## 🧠 Active Recall (Selbsttest)
 
-1. **Nenne die drei Geländestufen Chinas von West nach Ost.**
-   > 1. Hochland von Tibet / Himalaya ($> 4000\text{ m}$); 2. Becken & Plateaus (Taklamakan, Gobi, Lössplateau, $1000\text{–}2000\text{ m}$); 3. Fruchtbare östliche Tiefländer ($< 500\text{ m}$).
-2. **Was beschreibt die Hu-Linie (Heihe–Tengchong-Linie)?**
-   > Die krasse Ost-West-Disparität Chinas: Östlich der Linie leben 94 % der Bevölkerung auf 43 % der Fläche; westlich nur 6 % auf 57 % der Fläche.
-3. **Wann und durch wen begann Chinas wirtschaftliche Öffnung, und welches war das wichtigste Instrument?**
-   > 1978 durch **Deng Xiaoping**; wichtigstes Instrument waren die **Sonderwirtschaftszonen (SWZ)** an der Ostküste (z. B. Shenzhen).
-4. **Was versteht man unter dem 4-2-1-Problem in China?**
-   > Folge der Ein-Kind-Politik: Ein einziges Kind muss für zwei Eltern und vier Grosseltern sorgen.
-5. **Warum transportiert China Wasser über tausende Kilometer von Süden nach Norden?**
-   > Weil der dicht besiedelte Norden (Peking, Nordchinesische Ebene) unter extremer Wasserknappheit und Grundwasserübernutzung leidet, während das Jangtse-Becken im Süden dank Sommermonsun wasserreich ist (**Süd-Nord-Wassertransfer**).
-6. **Was ist die Belt and Road Initiative (BRI)?**
-   > Chinas «Neue Seidenstrasse» (seit 2013): ein globales Infrastruktur- und Handelsnetzwerk zu Land (Bahn/Strasse durch Eurasien) und zur See (Häfen im Indischen Ozean/Mittelmeer).
-7. **Was ist der Ogallala-Aquifer in den USA und welches Problem besteht dort?**
-   > Eines der grössten fossilen Grundwasserreservoirs der Welt unter den Great Plains; es wird für das intensive US-Agrobusiness viel schneller abgepumpt, als es sich natürlich erneuert.
-8. **Worin unterscheiden sich Rustbelt und Sunbelt in den USA?**
-   > Rustbelt = altindustrialisierter Nordosten (Stahl/Auto, Strukturkrise, Abwanderung); Sunbelt = boomender Süden/Westen (Hightech/Silicon Valley, Energie, mildes Klima, starkes Wachstum).
+#flashcards
+
+**Nenne die drei Geländestufen Chinas von West nach Ost.** :: 1. Hochland von Tibet / Himalaya ($> 4000\text{ m}$); 2. Becken & Plateaus (Taklamakan, Gobi, Lössplateau, $1000\text{–}2000\text{ m}$); 3. Fruchtbare östliche Tiefländer ($< 500\text{ m}$).
+**Was beschreibt die Hu-Linie (Heihe–Tengchong-Linie)?** :: Die krasse Ost-West-Disparität Chinas: Östlich der Linie leben 94 % der Bevölkerung auf 43 % der Fläche; westlich nur 6 % auf 57 % der Fläche.
+**Wann und durch wen begann Chinas wirtschaftliche Öffnung, und welches war das wichtigste Instrument?** :: 1978 durch **Deng Xiaoping**; wichtigstes Instrument waren die **Sonderwirtschaftszonen (SWZ)** an der Ostküste (z. B. Shenzhen).
+**Was versteht man unter dem 4-2-1-Problem in China?** :: Folge der Ein-Kind-Politik: Ein einziges Kind muss für zwei Eltern und vier Grosseltern sorgen.
+**Warum transportiert China Wasser über tausende Kilometer von Süden nach Norden?** :: Weil der dicht besiedelte Norden (Peking, Nordchinesische Ebene) unter extremer Wasserknappheit und Grundwasserübernutzung leidet, während das Jangtse-Becken im Süden dank Sommermonsun wasserreich ist (**Süd-Nord-Wassertransfer**).
+**Was ist die Belt and Road Initiative (BRI)?** :: Chinas «Neue Seidenstrasse» (seit 2013): ein globales Infrastruktur- und Handelsnetzwerk zu Land (Bahn/Strasse durch Eurasien) und zur See (Häfen im Indischen Ozean/Mittelmeer).
+**Was ist der Ogallala-Aquifer in den USA und welches Problem besteht dort?** :: Eines der grössten fossilen Grundwasserreservoirs der Welt unter den Great Plains; es wird für das intensive US-Agrobusiness viel schneller abgepumpt, als es sich natürlich erneuert.
+**Worin unterscheiden sich Rustbelt und Sunbelt in den USA?** :: Rustbelt = altindustrialisierter Nordosten (Stahl/Auto, Strukturkrise, Abwanderung); Sunbelt = boomender Süden/Westen (Hightech/Silicon Valley, Energie, mildes Klima, starkes Wachstum).
 
 ---
 

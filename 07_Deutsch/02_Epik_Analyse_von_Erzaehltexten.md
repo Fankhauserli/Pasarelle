@@ -230,20 +230,15 @@ Gerade in modernen Erzähltexten (Realismus, Moderne, Gegenwart) ist die präzis
 
 ## Active Recall (Selbsttest)
 
-1. **Warum darf man in einer Textanalyse niemals den Erzähler mit dem Autor gleichsetzen?**
-   *Antwort:* Der Autor ist die reale historische Person, der Erzähler eine fiktive, vom Autor bewusst gestaltete Instanz innerhalb des Textes (kann z. B. naiv, ironisch oder unzuverlässig sein).
-2. **Worin liegt der Unterschied zwischen Genettes «Stimme» und «Fokalisierung»?**
-   *Antwort:* *Stimme* fragt «Wer spricht?» (heterodiegetisch vs. homodiegetisch); *Fokalisierung* fragt «Wer nimmt wahr / wie gross ist der Wissenshorizont?» (Null-, interne, externe Fokalisierung).
-3. **Woran erkennst du die «erlebte Rede» zweifelsfrei?**
-   *Antwort:* 3. Person + Präteritum (Indikativ), ohne Anführungszeichen und ohne Begleitsatz, kombiniert mit subjektiver Figuren-Sprache (Ausrufe, Fragen, Wertungen, subjektive Zeit-/Ortsadverbien wie *jetzt, morgen, hier*).
-4. **Was unterscheidet Zeitraffung, Zeitdeckung und Zeitdehnung mathematisch (Verhältnis $t_E$ zu $t_e$)?**
-   *Antwort:* Zeitraffung: $t_E < t_e$; Zeitdeckung: $t_E \approx t_e$; Zeitdehnung: $t_E > t_e$.
-5. **Was sind Analepse und Prolepse?**
-   *Antwort:* Analepse = Rückblende in die Vergangenheit; Prolepse = Vorausdeutung auf zukünftige Ereignisse.
-6. **Wie funktioniert eine Parabel (zwei Ebenen)?**
-   *Antwort:* Sie verknüpft eine konkrete *Bildebene* (erzählte Geschichte) über ein gemeinsames Vergleichsmerkmal (*Tertium comparationis*) mit einer allgemeinen *Sachebene* (philosophische, moralische oder gesellschaftliche Aussage).
-7. **Was ist der Unterschied zwischen direkter und indirekter Figurencharakterisierung?**
-   *Antwort:* Direkt = Eigenschaften werden explizit benannt; indirekt = Eigenschaften müssen aus Verhalten, Sprache, Mimik, Kleidung oder Umfeld erschlossen werden.
+#flashcards
+
+**Warum darf man in einer Textanalyse niemals den Erzähler mit dem Autor gleichsetzen?** :: Der Autor ist die reale historische Person, der Erzähler eine fiktive, vom Autor bewusst gestaltete Instanz innerhalb des Textes (kann z. B. naiv, ironisch oder unzuverlässig sein).
+**Worin liegt der Unterschied zwischen Genettes «Stimme» und «Fokalisierung»?** :: *Stimme* fragt «Wer spricht?» (heterodiegetisch vs. homodiegetisch); *Fokalisierung* fragt «Wer nimmt wahr / wie gross ist der Wissenshorizont?» (Null-, interne, externe Fokalisierung).
+**Woran erkennst du die «erlebte Rede» zweifelsfrei?** :: 3. Person + Präteritum (Indikativ), ohne Anführungszeichen und ohne Begleitsatz, kombiniert mit subjektiver Figuren-Sprache (Ausrufe, Fragen, Wertungen, subjektive Zeit-/Ortsadverbien wie *jetzt, morgen, hier*).
+**Was unterscheidet Zeitraffung, Zeitdeckung und Zeitdehnung mathematisch (Verhältnis $t_E$ zu $t_e$)?** :: Zeitraffung: $t_E < t_e$; Zeitdeckung: $t_E \approx t_e$; Zeitdehnung: $t_E > t_e$.
+**Was sind Analepse und Prolepse?** :: Analepse = Rückblende in die Vergangenheit; Prolepse = Vorausdeutung auf zukünftige Ereignisse.
+**Wie funktioniert eine Parabel (zwei Ebenen)?** :: Sie verknüpft eine konkrete *Bildebene* (erzählte Geschichte) über ein gemeinsames Vergleichsmerkmal (*Tertium comparationis*) mit einer allgemeinen *Sachebene* (philosophische, moralische oder gesellschaftliche Aussage).
+**Was ist der Unterschied zwischen direkter und indirekter Figurencharakterisierung?** :: Direkt = Eigenschaften werden explizit benannt; indirekt = Eigenschaften müssen aus Verhalten, Sprache, Mimik, Kleidung oder Umfeld erschlossen werden.
 
 ---
 

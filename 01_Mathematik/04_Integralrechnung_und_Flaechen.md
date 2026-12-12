@@ -227,18 +227,14 @@ Immer wenn eine Grösse als Produkt «Rate $\times$ Zeit» oder «Kraft $\times$
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Was besagt der Hauptsatz der Differential- und Integralrechnung (HDI)?
-   - *Antwort:* Für eine stetige Funktion $f$ auf $[a; b]$ mit Stammfunktion $F$ ($F' = f$) gilt $\int_a^b f(x)\,\mathrm{d}x = F(b) - F(a)$. Er verknüpft das Flächenproblem (Integral) mit der Umkehrung der Ableitung.
-2. **Frage:** Warum kann $\int_a^b f(x)\,\mathrm{d}x = 0$ sein, obwohl $f$ nicht überall $0$ ist?
-   - *Antwort:* Weil das bestimmte Integral die orientierte Flächenbilanz misst; gleich grosse Flächen ober- und unterhalb der $x$-Achse heben sich gegenseitig auf (z. B. bei punktsymmetrischen Funktionen auf $[-a; a]$).
-3. **Frage:** Wie lautet die Stammfunktion von $\frac{1}{x}$ und von $\frac{g'(x)}{g(x)}$?
-   - *Antwort:* $\ln|x| + C$ bzw. $\ln|g(x)| + C$.
-4. **Frage:** Wie lautet die Volumenformel für einen Rotationskörper um die $x$-Achse?
-   - *Antwort:* $V_x = \pi \int_a^b (f(x))^2\,\mathrm{d}x$.
-5. **Frage:** Wann konvergiert ein uneigentliches Integral $\int_a^\infty f(x)\,\mathrm{d}x$?
-   - *Antwort:* Genau dann, wenn der Grenzwert $\lim_{t \to \infty} \int_a^t f(x)\,\mathrm{d}x$ als endliche reelle Zahl existiert.
-6. **Frage:** Wie integriert man $\int \ln(x)\,\mathrm{d}x$?
-   - *Antwort:* Mit partieller Integration als $\int 1 \cdot \ln(x)\,\mathrm{d}x$ ($u'=1, v=\ln x$), was $x\ln(x) - x + C$ ergibt.
+#flashcards
+
+**Was besagt der Hauptsatz der Differential- und Integralrechnung (HDI)?** :: Für eine stetige Funktion $f$ auf $[a; b]$ mit Stammfunktion $F$ ($F' = f$) gilt $\int_a^b f(x)\,\mathrm{d}x = F(b) - F(a)$. Er verknüpft das Flächenproblem (Integral) mit der Umkehrung der Ableitung.
+**Warum kann $\int_a^b f(x)\,\mathrm{d}x = 0$ sein, obwohl $f$ nicht überall $0$ ist?** :: Weil das bestimmte Integral die orientierte Flächenbilanz misst; gleich grosse Flächen ober- und unterhalb der $x$-Achse heben sich gegenseitig auf (z. B. bei punktsymmetrischen Funktionen auf $[-a; a]$).
+**Wie lautet die Stammfunktion von $\frac{1}{x}$ und von $\frac{g'(x)}{g(x)}$?** :: $\ln|x| + C$ bzw. $\ln|g(x)| + C$.
+**Wie lautet die Volumenformel für einen Rotationskörper um die $x$-Achse?** :: $V_x = \pi \int_a^b (f(x))^2\,\mathrm{d}x$.
+**Wann konvergiert ein uneigentliches Integral $\int_a^\infty f(x)\,\mathrm{d}x$?** :: Genau dann, wenn der Grenzwert $\lim_{t \to \infty} \int_a^t f(x)\,\mathrm{d}x$ als endliche reelle Zahl existiert.
+**Wie integriert man $\int \ln(x)\,\mathrm{d}x$?** :: Mit partieller Integration als $\int 1 \cdot \ln(x)\,\mathrm{d}x$ ($u'=1, v=\ln x$), was $x\ln(x) - x + C$ ergibt.
 
 ---
 

@@ -298,22 +298,16 @@ Dies ist die **1. kosmische Geschwindigkeit** (für $r \approx R_{\text{Erde}}$ 
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Was entspricht im $t$-$v$-Diagramm der Steigung und was der Fläche unter der Kurve?
-   **Antwort:** Die Steigung entspricht der Momentanbeschleunigung $a(t)$, die vorzeichenbehaftete Fläche entspricht der zurückgelegten Wegänderung $\Delta s$.
-2. **Frage:** Ein Körper wird senkrecht nach oben geworfen. Wie gross sind Geschwindigkeit und Beschleunigung exakt im höchsten Punkt?
-   **Antwort:** $v = 0\text{ m/s}$, aber die Beschleunigung ist **nicht** null, sondern weiterhin $a = -g = -9.81\text{ m/s}^2$ nach unten!
-3. **Frage:** Warum heben sich Aktionskraft und Reaktionskraft (Newton III) nicht gegenseitig auf?
-   **Antwort:** Weil sie stets an *zwei verschiedenen Körpern* angreifen. Für die Beschleunigung eines Körpers zählen nur die Kräfte, die *auf ihn selbst* wirken.
-4. **Frage:** Wie hängen Haftreibungszahl $\mu_H$ und kritischer Neigungswinkel $\alpha_{\text{krit}}$ auf einer schiefen Ebene zusammen?
-   **Antwort:** Im Grenzfall gilt $F_H = F_{R,\max} \implies mg\sin\alpha_{\text{krit}} = \mu_H mg\cos\alpha_{\text{krit}} \implies \mu_H = \tan\alpha_{\text{krit}}$.
-5. **Frage:** Wie verändert sich die Zentripetalbeschleunigung $a_z$, wenn die Bahngeschwindigkeit verdoppelt und der Radius halbiert wird?
-   **Antwort:** Aus $a_z = v^2 / r$ folgt $a_z' = (2v)^2 / (r/2) = 8 \cdot a_z$ (sie verachtfacht sich).
-6. **Frage:** Warum schweben Astronaut:innen in der ISS (ca. $400\text{ km}$ Höhe), obwohl die Erdanziehung dort noch fast $90\%$ der Oberflächenkraft beträgt?
-   **Antwort:** Weil die ISS samt Besatzung sich im permanenten **freien Fall** um die Erde befindet (Gravitationskraft = Zentripetalkraft); es fehlt die stützende Normalkraft.
-7. **Frage:** Wie lautet das 3. Keplersche Gesetz und welche Voraussetzung gilt für die Konstante $T^2/a^3$?
-   **Antwort:** $T_1^2 / T_2^2 = a_1^3 / a_2^3$. Die Konstante $4\pi^2/(GM)$ ist nur für Körper gleich, die **denselben Zentralkörper** (Masse $M$) umkreisen.
-8. **Frage:** Wovon hängt der relative Fehler eines Produkts $z = x \cdot y$ bei der Grösstfehlerabschätzung ab?
-   **Antwort:** Er ist gleich der Summe der relativen Einzelfehler: $\Delta z / z = \Delta x / x + \Delta y / y$.
+#flashcards
+
+**Was entspricht im $t$-$v$-Diagramm der Steigung und was der Fläche unter der Kurve?** :: Die Steigung entspricht der Momentanbeschleunigung $a(t)$, die vorzeichenbehaftete Fläche entspricht der zurückgelegten Wegänderung $\Delta s$.
+**Ein Körper wird senkrecht nach oben geworfen. Wie gross sind Geschwindigkeit und Beschleunigung exakt im höchsten Punkt?** :: $v = 0\text{ m/s}$, aber die Beschleunigung ist **nicht** null, sondern weiterhin $a = -g = -9.81\text{ m/s}^2$ nach unten!
+**Warum heben sich Aktionskraft und Reaktionskraft (Newton III) nicht gegenseitig auf?** :: Weil sie stets an *zwei verschiedenen Körpern* angreifen. Für die Beschleunigung eines Körpers zählen nur die Kräfte, die *auf ihn selbst* wirken.
+**Wie hängen Haftreibungszahl $\mu_H$ und kritischer Neigungswinkel $\alpha_{\text{krit}}$ auf einer schiefen Ebene zusammen?** :: Im Grenzfall gilt $F_H = F_{R,\max} \implies mg\sin\alpha_{\text{krit}} = \mu_H mg\cos\alpha_{\text{krit}} \implies \mu_H = \tan\alpha_{\text{krit}}$.
+**Wie verändert sich die Zentripetalbeschleunigung $a_z$, wenn die Bahngeschwindigkeit verdoppelt und der Radius halbiert wird?** :: Aus $a_z = v^2 / r$ folgt $a_z' = (2v)^2 / (r/2) = 8 \cdot a_z$ (sie verachtfacht sich).
+**Warum schweben Astronaut:innen in der ISS (ca. $400\text{ km}$ Höhe), obwohl die Erdanziehung dort noch fast $90\%$ der Oberflächenkraft beträgt?** :: Weil die ISS samt Besatzung sich im permanenten **freien Fall** um die Erde befindet (Gravitationskraft = Zentripetalkraft); es fehlt die stützende Normalkraft.
+**Wie lautet das 3. Keplersche Gesetz und welche Voraussetzung gilt für die Konstante $T^2/a^3$?** :: $T_1^2 / T_2^2 = a_1^3 / a_2^3$. Die Konstante $4\pi^2/(GM)$ ist nur für Körper gleich, die **denselben Zentralkörper** (Masse $M$) umkreisen.
+**Wovon hängt der relative Fehler eines Produkts $z = x \cdot y$ bei der Grösstfehlerabschätzung ab?** :: Er ist gleich der Summe der relativen Einzelfehler: $\Delta z / z = \Delta x / x + \Delta y / y$.
 
 ---
 

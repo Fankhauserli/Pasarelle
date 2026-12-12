@@ -315,22 +315,16 @@ Eine Zelle verbringt ca. $90\,\%$ ihres Lebens in der **Interphase** (Arbeits- u
 
 ## 🧠 Active Recall (Selbsttest)
 
-1. **Frage:** Nenne mindestens 4 eindeutige Unterschiede zwischen Prokaryoten und Eukaryoten.
-   - *Antwort:* Zellkern (nein vs. ja), DNA-Form (ringförmig ohne Histone vs. linear mit Histonen), Ribosomen (70S vs. 80S), membranumschlossene Organellen (nein vs. ja), Grösse ($1-5\,\mu\text{m}$ vs. $10-100\,\mu\text{m}$).
-2. **Frage:** Welche drei Strukturen besitzen Pflanzenzellen, aber keine Tierzellen?
-   - *Antwort:* Zellwand aus Cellulose, Chloroplasten, grosse Zentralvakuole.
-3. **Frage:** Worin unterscheiden sich raues ER und glattes ER in Aufbau und Funktion?
-   - *Antwort:* Raues ER hat Ribosomen → Proteinsynthese & -modifikation. Glattes ER hat keine Ribosomen → Lipidsynthese, Entgiftung, $\text{Ca}^{2+}$-Speicherung.
-4. **Frage:** Welche Funktion hat Cholesterin in der tierischen Biomembran?
-   - *Antwort:* Fluiditätspuffer – verhindert das Erstarren bei niedrigen Temperaturen und übermässige Beweglichkeit bei hohen Temperaturen.
-5. **Frage:** Was passiert mit einer Pflanzenzelle in einer hypertonischen Lösung? Wie heisst dieser Vorgang?
-   - *Antwort:* **Plasmolyse** – Wasser strömt osmotisch aus der Vakuole, die Zelle verliert ihren Turgor und die Plasmamembran löst sich von der Zellwand ab.
-6. **Frage:** Wie viele $\text{Na}^+$- und $\text{K}^+$-Ionen transportiert die $\text{Na}^+/\text{K}^+$-Pumpe pro ATP-Molekül und in welche Richtung?
-   - *Antwort:* $3\,\text{Na}^+$ nach aussen und $2\,\text{K}^+$ nach innen (beide gegen ihr Konzentrationsgefälle).
-7. **Frage:** In welcher Phase des Zellzyklus wird die DNA verdoppelt, und in welcher Phase der Mitose werden die Schwesterchromatiden getrennt?
-   - *Antwort:* Verdopplung in der **S-Phase** (Interphase); Trennung der Schwesterchromatiden in der **Anaphase**.
-8. **Frage:** Nenne 3 Belege für die Endosymbiontentheorie.
-   - *Antwort:* Doppelmembran, eigene ringförmige DNA, eigene 70S-Ribosomen, eigenständige Vermehrung durch Zweiteilung.
+#flashcards
+
+**Nenne mindestens 4 eindeutige Unterschiede zwischen Prokaryoten und Eukaryoten.** :: Zellkern (nein vs. ja), DNA-Form (ringförmig ohne Histone vs. linear mit Histonen), Ribosomen (70S vs. 80S), membranumschlossene Organellen (nein vs. ja), Grösse ($1-5\,\mu\text{m}$ vs. $10-100\,\mu\text{m}$).
+**Welche drei Strukturen besitzen Pflanzenzellen, aber keine Tierzellen?** :: Zellwand aus Cellulose, Chloroplasten, grosse Zentralvakuole.
+**Worin unterscheiden sich raues ER und glattes ER in Aufbau und Funktion?** :: Raues ER hat Ribosomen → Proteinsynthese & -modifikation. Glattes ER hat keine Ribosomen → Lipidsynthese, Entgiftung, $\text{Ca}^{2+}$-Speicherung.
+**Welche Funktion hat Cholesterin in der tierischen Biomembran?** :: Fluiditätspuffer – verhindert das Erstarren bei niedrigen Temperaturen und übermässige Beweglichkeit bei hohen Temperaturen.
+**Was passiert mit einer Pflanzenzelle in einer hypertonischen Lösung? Wie heisst dieser Vorgang?** :: **Plasmolyse** – Wasser strömt osmotisch aus der Vakuole, die Zelle verliert ihren Turgor und die Plasmamembran löst sich von der Zellwand ab.
+**Wie viele $\text{Na}^+$- und $\text{K}^+$-Ionen transportiert die $\text{Na}^+/\text{K}^+$-Pumpe pro ATP-Molekül und in welche Richtung?** :: $3\,\text{Na}^+$ nach aussen und $2\,\text{K}^+$ nach innen (beide gegen ihr Konzentrationsgefälle).
+**In welcher Phase des Zellzyklus wird die DNA verdoppelt, und in welcher Phase der Mitose werden die Schwesterchromatiden getrennt?** :: Verdopplung in der **S-Phase** (Interphase); Trennung der Schwesterchromatiden in der **Anaphase**.
+**Nenne 3 Belege für die Endosymbiontentheorie.** :: Doppelmembran, eigene ringförmige DNA, eigene 70S-Ribosomen, eigenständige Vermehrung durch Zweiteilung.
 
 ---
 

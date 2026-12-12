@@ -188,18 +188,14 @@ You enter the prep room and receive a **20–40 line excerpt** from one of your 
 
 ## Active Recall (Selbsttest)
 
-1. **How long is the Passerelle English oral exam, and how much preparation time do you receive?**
-   *Answer:* **15 minutes** of supervised preparation followed by a **15-minute** oral examination.
-2. **How many works must be on your SBFI English reading list, and what are the two main formal constraints?**
-   *Answer:* **3 unabridged (ungekürzte) works** by **3 different authors**, selected strictly from the official, binding SBFI reading list for your exam year (`sbfi.admin.ch`).
-3. **What are the two main parts of the 15-minute oral examination?**
-   *Answer:* **Part 1 (~7–8 min):** Close analysis of a given excerpt from one of your books (context, narrative voice, style, themes). **Part 2 (~7–8 min):** Broader literary discussion comparing your other works, historical context, and/or a general socio-cultural topic.
-4. **Why should you avoid writing full sentences during your 15-minute preparation time?**
-   *Answer:* Writing full sentences wastes time and tempts you to read aloud robotically, which hurts your **fluency and interaction** score. Structured keyword bullets with line numbers keep your delivery natural and analytical.
-5. **What are the five main grading criteria in the oral exam?**
-   *Answer:* Literary depth/content, fluency & interaction, lexical range, grammatical accuracy, and pronunciation/intonation.
-6. **What is the best strategy if you temporarily forget a minor detail or name during the oral exam?**
-   *Answer:* Stay calm, paraphrase naturally (*"the protagonist's former colleague"*), and keep the analytical flow going without switching to German!
+#flashcards
+
+**How long is the Passerelle English oral exam, and how much preparation time do you receive?** :: **15 minutes** of supervised preparation followed by a **15-minute** oral examination.
+**How many works must be on your SBFI English reading list, and what are the two main formal constraints?** :: **3 unabridged (ungekürzte) works** by **3 different authors**, selected strictly from the official, binding SBFI reading list for your exam year (`sbfi.admin.ch`).
+**What are the two main parts of the 15-minute oral examination?** :: **Part 1 (~7–8 min):** Close analysis of a given excerpt from one of your books (context, narrative voice, style, themes). **Part 2 (~7–8 min):** Broader literary discussion comparing your other works, historical context, and/or a general socio-cultural topic.
+**Why should you avoid writing full sentences during your 15-minute preparation time?** :: Writing full sentences wastes time and tempts you to read aloud robotically, which hurts your **fluency and interaction** score. Structured keyword bullets with line numbers keep your delivery natural and analytical.
+**What are the five main grading criteria in the oral exam?** :: Literary depth/content, fluency & interaction, lexical range, grammatical accuracy, and pronunciation/intonation.
+**What is the best strategy if you temporarily forget a minor detail or name during the oral exam?** :: Stay calm, paraphrase naturally (*"the protagonist's former colleague"*), and keep the analytical flow going without switching to German!
 
 ---
 

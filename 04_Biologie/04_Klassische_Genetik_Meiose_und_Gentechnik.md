@@ -247,22 +247,16 @@ Ein revolutionäres, ursprünglich aus dem bakteriellen Immunsystem stammendes W
 
 ## 🧠 Active Recall (Selbsttest)
 
-1. **Frage:** Was genau wird in der Anaphase I und was in der Anaphase II der Meiose getrennt?
-   - *Antwort:* Anaphase I: **homologe Zwei-Chromatid-Chromosomen**. Anaphase II: **Schwesterchromatiden**.
-2. **Frage:** Worin unterscheiden sich intrachromosomale und interchromosomale Rekombination?
-   - *Antwort:* Intrachromosomal = **Crossing-over** (Prophase I, Austausch auf einem Chromosom); interchromosomal = **zufällige Verteilung** ganzer väterlicher/mütterlicher Chromosomen (Metaphase I).
-3. **Frage:** Wann gilt die 3. Mendelsche Regel (Verhältnis $9:3:3:1$) *nicht*?
-   - *Antwort:* Wenn die beiden Gene auf **demselben Chromosom** liegen (**Genkopplung**).
-4. **Frage:** Welches Phänomen im Stammbaum beweist eindeutig einen rezessiven Erbgang?
-   - *Antwort:* Zwei **gesunde** Eltern haben ein **krankes** Kind.
-5. **Frage:** Welches Phänomen beweist eindeutig, dass ein rezessiver Erbgang *nicht* X-chromosomal sein kann?
-   - *Antwort:* Eine kranke Mutter hat einen gesunden Sohn **oder** ein gesunder Vater hat eine kranke Tochter.
-6. **Frage:** Warum schneidet man Ziel-DNA und Plasmid in der Gentechnik mit demselben Restriktionsenzym?
-   - *Antwort:* Damit zueinander **komplementäre Sticky Ends** entstehen, die sich per Basenpaarung zusammenlagern können.
-7. **Frage:** Nenne die drei Schritte eines PCR-Zyklus inkl. ungefährer Temperaturen.
-   - *Antwort:* 1. Denaturierung ($\approx 95\,^\circ\text{C}$), 2. Annealing/Primerbindung ($\approx 55\,^\circ\text{C}$), 3. Elongation ($\approx 72\,^\circ\text{C}$).
-8. **Frage:** Wofür stehen Guide-RNA und Cas9 beim CRISPR-Cas9-Verfahren?
-   - *Antwort:* Guide-RNA führt das System gezielt zur DNA-Zielsequenz; Cas9 ist die Endonuklease ("Schere"), die dort den Doppelstrangbruch setzt.
+#flashcards
+
+**Was genau wird in der Anaphase I und was in der Anaphase II der Meiose getrennt?** :: Anaphase I: **homologe Zwei-Chromatid-Chromosomen**. Anaphase II: **Schwesterchromatiden**.
+**Worin unterscheiden sich intrachromosomale und interchromosomale Rekombination?** :: Intrachromosomal = **Crossing-over** (Prophase I, Austausch auf einem Chromosom); interchromosomal = **zufällige Verteilung** ganzer väterlicher/mütterlicher Chromosomen (Metaphase I).
+**Wann gilt die 3. Mendelsche Regel (Verhältnis $9:3:3:1$) *nicht*?** :: Wenn die beiden Gene auf **demselben Chromosom** liegen (**Genkopplung**).
+**Welches Phänomen im Stammbaum beweist eindeutig einen rezessiven Erbgang?** :: Zwei **gesunde** Eltern haben ein **krankes** Kind.
+**Welches Phänomen beweist eindeutig, dass ein rezessiver Erbgang *nicht* X-chromosomal sein kann?** :: Eine kranke Mutter hat einen gesunden Sohn **oder** ein gesunder Vater hat eine kranke Tochter.
+**Warum schneidet man Ziel-DNA und Plasmid in der Gentechnik mit demselben Restriktionsenzym?** :: Damit zueinander **komplementäre Sticky Ends** entstehen, die sich per Basenpaarung zusammenlagern können.
+**Nenne die drei Schritte eines PCR-Zyklus inkl. ungefährer Temperaturen.** :: 1. Denaturierung ($\approx 95\,^\circ\text{C}$), 2. Annealing/Primerbindung ($\approx 55\,^\circ\text{C}$), 3. Elongation ($\approx 72\,^\circ\text{C}$).
+**Wofür stehen Guide-RNA und Cas9 beim CRISPR-Cas9-Verfahren?** :: Guide-RNA führt das System gezielt zur DNA-Zielsequenz; Cas9 ist die Endonuklease ("Schere"), die dort den Doppelstrangbruch setzt.
 
 ---
 

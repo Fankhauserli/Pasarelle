@@ -267,20 +267,15 @@ $$p = \frac{F_\perp}{A} \qquad \text{Einheit: } 1\text{ Pa} = 1\text{ N/m}^2, \q
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Wann verrichtet eine auf einen Körper wirkende Kraft $F \ne 0$ trotzdem die mechanische Arbeit $W = 0$?
-   **Antwort:** Wenn der Weg $s = 0$ ist ODER wenn die Kraft stets senkrecht zur Bewegungsrichtung steht ($\alpha = 90^\circ$, z. B. Zentripetalkraft oder Normalkraft).
-2. **Frage:** Welcher Erhaltungssatz gilt bei *jedem* Stoss in einem abgeschlossenen System, und welcher gilt *nur* beim elastischen Stoss?
-   **Antwort:** Der Impulserhaltungssatz gilt immer; die Erhaltung der kinetischen Energie gilt nur beim elastischen Stoss.
-3. **Frage:** Wie hängen Kraftstoss, mittlere Kraft und Impulsänderung zusammen?
-   **Antwort:** $\vec{F}_{\text{mittel}} \cdot \Delta t = \Delta \vec{p}$.
-4. **Frage:** Warum dreht sich ein Reifen (Hohlzylinder) beim Herunterrollen langsamer als eine gleich schwere Vollkugel gleichen Radius?
-   **Antwort:** Weil beim Hohlzylinder die gesamte Masse aussen liegt ($J = mr^2 > \frac{2}{5}mr^2$), muss ein grösserer Anteil der potentiellen Energie in Rotationsenergie statt in Translationsenergie umgewandelt werden.
-5. **Frage:** Wie lauten die beiden Gleichgewichtsbedingungen der Statik?
-   **Antwort:** $\sum \vec{F} = \vec{0}$ (Kräftegleichgewicht) und $\sum \vec{M} = \vec{0}$ (Drehmomentengleichgewicht bezüglich eines beliebigen Drehpunkts).
-6. **Frage:** Wovon hängt der hydrostatische Schweredruck am Boden eines Wasserbehälters ab – und wovon *nicht*?
-   **Antwort:** Er hängt nur von der Dichte $\rho$, dem Ortsfaktor $g$ und der Füllhöhe $h$ ab ($p = \rho g h$), **nicht** von der Gefässform oder der Wassermenge (hydrostatisches Paradoxon).
-7. **Frage:** Was besagt das Archimedische Prinzip?
-   **Antwort:** Die Auftriebskraft auf einen Körper ist gleich der Gewichtskraft des von ihm verdrängten Flüssigkeits- oder Gasvolumens ($F_A = \rho_{\text{Fl}} V_{\text{verdr}} g$).
+#flashcards
+
+**Wann verrichtet eine auf einen Körper wirkende Kraft $F \ne 0$ trotzdem die mechanische Arbeit $W = 0$?** :: Wenn der Weg $s = 0$ ist ODER wenn die Kraft stets senkrecht zur Bewegungsrichtung steht ($\alpha = 90^\circ$, z. B. Zentripetalkraft oder Normalkraft).
+**Welcher Erhaltungssatz gilt bei *jedem* Stoss in einem abgeschlossenen System, und welcher gilt *nur* beim elastischen Stoss?** :: Der Impulserhaltungssatz gilt immer; die Erhaltung der kinetischen Energie gilt nur beim elastischen Stoss.
+**Wie hängen Kraftstoss, mittlere Kraft und Impulsänderung zusammen?** :: $\vec{F}_{\text{mittel}} \cdot \Delta t = \Delta \vec{p}$.
+**Warum dreht sich ein Reifen (Hohlzylinder) beim Herunterrollen langsamer als eine gleich schwere Vollkugel gleichen Radius?** :: Weil beim Hohlzylinder die gesamte Masse aussen liegt ($J = mr^2 > \frac{2}{5}mr^2$), muss ein grösserer Anteil der potentiellen Energie in Rotationsenergie statt in Translationsenergie umgewandelt werden.
+**Wie lauten die beiden Gleichgewichtsbedingungen der Statik?** :: $\sum \vec{F} = \vec{0}$ (Kräftegleichgewicht) und $\sum \vec{M} = \vec{0}$ (Drehmomentengleichgewicht bezüglich eines beliebigen Drehpunkts).
+**Wovon hängt der hydrostatische Schweredruck am Boden eines Wasserbehälters ab – und wovon *nicht*?** :: Er hängt nur von der Dichte $\rho$, dem Ortsfaktor $g$ und der Füllhöhe $h$ ab ($p = \rho g h$), **nicht** von der Gefässform oder der Wassermenge (hydrostatisches Paradoxon).
+**Was besagt das Archimedische Prinzip?** :: Die Auftriebskraft auf einen Körper ist gleich der Gewichtskraft des von ihm verdrängten Flüssigkeits- oder Gasvolumens ($F_A = \rho_{\text{Fl}} V_{\text{verdr}} g$).
 
 ---
 

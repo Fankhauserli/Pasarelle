@@ -209,18 +209,14 @@ Licht ist eine **transversale elektromagnetische Welle** aus gekoppelten, senkre
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Welche zwei Bedingungen müssen für Totalreflexion erfüllt sein?
-   **Antwort:** (1) Licht geht vom optisch *dichteren* ins optisch *dünnere* Medium ($n_1 > n_2$), und (2) der Einfallswinkel ist grösser als der Grenzwinkel ($\alpha > \arcsin(n_2/n_1)$).
-2. **Frage:** Welche Grösse einer Lichtwelle bleibt beim Übergang von Luft in Glas konstant, und welche beiden ändern sich?
-   **Antwort:** Die Frequenz $f$ bleibt konstant; Geschwindigkeit $c$ und Wellenlänge $\lambda$ sinken jeweils um den Faktor $1/n$.
-3. **Frage:** Worin unterscheiden sich ein reelles und ein virtuelles Bild?
-   **Antwort:** Bei einem reellen Bild ($b > 0$) schneiden sich die tatsächlichen Lichtstrahlen (auf einem Schirm auffangbar, umgekehrt). Bei einem virtuellen Bild ($b < 0$) schneiden sich nur die rückwärtigen Verlängerungen der Strahlen (nicht auf Schirm auffangbar, aufrecht).
-4. **Frage:** Warum wird rotes Licht am Prisma *weniger* stark abgelenkt als blaues, am optischen Gitter jedoch *stärker* gebeugt als blaues?
-   **Antwort:** Am Prisma gilt Dispersion ($n_{\text{rot}} < n_{\text{blau}}$, kleinere Brechung). Am Gitter gilt $\sin\alpha = k\lambda/g$; da $\lambda_{\text{rot}} > \lambda_{\text{blau}}$, ist der Beugungswinkel für Rot grösser.
-5. **Frage:** Was beweist die Polarisationsfähigkeit von Licht?
-   **Antwort:** Dass Licht eine **Transversalwelle** ist.
-6. **Frage:** Warum verwendet man in der Spektroskopie optische Gitter statt eines Doppelspalts?
-   **Antwort:** Weil beim Gitter die Interferenzmaxima durch die Überlagerung vieler Spalte extrem schmal, scharf und lichtstark sind, was eine hohe Wellenlängenauflösung ermöglicht.
+#flashcards
+
+**Welche zwei Bedingungen müssen für Totalreflexion erfüllt sein?** :: (1) Licht geht vom optisch *dichteren* ins optisch *dünnere* Medium ($n_1 > n_2$), und (2) der Einfallswinkel ist grösser als der Grenzwinkel ($\alpha > \arcsin(n_2/n_1)$).
+**Welche Grösse einer Lichtwelle bleibt beim Übergang von Luft in Glas konstant, und welche beiden ändern sich?** :: Die Frequenz $f$ bleibt konstant; Geschwindigkeit $c$ und Wellenlänge $\lambda$ sinken jeweils um den Faktor $1/n$.
+**Worin unterscheiden sich ein reelles und ein virtuelles Bild?** :: Bei einem reellen Bild ($b > 0$) schneiden sich die tatsächlichen Lichtstrahlen (auf einem Schirm auffangbar, umgekehrt). Bei einem virtuellen Bild ($b < 0$) schneiden sich nur die rückwärtigen Verlängerungen der Strahlen (nicht auf Schirm auffangbar, aufrecht).
+**Warum wird rotes Licht am Prisma *weniger* stark abgelenkt als blaues, am optischen Gitter jedoch *stärker* gebeugt als blaues?** :: Am Prisma gilt Dispersion ($n_{\text{rot}} < n_{\text{blau}}$, kleinere Brechung). Am Gitter gilt $\sin\alpha = k\lambda/g$; da $\lambda_{\text{rot}} > \lambda_{\text{blau}}$, ist der Beugungswinkel für Rot grösser.
+**Was beweist die Polarisationsfähigkeit von Licht?** :: Dass Licht eine **Transversalwelle** ist.
+**Warum verwendet man in der Spektroskopie optische Gitter statt eines Doppelspalts?** :: Weil beim Gitter die Interferenzmaxima durch die Überlagerung vieler Spalte extrem schmal, scharf und lichtstark sind, was eine hohe Wellenlängenauflösung ermöglicht.
 
 ---
 

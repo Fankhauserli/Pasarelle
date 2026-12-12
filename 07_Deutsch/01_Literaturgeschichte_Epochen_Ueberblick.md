@@ -235,22 +235,16 @@ flowchart TD
 
 ## Active Recall (Selbsttest)
 
-1. **Was bedeuten die barocken Leitbegriffe *Vanitas*, *Memento mori* und *Carpe diem*?**
-   *Antwort:* *Vanitas* = Vergänglichkeit/Nichtigkeit alles Irdischen; *Memento mori* = «Bedenke, dass du sterben musst» (Weltabkehr); *Carpe diem* = «Nutze den Tag» (Lebensgenuss angesichts der Kürze des Lebens).
-2. **Wie definierte Immanuel Kant die Aufklärung (1784)?**
-   *Antwort:* «Ausgang des Menschen aus seiner selbstverschuldeten Unmündigkeit»; Leitspruch: *Sapere aude!* (Habe Mut, dich deines eigenen Verstandes zu bedienen).
-3. **Welche gesellschaftliche Schranke durchbrach das «bürgerliche Trauerspiel» der Aufklärung?**
-   *Antwort:* Die **Ständeklausel** (zuvor durften nur Adlige/Fürsten tragische Helden einer Tragödie sein, Bürger nur komische Figuren in der Komödie).
-4. **Worin unterscheidet sich das Ideal der Weimarer Klassik vom Sturm und Drang?**
-   *Antwort:* Sturm und Drang verabsolutiert Gefühl, Leidenschaft und Rebellion (Originalgenie); die Weimarer Klassik sucht Mass, Harmonie und den Ausgleich zwischen Vernunft (Pflicht) und Gefühl (Neigung).
-5. **Was symbolisiert die «Blaue Blume» in der Romantik?**
-   *Antwort:* Die unstillbare Sehnsucht nach dem Unendlichen, nach Liebe, Poesie und der Vereinigung von Natur und Geist (eingeführt von Novalis).
-6. **Welcher politische Gegensatz prägt die Epoche zwischen 1815 und 1848?**
-   *Antwort:* Der Gegensatz zwischen **Biedermeier** (Rückzug ins Private, Familie, Resignation unter der Zensur) und **Vormärz / Jungem Deutschland** (politische Kampfliteratur für Demokratie, Freiheit und soziale Gerechtigkeit).
-7. **Was bedeutet die Formel $\text{Kunst} = \text{Natur} - x$ von Arno Holz im Naturalismus?**
-   *Antwort:* Kunst soll die Natur (Wirklichkeit) so exakt und ungeschönt wie möglich abbilden; der verzerrende Faktor $x$ (künstlerische Subjektivität, Sprachgrenzen) soll gegen null minimiert werden.
-8. **Welches sind zwei typische Sprachmerkmale des Expressionismus?**
-   *Antwort:* Der **Reihungsstil** (parataktische Aneinanderreihung schockartiger, unverbundener Bilder) sowie grelle Farbsymbolik, Personifikationen (z. B. der Grossstadt) und Neologismen.
+#flashcards
+
+**Was bedeuten die barocken Leitbegriffe *Vanitas*, *Memento mori* und *Carpe diem*?** :: *Vanitas* = Vergänglichkeit/Nichtigkeit alles Irdischen; *Memento mori* = «Bedenke, dass du sterben musst» (Weltabkehr); *Carpe diem* = «Nutze den Tag» (Lebensgenuss angesichts der Kürze des Lebens).
+**Wie definierte Immanuel Kant die Aufklärung (1784)?** :: «Ausgang des Menschen aus seiner selbstverschuldeten Unmündigkeit»; Leitspruch: *Sapere aude!* (Habe Mut, dich deines eigenen Verstandes zu bedienen).
+**Welche gesellschaftliche Schranke durchbrach das «bürgerliche Trauerspiel» der Aufklärung?** :: Die **Ständeklausel** (zuvor durften nur Adlige/Fürsten tragische Helden einer Tragödie sein, Bürger nur komische Figuren in der Komödie).
+**Worin unterscheidet sich das Ideal der Weimarer Klassik vom Sturm und Drang?** :: Sturm und Drang verabsolutiert Gefühl, Leidenschaft und Rebellion (Originalgenie); die Weimarer Klassik sucht Mass, Harmonie und den Ausgleich zwischen Vernunft (Pflicht) und Gefühl (Neigung).
+**Was symbolisiert die «Blaue Blume» in der Romantik?** :: Die unstillbare Sehnsucht nach dem Unendlichen, nach Liebe, Poesie und der Vereinigung von Natur und Geist (eingeführt von Novalis).
+**Welcher politische Gegensatz prägt die Epoche zwischen 1815 und 1848?** :: Der Gegensatz zwischen **Biedermeier** (Rückzug ins Private, Familie, Resignation unter der Zensur) und **Vormärz / Jungem Deutschland** (politische Kampfliteratur für Demokratie, Freiheit und soziale Gerechtigkeit).
+**Was bedeutet die Formel $\text{Kunst} = \text{Natur} - x$ von Arno Holz im Naturalismus?** :: Kunst soll die Natur (Wirklichkeit) so exakt und ungeschönt wie möglich abbilden; der verzerrende Faktor $x$ (künstlerische Subjektivität, Sprachgrenzen) soll gegen null minimiert werden.
+**Welches sind zwei typische Sprachmerkmale des Expressionismus?** :: Der **Reihungsstil** (parataktische Aneinanderreihung schockartiger, unverbundener Bilder) sowie grelle Farbsymbolik, Personifikationen (z. B. der Grossstadt) und Neologismen.
 
 ---
 

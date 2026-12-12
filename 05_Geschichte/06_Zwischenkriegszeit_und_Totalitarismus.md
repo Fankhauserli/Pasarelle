@@ -196,22 +196,16 @@ Obwohl Italien zu den Siegermächten des 1. Weltkriegs gehörte, herrschte tiefe
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Warum waren die «Goldenen Zwanziger» (1924–1929) in der Weimarer Republik nur eine scheinbare Stabilität?
-   - **Antwort:** Der wirtschaftliche Aufschwung basierte auf kurzfristigen amerikanischen Krediten (Dawes-Plan), die 1929 sofort abgezogen wurden; zudem blieben alte Eliten (Militär, Justiz) antidemokratisch.
-2. **Frage:** Welches Ereignis am 27./28. Februar 1933 nutzten die Nationalsozialisten, um die Grundrechte dauerhaft ausser Kraft zu setzen?
-   - **Antwort:** Den Reichstagsbrand (daraufhin erliess Hindenburg die *Reichstagsbrandverordnung*).
-3. **Frage:** Welche Partei im Reichstag stimmte am 23. März 1933 als einzige gegen das Ermächtigungsgesetz?
-   - **Antwort:** Die SPD (die KPD war bereits verboten/verhaftet).
-4. **Frage:** Was versteht man unter «Gleichschaltung» (1933/34)?
-   - **Antwort:** Die systematische Unterordnung und Ausrichtung aller staatlichen, gesellschaftlichen, wirtschaftlichen und kulturellen Institutionen (Länder, Parteien, Gewerkschaften, Medien, Vereine) auf die NS-Ideologie und den Führerwillen.
-5. **Frage:** Was war der Zweck der NS-Wirtschaftspolitik ab 1936 (Vierjahresplan)?
-   - **Antwort:** Deutschland binnen vier Jahren kriegsfähig zu machen (Aufrüstung und Autarkie), finanziert durch massive verdeckte Staatsverschuldung.
-6. **Frage:** Was war der *Holodomor* (1932/33)?
-   - **Antwort:** Eine durch Stalins Zwangskollektivierung und rücksichtslose Getreidebeschlagnahmungen verursachte, teils gezielt verschärfte Hungerkatastrophe in der Ukraine mit mehreren Millionen Toten.
-7. **Frage:** Wofür steht die Abkürzung *GULag*?
-   - **Antwort:** Hauptverwaltung der Besserungsarbeitslager in der Sowjetunion – ein gigantisches System von Straf- und Zwangsarbeitslagern unter Stalin.
-8. **Frage:** Nenne vier der sechs Totalitarismusmerkmale nach Carl J. Friedrich.
-   - **Antwort:** Allumfassende Ideologie, einzige Massenpartei mit Führer, systematischer Terror/Geheimpolizei, Medien-/Propagandamonopol (sowie Waffenmonopol und zentral gelenkte Wirtschaft).
+#flashcards
+
+**Warum waren die «Goldenen Zwanziger» (1924–1929) in der Weimarer Republik nur eine scheinbare Stabilität?** :: Der wirtschaftliche Aufschwung basierte auf kurzfristigen amerikanischen Krediten (Dawes-Plan), die 1929 sofort abgezogen wurden; zudem blieben alte Eliten (Militär, Justiz) antidemokratisch.
+**Welches Ereignis am 27./28. Februar 1933 nutzten die Nationalsozialisten, um die Grundrechte dauerhaft ausser Kraft zu setzen?** :: Den Reichstagsbrand (daraufhin erliess Hindenburg die *Reichstagsbrandverordnung*).
+**Welche Partei im Reichstag stimmte am 23. März 1933 als einzige gegen das Ermächtigungsgesetz?** :: Die SPD (die KPD war bereits verboten/verhaftet).
+**Was versteht man unter «Gleichschaltung» (1933/34)?** :: Die systematische Unterordnung und Ausrichtung aller staatlichen, gesellschaftlichen, wirtschaftlichen und kulturellen Institutionen (Länder, Parteien, Gewerkschaften, Medien, Vereine) auf die NS-Ideologie und den Führerwillen.
+**Was war der Zweck der NS-Wirtschaftspolitik ab 1936 (Vierjahresplan)?** :: Deutschland binnen vier Jahren kriegsfähig zu machen (Aufrüstung und Autarkie), finanziert durch massive verdeckte Staatsverschuldung.
+**Was war der *Holodomor* (1932/33)?** :: Eine durch Stalins Zwangskollektivierung und rücksichtslose Getreidebeschlagnahmungen verursachte, teils gezielt verschärfte Hungerkatastrophe in der Ukraine mit mehreren Millionen Toten.
+**Wofür steht die Abkürzung *GULag*?** :: Hauptverwaltung der Besserungsarbeitslager in der Sowjetunion – ein gigantisches System von Straf- und Zwangsarbeitslagern unter Stalin.
+**Nenne vier der sechs Totalitarismusmerkmale nach Carl J. Friedrich.** :: Allumfassende Ideologie, einzige Massenpartei mit Führer, systematischer Terror/Geheimpolizei, Medien-/Propagandamonopol (sowie Waffenmonopol und zentral gelenkte Wirtschaft).
 
 ---
 

@@ -257,18 +257,14 @@ Understanding morphology lets you decode unknown words in Reading Comprehension 
 
 ## Active Recall (Selbsttest)
 
-1. **What is the difference between *oversee* and *overlook*?**
-   *Answer:* *Oversee* means to supervise or manage; *overlook* means to fail to notice or ignore.
-2. **Give two formal C1 equivalents for the phrasal verb *bring about*.**
-   *Answer:* *trigger, precipitate, generate, cause*.
-3. **What does the idiom *"a watershed moment"* mean?**
-   *Answer:* A decisive historic turning point after which things are fundamentally changed.
-4. **Why is *"The critic on the government was strong"* wrong?**
-   *Answer:* *Critic* refers to a person (*Kritiker:in*); the noun for *Kritik* is **criticism** (and it takes the preposition **of**: *criticism of the government*).
-5. **What is the difference between *sensible* and *sensitive*?**
-   *Answer:* *Sensible* means reasonable/practical (*vernünftig*); *sensitive* means easily affected/emotional (*sensibel/empfindlich*).
-6. **Give three high-level C1 collocations for essays about climate change.**
-   *Answer:* e.g., *curb carbon emissions*, *mitigate climate change*, *deplete finite resources*, *combat greenwashing*.
+#flashcards
+
+**What is the difference between *oversee* and *overlook*?** :: *Oversee* means to supervise or manage; *overlook* means to fail to notice or ignore.
+**Give two formal C1 equivalents for the phrasal verb *bring about*.** :: *trigger, precipitate, generate, cause*.
+**What does the idiom *"a watershed moment"* mean?** :: A decisive historic turning point after which things are fundamentally changed.
+**Why is *"The critic on the government was strong"* wrong?** :: *Critic* refers to a person (*Kritiker:in*); the noun for *Kritik* is **criticism** (and it takes the preposition **of**: *criticism of the government*).
+**What is the difference between *sensible* and *sensitive*?** :: *Sensible* means reasonable/practical (*vernünftig*); *sensitive* means easily affected/emotional (*sensibel/empfindlich*).
+**Give three high-level C1 collocations for essays about climate change.** :: e.g., *curb carbon emissions*, *mitigate climate change*, *deplete finite resources*, *combat greenwashing*.
 
 ---
 

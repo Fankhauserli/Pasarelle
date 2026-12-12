@@ -242,18 +242,14 @@ Um eine Behauptung über eine unbekannte Wahrscheinlichkeit $p$ anhand einer Sti
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Wann verwendet man die Variation und wann die Kombination?
-   - *Antwort:* Variation, wenn die **Reihenfolge** eine Rolle spielt (z. B. Podestplätze, PIN); Kombination, wenn die Reihenfolge **egal** ist (z. B. Lotto, Komitee).
-2. **Frage:** Warum dreht sich bei der 3M-Aufgabe $\left(\frac{5}{6}\right)^n \le 0.05$ nach dem Logarithmieren das Ungleichheitszeichen um?
-   - *Antwort:* Weil $\ln(5/6) < 0$ ist (der Logarithmus jeder Zahl zwischen $0$ und $1$ ist negativ), und Division durch eine negative Zahl kehrt das Relationszeichen um.
-3. **Frage:** Wann sind zwei Ereignisse $A$ und $B$ stochastisch unabhängig?
-   - *Antwort:* Genau dann, wenn $P(A \cap B) = P(A) \cdot P(B)$ gilt (äquivalent: $P(A \mid B) = P(A)$).
-4. **Frage:** Welche zwei Voraussetzungen müssen für eine Binomialverteilung $B(n, p)$ erfüllt sein?
-   - *Antwort:* (1) Genau zwei mögliche Ausgänge pro Versuch (Treffer/Niete) und (2) die $n$ Versuche sind unabhängig mit konstanter Trefferwahrscheinlichkeit $p$.
-5. **Frage:** Wie lauten Erwartungswert und Standardabweichung einer binomialverteilten Zufallsvariable $X \sim B(n, p)$?
-   - *Antwort:* $E(X) = n \cdot p$ und $\sigma = \sqrt{n \cdot p \cdot (1 - p)}$.
-6. **Frage:** Was ist ein Fehler 1. Art bei einem Hypothesentest?
-   - *Antwort:* Das fälschliche Verwerfen der Nullhypothese $H_0$, obwohl $H_0$ in Wirklichkeit wahr ist (Wahrscheinlichkeit wird durch das Signifikanzniveau $\alpha$ begrenzt).
+#flashcards
+
+**Wann verwendet man die Variation und wann die Kombination?** :: Variation, wenn die **Reihenfolge** eine Rolle spielt (z. B. Podestplätze, PIN); Kombination, wenn die Reihenfolge **egal** ist (z. B. Lotto, Komitee).
+**Warum dreht sich bei der 3M-Aufgabe $\left(\frac{5}{6}\right)^n \le 0.05$ nach dem Logarithmieren das Ungleichheitszeichen um?** :: Weil $\ln(5/6) < 0$ ist (der Logarithmus jeder Zahl zwischen $0$ und $1$ ist negativ), und Division durch eine negative Zahl kehrt das Relationszeichen um.
+**Wann sind zwei Ereignisse $A$ und $B$ stochastisch unabhängig?** :: Genau dann, wenn $P(A \cap B) = P(A) \cdot P(B)$ gilt (äquivalent: $P(A \mid B) = P(A)$).
+**Welche zwei Voraussetzungen müssen für eine Binomialverteilung $B(n, p)$ erfüllt sein?** :: (1) Genau zwei mögliche Ausgänge pro Versuch (Treffer/Niete) und (2) die $n$ Versuche sind unabhängig mit konstanter Trefferwahrscheinlichkeit $p$.
+**Wie lauten Erwartungswert und Standardabweichung einer binomialverteilten Zufallsvariable $X \sim B(n, p)$?** :: $E(X) = n \cdot p$ und $\sigma = \sqrt{n \cdot p \cdot (1 - p)}$.
+**Was ist ein Fehler 1. Art bei einem Hypothesentest?** :: Das fälschliche Verwerfen der Nullhypothese $H_0$, obwohl $H_0$ in Wirklichkeit wahr ist (Wahrscheinlichkeit wird durch das Signifikanzniveau $\alpha$ begrenzt).
 
 ---
 

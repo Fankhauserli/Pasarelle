@@ -250,18 +250,14 @@ $$f(x) = a \cdot \sin\big(b(x - c)\big) + d$$
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Wann hat eine gebrochenrationale Funktion eine schiefe Asymptote und wie findet man sie?
-   - *Antwort:* Wenn der Zählergrad genau um $1$ grösser ist als der Nennergrad ($z = n + 1$). Man findet sie durch Polynomdivision $Z(x) : N(x)$; der ganzrationale Anteil $mx + q$ ist die schiefe Asymptote.
-2. **Frage:** Wie prüft man rechnerisch auf Punktsymmetrie zum Ursprung?
-   - *Antwort:* Man prüft, ob $D_f$ symmetrisch zu $0$ ist und ob $f(-x) = -f(x)$ für alle $x \in D_f$ gilt.
-3. **Frage:** Wie verhalten sich Definitions- und Wertebereich bei der Bildung der Umkehrfunktion?
-   - *Antwort:* Sie vertauschen sich: $D_{f^{-1}} = W_f$ und $W_{f^{-1}} = D_f$.
-4. **Frage:** Was passiert mit dem Graphen einer Polynomfunktion an einer doppelten Nullstelle?
-   - *Antwort:* Der Graph berührt die $x$-Achse ohne sie zu durchqueren (kein Vorzeichenwechsel; die Nullstelle ist zugleich ein lokaler Extrempunkt).
-5. **Frage:** Wie berechnet man die Periode $T$ von $f(x) = a \cdot \cos(b(x - c)) + d$?
-   - *Antwort:* $T = \frac{2\pi}{|b|}$.
-6. **Frage:** Was ist der Unterschied zwischen einer Polstelle und einer hebbaren Definitionslücke?
-   - *Antwort:* Bei einer Polstelle ist $N(x_0) = 0$ und $Z(x_0) \neq 0$ (nach Kürzen) – die Funktionswerte gehen gegen $\pm\infty$. Bei einer hebbaren Lücke lässt sich der Faktor $(x - x_0)$ aus Zähler und Nenner vollständig kürzen; der Graph hat nur ein punktförmiges Loch.
+#flashcards
+
+**Wann hat eine gebrochenrationale Funktion eine schiefe Asymptote und wie findet man sie?** :: Wenn der Zählergrad genau um $1$ grösser ist als der Nennergrad ($z = n + 1$). Man findet sie durch Polynomdivision $Z(x) : N(x)$; der ganzrationale Anteil $mx + q$ ist die schiefe Asymptote.
+**Wie prüft man rechnerisch auf Punktsymmetrie zum Ursprung?** :: Man prüft, ob $D_f$ symmetrisch zu $0$ ist und ob $f(-x) = -f(x)$ für alle $x \in D_f$ gilt.
+**Wie verhalten sich Definitions- und Wertebereich bei der Bildung der Umkehrfunktion?** :: Sie vertauschen sich: $D_{f^{-1}} = W_f$ und $W_{f^{-1}} = D_f$.
+**Was passiert mit dem Graphen einer Polynomfunktion an einer doppelten Nullstelle?** :: Der Graph berührt die $x$-Achse ohne sie zu durchqueren (kein Vorzeichenwechsel; die Nullstelle ist zugleich ein lokaler Extrempunkt).
+**Wie berechnet man die Periode $T$ von $f(x) = a \cdot \cos(b(x - c)) + d$?** :: $T = \frac{2\pi}{|b|}$.
+**Was ist der Unterschied zwischen einer Polstelle und einer hebbaren Definitionslücke?** :: Bei einer Polstelle ist $N(x_0) = 0$ und $Z(x_0) \neq 0$ (nach Kürzen) – die Funktionswerte gehen gegen $\pm\infty$. Bei einer hebbaren Lücke lässt sich der Faktor $(x - x_0)$ aus Zähler und Nenner vollständig kürzen; der Graph hat nur ein punktförmiges Loch.
 
 ---
 

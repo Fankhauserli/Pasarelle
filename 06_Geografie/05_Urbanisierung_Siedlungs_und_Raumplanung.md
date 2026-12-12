@@ -166,22 +166,16 @@ Die Schweiz hat eine extrem knappe besiedelbare Fläche (nur ca. **30 %** der La
 
 ## 🧠 Active Recall (Selbsttest)
 
-1. **Ab wie vielen Einwohnern spricht man von einer Megacity?**
-   > Ab 10 Millionen Einwohnern.
-2. **Nenne ein Beispiel für eine Global City, die keine Megacity ist, und eine Megacity, die keine Global City ist.**
-   > Global City ohne Megacity-Status: Zürich oder Frankfurt (oder Genf). Megacity ohne Global-City-Status: Dhaka, Lagos oder Kinshasa.
-3. **Was ist eine Primatstadt?**
-   > Eine einzelne Metropole, die alle anderen Städte eines Landes an Einwohnerzahl und wirtschaftlich-politischer Bedeutung um ein Vielfaches überragt (z. B. Bangkok, Paris, Kairo).
-4. **Wie unterscheidet sich der Grundriss einer orientalischen Altstadt (Medina) von einer nordamerikanischen Stadt?**
-   > Orientalische Medina: enges, verwinkeltes **Sackgassensystem** (Schutz der Privatsphäre); nordamerikanische Stadt: strenges geometrisches **Schachbrettmuster** (*Grid*).
-5. **Was versteht man unter Gentrifizierung?**
-   > Die bauliche und soziale Aufwertung zentraler, ursprünglich günstiger Stadtquartiere, die zu stark steigenden Mieten und zur Verdrängung der einkommensschwächeren Stammbevölkerung führt.
-6. **Was ist soziale Segregation?**
-   > Die räumliche Trennung von Bevölkerungsgruppen innerhalb einer Stadt nach Einkommen, Herkunft oder Lebensstil (z. B. Villenviertel vs. Problemquartiere).
-7. **Was ist das Hauptziel des revidierten Schweizer Raumplanungsgesetzes (RPG)?**
-   > Stopp der Zersiedelung durch strikte Trennung von Bau- und Nichtbaugebiet sowie konsequente **Siedlungsentwicklung nach innen (Innenverdichtung)**.
-8. **Warum sind Städte im Sommer nachts deutlich wärmer als das Umland?**
-   > Wegen des **städtischen Wärmeinseleffekts** (dunkle, wärmespeichernde Oberflächen, geringe Verdunstung durch Versiegelung, fehlende Durchlüftung, Abwärme).
+#flashcards
+
+**Ab wie vielen Einwohnern spricht man von einer Megacity?** :: Ab 10 Millionen Einwohnern.
+**Nenne ein Beispiel für eine Global City, die keine Megacity ist, und eine Megacity, die keine Global City ist.** :: Global City ohne Megacity-Status: Zürich oder Frankfurt (oder Genf). Megacity ohne Global-City-Status: Dhaka, Lagos oder Kinshasa.
+**Was ist eine Primatstadt?** :: Eine einzelne Metropole, die alle anderen Städte eines Landes an Einwohnerzahl und wirtschaftlich-politischer Bedeutung um ein Vielfaches überragt (z. B. Bangkok, Paris, Kairo).
+**Wie unterscheidet sich der Grundriss einer orientalischen Altstadt (Medina) von einer nordamerikanischen Stadt?** :: Orientalische Medina: enges, verwinkeltes **Sackgassensystem** (Schutz der Privatsphäre); nordamerikanische Stadt: strenges geometrisches **Schachbrettmuster** (*Grid*).
+**Was versteht man unter Gentrifizierung?** :: Die bauliche und soziale Aufwertung zentraler, ursprünglich günstiger Stadtquartiere, die zu stark steigenden Mieten und zur Verdrängung der einkommensschwächeren Stammbevölkerung führt.
+**Was ist soziale Segregation?** :: Die räumliche Trennung von Bevölkerungsgruppen innerhalb einer Stadt nach Einkommen, Herkunft oder Lebensstil (z. B. Villenviertel vs. Problemquartiere).
+**Was ist das Hauptziel des revidierten Schweizer Raumplanungsgesetzes (RPG)?** :: Stopp der Zersiedelung durch strikte Trennung von Bau- und Nichtbaugebiet sowie konsequente **Siedlungsentwicklung nach innen (Innenverdichtung)**.
+**Warum sind Städte im Sommer nachts deutlich wärmer als das Umland?** :: Wegen des **städtischen Wärmeinseleffekts** (dunkle, wärmespeichernde Oberflächen, geringe Verdunstung durch Versiegelung, fehlende Durchlüftung, Abwärme).
 
 ---
 

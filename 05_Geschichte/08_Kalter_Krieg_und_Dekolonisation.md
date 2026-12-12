@@ -168,22 +168,16 @@ Parallel zum Kalten Krieg zerbrachen die europäischen Kolonialreiche in weniger
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Was verstand man unter der US-amerikanischen *Containment-Politik* (ab 1947)?
-   - **Antwort:** Die Strategie der Eindämmung des Kommunismus durch wirtschaftliche (Marshallplan) und militärische Unterstützung bedrohter Staaten (Truman-Doktrin).
-2. **Frage:** Welches Ereignis führte 1948/49 zur berühmten Berliner Luftbrücke?
-   - **Antwort:** Stalins Berlin-Blockade (Sperrung aller Land- und Wasserwege nach West-Berlin als Reaktion auf die westdeutsche Währungsreform).
-3. **Frage:** Wann wurden die NATO und der Warschauer Pakt gegründet?
-   - **Antwort:** NATO 1949; Warschauer Pakt 1955 (als Reaktion auf den NATO-Beitritt der BRD).
-4. **Frage:** Was besagte die *Breschnew-Doktrin* (1968)?
-   - **Antwort:** Die These der «begrenzten Souveränität» sozialistischer Staaten – die UdSSR beanspruchte das Recht, militärisch einzugreifen, wenn der Sozialismus in einem Ostblockstaat gefährdet war (angewandt im Prager Frühling 1968).
-5. **Frage:** Was waren die Hauptmotive für den Bau der Berliner Mauer am 13. August 1961?
-   - **Antwort:** Die Massenflucht von über 2,7 Mio. DDR-Bürgern (v. a. Fachkräfte und Jugendliche) über West-Berlin drohte die DDR wirtschaftlich und politisch kollabieren zu lassen.
-6. **Frage:** Was bedeuten Gorbatschows Schlagworte *Perestroika* und *Glasnost*?
-   - **Antwort:** *Perestroika* = wirtschaftlicher und politischer Umbau/Modernisierung; *Glasnost* = Offenheit, Transparenz und Meinungsfreiheit.
-7. **Frage:** Wer prägte den gewaltfreien Widerstand in Britisch-Indien und welches tragische Ereignis begleitete die Unabhängigkeit 1947?
-   - **Antwort:** Mahatma Gandhi; die Unabhängigkeit ging einher mit der blutigen Teilung in Indien und Pakistan (ca. 1 Mio. Tote, Millionen Vertriebene).
-8. **Frage:** Was war das Ziel der Bewegung der *Blockfreien Staaten* (ab Bandung 1955)?
-   - **Antwort:** Politische Unabhängigkeit junger, meist ehemals kolonisierter Staaten zwischen den beiden Supermachtblöcken USA und UdSSR.
+#flashcards
+
+**Was verstand man unter der US-amerikanischen *Containment-Politik* (ab 1947)?** :: Die Strategie der Eindämmung des Kommunismus durch wirtschaftliche (Marshallplan) und militärische Unterstützung bedrohter Staaten (Truman-Doktrin).
+**Welches Ereignis führte 1948/49 zur berühmten Berliner Luftbrücke?** :: Stalins Berlin-Blockade (Sperrung aller Land- und Wasserwege nach West-Berlin als Reaktion auf die westdeutsche Währungsreform).
+**Wann wurden die NATO und der Warschauer Pakt gegründet?** :: NATO 1949; Warschauer Pakt 1955 (als Reaktion auf den NATO-Beitritt der BRD).
+**Was besagte die *Breschnew-Doktrin* (1968)?** :: Die These der «begrenzten Souveränität» sozialistischer Staaten – die UdSSR beanspruchte das Recht, militärisch einzugreifen, wenn der Sozialismus in einem Ostblockstaat gefährdet war (angewandt im Prager Frühling 1968).
+**Was waren die Hauptmotive für den Bau der Berliner Mauer am 13. August 1961?** :: Die Massenflucht von über 2,7 Mio. DDR-Bürgern (v. a. Fachkräfte und Jugendliche) über West-Berlin drohte die DDR wirtschaftlich und politisch kollabieren zu lassen.
+**Was bedeuten Gorbatschows Schlagworte *Perestroika* und *Glasnost*?** :: *Perestroika* = wirtschaftlicher und politischer Umbau/Modernisierung; *Glasnost* = Offenheit, Transparenz und Meinungsfreiheit.
+**Wer prägte den gewaltfreien Widerstand in Britisch-Indien und welches tragische Ereignis begleitete die Unabhängigkeit 1947?** :: Mahatma Gandhi; die Unabhängigkeit ging einher mit der blutigen Teilung in Indien und Pakistan (ca. 1 Mio. Tote, Millionen Vertriebene).
+**Was war das Ziel der Bewegung der *Blockfreien Staaten* (ab Bandung 1955)?** :: Politische Unabhängigkeit junger, meist ehemals kolonisierter Staaten zwischen den beiden Supermachtblöcken USA und UdSSR.
 
 ---
 

@@ -179,18 +179,14 @@ flowchart LR
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Unter welcher Bedingung konvergiert eine unendliche geometrische Reihe $\sum_{k=1}^{\infty} a_1 q^{k-1}$ und wie lautet ihr Grenzwert?
-   - *Antwort:* Sie konvergiert genau dann, wenn $|q| < 1$ ist, und ihr Grenzwert beträgt $s_\infty = \frac{a_1}{1 - q}$.
-2. **Frage:** Wodurch unterscheiden sich arithmetische und geometrische Folgen?
-   - *Antwort:* Bei arithmetischen Folgen ist die **Differenz** $d = a_{n+1} - a_n$ konstant (lineares Wachstum), bei geometrischen Folgen ist der **Quotient** $q = \frac{a_{n+1}}{a_n}$ konstant (exponentielles Wachstum).
-3. **Frage:** Worin liegt der Unterschied zwischen vor- und nachschüssiger Rentenrechnung?
-   - *Antwort:* Vorschüssig bedeutet Zahlung am Jahresanfang (ein Zinsjahr mehr $\implies$ zusätzlicher Faktor $q$), nachschüssig bedeutet Zahlung am Jahresende.
-4. **Frage:** Bei welchem Funktionswert liegt der Wendepunkt (maximale Wachstumsrate) einer logistischen Wachstumskurve?
-   - *Antwort:* Immer exakt bei der halben Kapazitätsgrenze: $f(t_W) = \frac{S}{2}$.
-5. **Frage:** Wie berechnet man die Halbwertszeit $T_{1/2}$ einer exponentiellen Zerfallsfunktion $f(t) = f_0 e^{-kt}$?
-   - *Antwort:* Aus $e^{-k T_{1/2}} = \frac{1}{2}$ folgt $T_{1/2} = \frac{\ln(2)}{k}$.
-6. **Frage:** Welche Differentialgleichung beschreibt beschränktes Wachstum mit Schranke $S$?
-   - *Antwort:* $f'(t) = k \cdot (S - f(t))$ (die Wachstumsrate ist proportional zum verbleibenden Sättigungsmanko).
+#flashcards
+
+**Unter welcher Bedingung konvergiert eine unendliche geometrische Reihe $\sum_{k=1}^{\infty} a_1 q^{k-1}$ und wie lautet ihr Grenzwert?** :: Sie konvergiert genau dann, wenn $|q| < 1$ ist, und ihr Grenzwert beträgt $s_\infty = \frac{a_1}{1 - q}$.
+**Wodurch unterscheiden sich arithmetische und geometrische Folgen?** :: Bei arithmetischen Folgen ist die **Differenz** $d = a_{n+1} - a_n$ konstant (lineares Wachstum), bei geometrischen Folgen ist der **Quotient** $q = \frac{a_{n+1}}{a_n}$ konstant (exponentielles Wachstum).
+**Worin liegt der Unterschied zwischen vor- und nachschüssiger Rentenrechnung?** :: Vorschüssig bedeutet Zahlung am Jahresanfang (ein Zinsjahr mehr $\implies$ zusätzlicher Faktor $q$), nachschüssig bedeutet Zahlung am Jahresende.
+**Bei welchem Funktionswert liegt der Wendepunkt (maximale Wachstumsrate) einer logistischen Wachstumskurve?** :: Immer exakt bei der halben Kapazitätsgrenze: $f(t_W) = \frac{S}{2}$.
+**Wie berechnet man die Halbwertszeit $T_{1/2}$ einer exponentiellen Zerfallsfunktion $f(t) = f_0 e^{-kt}$?** :: Aus $e^{-k T_{1/2}} = \frac{1}{2}$ folgt $T_{1/2} = \frac{\ln(2)}{k}$.
+**Welche Differentialgleichung beschreibt beschränktes Wachstum mit Schranke $S$?** :: $f'(t) = k \cdot (S - f(t))$ (die Wachstumsrate ist proportional zum verbleibenden Sättigungsmanko).
 
 ---
 

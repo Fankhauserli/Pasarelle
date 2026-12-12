@@ -207,20 +207,15 @@ flowchart TD
 
 ## Active Recall (Selbsttest)
 
-1. **Worin unterscheiden sich Parataxe und Hypotaxe?**
-   *Antwort:* Parataxe = Aneinanderreihung gleichrangiger Hauptsätze; Hypotaxe = Verschachtelung von Haupt- und Nebensätzen.
-2. **Wann weichst du in der indirekten Rede vom Konjunktiv I auf den Konjunktiv II aus?**
-   *Antwort:* Immer dann, wenn die Konjunktiv-I-Form mit dem Indikativ identisch ist (z. B. *sie kommen* $\rightarrow$ *sie kämen*).
-3. **Wie drückt man Vorzeitigkeit (Vergangenheit) in der indirekten Rede korrekt aus?**
-   *Antwort:* Immer mit dem Konjunktiv I/II Perfekt (*er habe gesagt / sie sei gegangen*), egal ob im Original Präteritum, Perfekt oder Plusquamperfekt stand.
-4. **Wann ist das Komma bei einer Infinitivgruppe mit `zu` zwingend?**
-   *Antwort:* Bei Einleitung mit *um, ohne, statt, anstatt, ausser, als*, bei Abhängigkeit von einem Nomen oder bei einem Verweiswort (*es, daran, darauf*).
-5. **Was ist ein «Strohmann-Argument»?**
-   *Antwort:* Ein Scheinargument, bei dem die Position des Gegners absichtlich übertrieben oder verzerrt wird, um dieses Zerrbild leichter widerlegen zu können.
-6. **Wie lautet das 1. Axiom von Paul Watzlawick?**
-   *Antwort:* «Man kann nicht nicht kommunizieren» (jedes Verhalten, auch Schweigen, hat Mitteilungscharakter).
-7. **Was versteht man unter «medialer Diglossie» in der Deutschschweiz?**
-   *Antwort:* Die klare Funktionsteilung zwischen gesprochener Sprache (Dialekt / Mundart im Alltag) und geschriebener Sprache (Schweizer Standardsprache).
+#flashcards
+
+**Worin unterscheiden sich Parataxe und Hypotaxe?** :: Parataxe = Aneinanderreihung gleichrangiger Hauptsätze; Hypotaxe = Verschachtelung von Haupt- und Nebensätzen.
+**Wann weichst du in der indirekten Rede vom Konjunktiv I auf den Konjunktiv II aus?** :: Immer dann, wenn die Konjunktiv-I-Form mit dem Indikativ identisch ist (z. B. *sie kommen* $\rightarrow$ *sie kämen*).
+**Wie drückt man Vorzeitigkeit (Vergangenheit) in der indirekten Rede korrekt aus?** :: Immer mit dem Konjunktiv I/II Perfekt (*er habe gesagt / sie sei gegangen*), egal ob im Original Präteritum, Perfekt oder Plusquamperfekt stand.
+**Wann ist das Komma bei einer Infinitivgruppe mit `zu` zwingend?** :: Bei Einleitung mit *um, ohne, statt, anstatt, ausser, als*, bei Abhängigkeit von einem Nomen oder bei einem Verweiswort (*es, daran, darauf*).
+**Was ist ein «Strohmann-Argument»?** :: Ein Scheinargument, bei dem die Position des Gegners absichtlich übertrieben oder verzerrt wird, um dieses Zerrbild leichter widerlegen zu können.
+**Wie lautet das 1. Axiom von Paul Watzlawick?** :: «Man kann nicht nicht kommunizieren» (jedes Verhalten, auch Schweigen, hat Mitteilungscharakter).
+**Was versteht man unter «medialer Diglossie» in der Deutschschweiz?** :: Die klare Funktionsteilung zwischen gesprochener Sprache (Dialekt / Mundart im Alltag) und geschriebener Sprache (Schweizer Standardsprache).
 
 ---
 

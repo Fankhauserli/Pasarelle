@@ -182,22 +182,16 @@ Auf die Soziale Frage entwickelten sich im 19. Jahrhundert fünf sehr unterschie
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Warum waren die *Enclosures* (Einhegungen) in Grossbritannien wichtig für die Industrialisierung?
-   - **Antwort:** Sie steigerten die Agrarproduktivität und verdrängten gleichzeitig Kleinbauern vom Land, die als Lohnarbeiter in die Industriestädte zogen.
-2. **Frage:** Was veränderte James Watts verbesserte Dampfmaschine (1769) grundlegend an der Standortwahl von Fabriken?
-   - **Antwort:** Fabriken waren nicht mehr an fliessende Gewässer gebunden, sondern konnten flexibel nahe bei Kohle, Städten und Verkehrswegen gebaut werden.
-3. **Frage:** Welche drei neuen Leitsektoren prägten die Zweite Industrielle Revolution (ab ca. 1870)?
-   - **Antwort:** Elektrotechnik, Chemie/Pharma und Automobilbau (Verbrennungsmotor).
-4. **Frage:** Was versteht man unter *Pauperismus*?
-   - **Antwort:** Die strukturelle Massenarmut der frühen Industrialisierung (1. Hälfte 19. Jh.) infolge von Bevölkerungswachstum, Unterbeschäftigung und Hungerlöhnen.
-5. **Frage:** Was bedeutet bei Karl Marx der Begriff *Mehrwert*?
-   - **Antwort:** Die Differenz zwischen dem Wert, den ein Arbeiter durch seine Arbeit schafft, und dem geringeren Lohn, den er erhält – diesen Mehrwert eignet sich der Kapitalist als Profit an (Ausbeutung).
-6. **Frage:** Welche zentralen Bestimmungen enthielt das Schweizer Fabrikgesetz von 1877?
-   - **Antwort:** 11-Stunden-Normalarbeitstag, Verbot der Kinderarbeit unter 14 Jahren, Verbot von Nacht- und Sonntagsarbeit, Unternehmerhaftpflicht bei Unfällen und staatliche Fabrikinspektoren.
-7. **Frage:** Worin bestand Bismarcks Doppelstrategie von «Zuckerbrot und Peitsche»?
-   - **Antwort:** «Peitsche» = Sozialistengesetz 1878 (Verbot der SPD); «Zuckerbrot» = Einführung der staatlichen Kranken-, Unfall- und Altersversicherung (1883–1889).
-8. **Frage:** Was forderte Papst Leo XIII. in der Sozialenzyklika *Rerum Novarum* (1891)?
-   - **Antwort:** Ablehnung sowohl des schrankenlosen Kapitalismus als auch des revolutionären Marxismus; stattdessen gerechte Löhne, staatlicher Arbeitsschutz und christliche Gewerkschaften.
+#flashcards
+
+**Warum waren die *Enclosures* (Einhegungen) in Grossbritannien wichtig für die Industrialisierung?** :: Sie steigerten die Agrarproduktivität und verdrängten gleichzeitig Kleinbauern vom Land, die als Lohnarbeiter in die Industriestädte zogen.
+**Was veränderte James Watts verbesserte Dampfmaschine (1769) grundlegend an der Standortwahl von Fabriken?** :: Fabriken waren nicht mehr an fliessende Gewässer gebunden, sondern konnten flexibel nahe bei Kohle, Städten und Verkehrswegen gebaut werden.
+**Welche drei neuen Leitsektoren prägten die Zweite Industrielle Revolution (ab ca. 1870)?** :: Elektrotechnik, Chemie/Pharma und Automobilbau (Verbrennungsmotor).
+**Was versteht man unter *Pauperismus*?** :: Die strukturelle Massenarmut der frühen Industrialisierung (1. Hälfte 19. Jh.) infolge von Bevölkerungswachstum, Unterbeschäftigung und Hungerlöhnen.
+**Was bedeutet bei Karl Marx der Begriff *Mehrwert*?** :: Die Differenz zwischen dem Wert, den ein Arbeiter durch seine Arbeit schafft, und dem geringeren Lohn, den er erhält – diesen Mehrwert eignet sich der Kapitalist als Profit an (Ausbeutung).
+**Welche zentralen Bestimmungen enthielt das Schweizer Fabrikgesetz von 1877?** :: 11-Stunden-Normalarbeitstag, Verbot der Kinderarbeit unter 14 Jahren, Verbot von Nacht- und Sonntagsarbeit, Unternehmerhaftpflicht bei Unfällen und staatliche Fabrikinspektoren.
+**Worin bestand Bismarcks Doppelstrategie von «Zuckerbrot und Peitsche»?** :: «Peitsche» = Sozialistengesetz 1878 (Verbot der SPD); «Zuckerbrot» = Einführung der staatlichen Kranken-, Unfall- und Altersversicherung (1883–1889).
+**Was forderte Papst Leo XIII. in der Sozialenzyklika *Rerum Novarum* (1891)?** :: Ablehnung sowohl des schrankenlosen Kapitalismus als auch des revolutionären Marxismus; stattdessen gerechte Löhne, staatlicher Arbeitsschutz und christliche Gewerkschaften.
 
 ---
 

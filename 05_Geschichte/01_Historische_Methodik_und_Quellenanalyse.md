@@ -209,22 +209,16 @@ Die **Operatoren** (Handlungsverben in der Aufgabenstellung) geben dir exakt vor
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Worin liegt der Unterschied zwischen einer Primärquelle und einer Sekundärquelle?
-   - **Antwort:** Eine Primärquelle stammt unmittelbar aus der untersuchten Zeit bzw. von Zeitzeugen; eine Sekundärquelle (Darstellung) ist eine nachträgliche wissenschaftliche Auswertung und Interpretation von Primärquellen.
-2. **Frage:** Wie unterscheiden sich *Überrest* und *Tradition*?
-   - **Antwort:** Ein Überrest entstand ohne Absicht, der Nachwelt Bericht zu erstatten (z. B. Gesetz, Lohnliste); eine Tradition wurde bewusst zur Unterrichtung, Beeinflussung oder Erinnerung verfasst (z. B. Rede, Memoiren, Plakat).
-3. **Frage:** Warum ist eine stark parteiische Propagandarede dennoch eine wertvolle historische Quelle?
-   - **Antwort:** Nicht für objektive Fakten, wohl aber für die Untersuchung von Ideologien, Feindbildern, politischen Absichten und Manipulationsstrategien der jeweiligen Zeit.
-4. **Frage:** Nenne die drei Schritte der Passerelle-Quellenanalyse.
-   - **Antwort:** 1. Formale Einordnung & Inhalt/Beschreibung (AFB I); 2. Historische Kontextualisierung & Tiefenanalyse von Absicht/Adressat/Argumentation (AFB II); 3. Kritische Beurteilung, Quellenwert & Multiperspektivität (AFB III).
-5. **Frage:** Welche sprachliche Form musst du bei der Inhaltswiedergabe einer Textquelle zwingend verwenden?
-   - **Antwort:** Eigene Worte und die indirekte Rede (Konjunktiv I, z. B. «der Autor behauptet, die Reform sei schädlich»), um Distanz zur Aussage der Quelle zu wahren.
-6. **Frage:** Was ist der häufigste Fehler bei der Analyse einer politischen Karikatur?
-   - **Antwort:** Bildelemente sofort zu deuten, ohne sie zuerst objektiv und systematisch beschrieben zu haben.
-7. **Frage:** Was bedeutet der Operator «vergleichen» in der Passerelle?
-   - **Antwort:** Gemeinsamkeiten **und** Unterschiede anhand klarer Vergleichskriterien systematisch herausarbeiten (keine isolierte Beschreibung zweier Blöcke).
-8. **Frage:** Worin unterscheiden sich ein historisches Sachurteil und ein Werturteil?
-   - **Antwort:** Ein Sachurteil bewertet historische Phänomene nach innerhistorischen Kriterien (Ursachen, Folgen, zeitgenössischer Vergleich); ein Werturteil bewertet sie anhand expliziter heutiger normativer Massstäbe (z. B. Menschenrechte).
+#flashcards
+
+**Worin liegt der Unterschied zwischen einer Primärquelle und einer Sekundärquelle?** :: Eine Primärquelle stammt unmittelbar aus der untersuchten Zeit bzw. von Zeitzeugen; eine Sekundärquelle (Darstellung) ist eine nachträgliche wissenschaftliche Auswertung und Interpretation von Primärquellen.
+**Wie unterscheiden sich *Überrest* und *Tradition*?** :: Ein Überrest entstand ohne Absicht, der Nachwelt Bericht zu erstatten (z. B. Gesetz, Lohnliste); eine Tradition wurde bewusst zur Unterrichtung, Beeinflussung oder Erinnerung verfasst (z. B. Rede, Memoiren, Plakat).
+**Warum ist eine stark parteiische Propagandarede dennoch eine wertvolle historische Quelle?** :: Nicht für objektive Fakten, wohl aber für die Untersuchung von Ideologien, Feindbildern, politischen Absichten und Manipulationsstrategien der jeweiligen Zeit.
+**Nenne die drei Schritte der Passerelle-Quellenanalyse.** :: 1. Formale Einordnung & Inhalt/Beschreibung (AFB I); 2. Historische Kontextualisierung & Tiefenanalyse von Absicht/Adressat/Argumentation (AFB II); 3. Kritische Beurteilung, Quellenwert & Multiperspektivität (AFB III).
+**Welche sprachliche Form musst du bei der Inhaltswiedergabe einer Textquelle zwingend verwenden?** :: Eigene Worte und die indirekte Rede (Konjunktiv I, z. B. «der Autor behauptet, die Reform sei schädlich»), um Distanz zur Aussage der Quelle zu wahren.
+**Was ist der häufigste Fehler bei der Analyse einer politischen Karikatur?** :: Bildelemente sofort zu deuten, ohne sie zuerst objektiv und systematisch beschrieben zu haben.
+**Was bedeutet der Operator «vergleichen» in der Passerelle?** :: Gemeinsamkeiten **und** Unterschiede anhand klarer Vergleichskriterien systematisch herausarbeiten (keine isolierte Beschreibung zweier Blöcke).
+**Worin unterscheiden sich ein historisches Sachurteil und ein Werturteil?** :: Ein Sachurteil bewertet historische Phänomene nach innerhistorischen Kriterien (Ursachen, Folgen, zeitgenössischer Vergleich); ein Werturteil bewertet sie anhand expliziter heutiger normativer Massstäbe (z. B. Menschenrechte).
 
 ---
 

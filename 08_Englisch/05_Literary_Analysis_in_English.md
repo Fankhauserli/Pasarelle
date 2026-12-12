@@ -218,20 +218,15 @@ Read this short fictional excerpt and answer Exercises 1–3:
 
 ## Active Recall (Selbsttest)
 
-1. **What is the difference between a third-person omniscient narrator and a third-person limited narrator?**
-   *Answer:* An **omniscient** narrator knows the thoughts/feelings of all characters and can comment broadly; a **limited** narrator restricts access strictly to the consciousness of a single focalizer.
-2. **What is *Free Indirect Discourse* (*Erlebte Rede*)?**
-   *Answer:* A technique blending third-person narration with a character's own internal thoughts, tone, and idiom without quotation marks or reporting verbs.
-3. **Define a *foil* character and give an example.**
-   *Answer:* A character whose contrasting traits highlight the qualities of the protagonist (e.g., Henry Clerval's warmth and humanity act as a foil to Victor Frankenstein's obsessive isolation).
-4. **What is the difference between a *motif* and a *theme*?**
-   *Answer:* A **theme** is an abstract central idea or question (e.g., the corrupting nature of power); a **motif** is a concrete recurring image, phrase, or element (e.g., blood or sleeplessness in *Macbeth*) that reinforces that theme.
-5. **What is *pathetic fallacy*?**
-   *Answer:* Attributing human emotions or moods to inanimate nature or weather to mirror a character's psychological state.
-6. **Which grammatical tense must be used when analysing a literary text?**
-   *Answer:* The **Literary Present** (*Shakespeare portrays..., Gatsby believes...*).
-7. **Name two defining features of Modernist literature (1901–1945).**
-   *Answer:* Psychological fragmentation/alienation (often post-WWI) and experimental narrative forms such as *stream of consciousness*, non-linear time, and epiphanies.
+#flashcards
+
+**What is the difference between a third-person omniscient narrator and a third-person limited narrator?** :: An **omniscient** narrator knows the thoughts/feelings of all characters and can comment broadly; a **limited** narrator restricts access strictly to the consciousness of a single focalizer.
+**What is *Free Indirect Discourse* (*Erlebte Rede*)?** :: A technique blending third-person narration with a character's own internal thoughts, tone, and idiom without quotation marks or reporting verbs.
+**Define a *foil* character and give an example.** :: A character whose contrasting traits highlight the qualities of the protagonist (e.g., Henry Clerval's warmth and humanity act as a foil to Victor Frankenstein's obsessive isolation).
+**What is the difference between a *motif* and a *theme*?** :: A **theme** is an abstract central idea or question (e.g., the corrupting nature of power); a **motif** is a concrete recurring image, phrase, or element (e.g., blood or sleeplessness in *Macbeth*) that reinforces that theme.
+**What is *pathetic fallacy*?** :: Attributing human emotions or moods to inanimate nature or weather to mirror a character's psychological state.
+**Which grammatical tense must be used when analysing a literary text?** :: The **Literary Present** (*Shakespeare portrays..., Gatsby believes...*).
+**Name two defining features of Modernist literature (1901–1945).** :: Psychological fragmentation/alienation (often post-WWI) and experimental narrative forms such as *stream of consciousness*, non-linear time, and epiphanies.
 
 ---
 

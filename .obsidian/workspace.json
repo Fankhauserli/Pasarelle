@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00_Dashboard/01_Pruefungsreglement_und_Strategie.md",
+                "file": "00_Dashboard/00_HOME_Passerelle_2027.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "01_Pruefungsreglement_und_Strategie"
+              "title": "00_HOME_Passerelle_2027"
             }
           }
         ]
@@ -99,7 +99,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "00_Dashboard/01_Pruefungsreglement_und_Strategie.md",
+                "file": "00_Dashboard/00_HOME_Passerelle_2027.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -118,7 +118,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "00_Dashboard/01_Pruefungsreglement_und_Strategie.md",
+                "file": "00_Dashboard/00_HOME_Passerelle_2027.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -161,7 +161,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "00_Dashboard/01_Pruefungsreglement_und_Strategie.md",
+                "file": "00_Dashboard/00_HOME_Passerelle_2027.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -202,14 +202,15 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "aa0bd3883bc6e5b6",
+  "active": "67d7ad6a12db32c7",
   "lastOpenFiles": [
     "00_Dashboard/00_HOME_Passerelle_2027.md",
     "00_Dashboard/01_Pruefungsreglement_und_Strategie.md",
+    "01_Mathematik/00_MOC_Mathematik.md",
+    "01_Mathematik/08_Folgen_Reihen_und_Wachstum.md",
     "98_Skizzen",
     "00_Dashboard/04_Vernetzung_Interdisziplinaer.md",
     "Welcome.md",
-    "01_Mathematik/08_Folgen_Reihen_und_Wachstum.md",
     "00_Dashboard/05_Lernmethoden_und_Obsidian_Guide.md",
     "05_Geschichte/09_Zeitgeschichte_Europa_und_Globalisierung.md",
     "05_Geschichte/08_Kalter_Krieg_und_Dekolonisation.md",
@@ -230,7 +231,6 @@
     "09_Probetests/05_Probetest_Englisch_Schriftlich_und_Muendlich.md",
     "02_Physik/08_Atom_Kernphysik_und_Radioaktivitaet.md",
     "02_Physik/07_Geometrische_und_Wellenoptik.md",
-    "02_Physik/06_Schwingungen_Wellen_und_Akustik.md",
     "04_Biologie",
     "06_Geografie",
     "05_Geschichte",

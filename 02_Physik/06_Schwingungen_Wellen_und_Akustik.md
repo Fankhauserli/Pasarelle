@@ -201,18 +201,14 @@ Bewegen sich Schallquelle ($v_Q$) oder Empfänger ($v_E$) relativ zum Medium (Lu
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Wo sind bei einer harmonischen Schwingung Geschwindigkeit und Beschleunigung jeweils maximal?
-   **Antwort:** Geschwindigkeit $\hat{v}$ ist im Nulldurchgang ($y=0$) maximal; Beschleunigung $\hat{a}$ ist an den Umkehrpunkten ($y = \pm\hat{y}$) maximal.
-2. **Frage:** Wovon hängt die Periodendauer eines Fadenpendels ab, und wovon nicht?
-   **Antwort:** Sie hängt von Fadenlänge $l$ und Ortsfaktor $g$ ab ($T = 2\pi\sqrt{l/g}$), aber *nicht* von der Masse $m$ und (bei kleinen Winkeln) nicht von der Amplitude.
-3. **Frage:** Was ist der Unterschied zwischen Transversal- und Longitudinalwellen? Nenne je ein Beispiel.
-   **Antwort:** Transversal: Schwingung $\perp$ Ausbreitung (Licht, Seilwelle). Longitudinal: Schwingung $\parallel$ Ausbreitung (Schall in Luft).
-4. **Frage:** Wie gross ist der Abstand zweier benachbarter Schwingungsknoten einer stehenden Welle?
-   **Antwort:** Genau $\lambda / 2$.
-5. **Frage:** Um wie viele Dezibel steigt der Schallpegel bei Verdopplung bzw. Verzehnfachung der Schallintensität?
-   **Antwort:** Verdopplung: $+3\text{ dB}$; Verzehnfachung: $+10\text{ dB}$.
-6. **Frage:** Was passiert beim Doppler-Effekt, wenn eine Schallquelle sich nähert?
-   **Antwort:** Die Wellenberge werden in Bewegungsrichtung gestaucht ($\lambda$ wird kürzer), daher nimmt der Empfänger eine *höhere* Frequenz wahr.
+#flashcards
+
+**Wo sind bei einer harmonischen Schwingung Geschwindigkeit und Beschleunigung jeweils maximal?** :: Geschwindigkeit $\hat{v}$ ist im Nulldurchgang ($y=0$) maximal; Beschleunigung $\hat{a}$ ist an den Umkehrpunkten ($y = \pm\hat{y}$) maximal.
+**Wovon hängt die Periodendauer eines Fadenpendels ab, und wovon nicht?** :: Sie hängt von Fadenlänge $l$ und Ortsfaktor $g$ ab ($T = 2\pi\sqrt{l/g}$), aber *nicht* von der Masse $m$ und (bei kleinen Winkeln) nicht von der Amplitude.
+**Was ist der Unterschied zwischen Transversal- und Longitudinalwellen? Nenne je ein Beispiel.** :: Transversal: Schwingung $\perp$ Ausbreitung (Licht, Seilwelle). Longitudinal: Schwingung $\parallel$ Ausbreitung (Schall in Luft).
+**Wie gross ist der Abstand zweier benachbarter Schwingungsknoten einer stehenden Welle?** :: Genau $\lambda / 2$.
+**Um wie viele Dezibel steigt der Schallpegel bei Verdopplung bzw. Verzehnfachung der Schallintensität?** :: Verdopplung: $+3\text{ dB}$; Verzehnfachung: $+10\text{ dB}$.
+**Was passiert beim Doppler-Effekt, wenn eine Schallquelle sich nähert?** :: Die Wellenberge werden in Bewegungsrichtung gestaucht ($\lambda$ wird kürzer), daher nimmt der Empfänger eine *höhere* Frequenz wahr.
 
 ---
 

@@ -190,20 +190,15 @@ flowchart TD
 
 ## 🧠 Active Recall (Selbsttest)
 
-1. **Frage:** Warum wirken Antibiotika nicht gegen Viren?
-   - *Antwort:* Viren sind keine Zellen – sie besitzen keine Zellwand (Murein), keine 70S-Ribosomen und keinen eigenen Stoffwechsel, wo Antibiotika angreifen könnten.
-2. **Frage:** Worin unterscheiden sich MHC-I- und MHC-II-Moleküle?
-   - *Antwort:* **MHC-I** sitzen auf *allen kernhaltigen Körperzellen* (präsentieren intrazelluläre Antigene für T-Killerzellen). **MHC-II** sitzen nur auf *antigenpräsentierenden Zellen* wie Makrophagen/B-Zellen (präsentieren gefressene Antigene für T-Helferzellen).
-3. **Frage:** Welche Zellen produzieren Antikörper?
-   - *Antwort:* **Plasmazellen** (ausdifferenzierte B-Lymphozyten).
-4. **Frage:** Was ist der Unterschied zwischen humoraler und zellulärer Immunabwehr?
-   - *Antwort:* **Humoral:** B-Zellen/Plasmazellen bilden Antikörper gegen freie Erreger in Körperflüssigkeiten. **Zellulär:** Zytotoxische T-Killerzellen zerstören befallene Körperzellen.
-5. **Frage:** Nenne zwei Unterschiede zwischen aktiver und passiver Immunisierung.
-   - *Antwort:* Aktiv: Gabe von Antigenen → langsamer Schutz, aber **langfristig** (Gedächtniszellen). Passiv: Gabe fertiger Antikörper → **sofortiger** Schutz, aber nur kurzfristig (keine Gedächtniszellen).
-6. **Frage:** Welche Immunzellen zerstört das HI-Virus gezielt, und warum bricht dadurch die gesamte Abwehr zusammen?
-   - *Antwort:* **T-Helferzellen (CD4+)**. Ohne ihre aktivierenden Zytokine funktionieren weder B-Zellen (Antikörper) noch T-Killerzellen.
-7. **Frage:** Was ist eine Autoimmunerkrankung? Nenne ein Beispiel.
-   - *Antwort:* Das Immunsystem greift fälschlicherweise körpereigene Zellen/Gewebe an (Verlust der Selbsttoleranz), z. B. **Diabetes Typ 1** oder **Multiple Sklerose**.
+#flashcards
+
+**Warum wirken Antibiotika nicht gegen Viren?** :: Viren sind keine Zellen – sie besitzen keine Zellwand (Murein), keine 70S-Ribosomen und keinen eigenen Stoffwechsel, wo Antibiotika angreifen könnten.
+**Worin unterscheiden sich MHC-I- und MHC-II-Moleküle?** :: **MHC-I** sitzen auf *allen kernhaltigen Körperzellen* (präsentieren intrazelluläre Antigene für T-Killerzellen). **MHC-II** sitzen nur auf *antigenpräsentierenden Zellen* wie Makrophagen/B-Zellen (präsentieren gefressene Antigene für T-Helferzellen).
+**Welche Zellen produzieren Antikörper?** :: **Plasmazellen** (ausdifferenzierte B-Lymphozyten).
+**Was ist der Unterschied zwischen humoraler und zellulärer Immunabwehr?** :: **Humoral:** B-Zellen/Plasmazellen bilden Antikörper gegen freie Erreger in Körperflüssigkeiten. **Zellulär:** Zytotoxische T-Killerzellen zerstören befallene Körperzellen.
+**Nenne zwei Unterschiede zwischen aktiver und passiver Immunisierung.** :: Aktiv: Gabe von Antigenen → langsamer Schutz, aber **langfristig** (Gedächtniszellen). Passiv: Gabe fertiger Antikörper → **sofortiger** Schutz, aber nur kurzfristig (keine Gedächtniszellen).
+**Welche Immunzellen zerstört das HI-Virus gezielt, und warum bricht dadurch die gesamte Abwehr zusammen?** :: **T-Helferzellen (CD4+)**. Ohne ihre aktivierenden Zytokine funktionieren weder B-Zellen (Antikörper) noch T-Killerzellen.
+**Was ist eine Autoimmunerkrankung? Nenne ein Beispiel.** :: Das Immunsystem greift fälschlicherweise körpereigene Zellen/Gewebe an (Verlust der Selbsttoleranz), z. B. **Diabetes Typ 1** oder **Multiple Sklerose**.
 
 ---
 

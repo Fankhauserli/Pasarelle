@@ -217,18 +217,14 @@ Standardstrategien für Gleichungen im Intervall $[0; 2\pi[$:
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Warum darf man bei $\sin(2x) = \cos(x)$ nicht einfach beide Seiten durch $\cos(x)$ teilen?
-   - *Antwort:* Weil $\cos(x) = 0$ sein kann; durch Division würde man alle Lösungen mit $\cos(x) = 0$ ($x = \frac{\pi}{2}, \frac{3\pi}{2}$) verlieren. Korrekt ist Ausklammern!
-2. **Frage:** Wie rechnet man $\frac{5\pi}{6}$ ins Gradmass um?
-   - *Antwort:* $\frac{5\pi}{6} \cdot \frac{180^\circ}{\pi} = 5 \cdot 30^\circ = 150^\circ$.
-3. **Frage:** Wann verwendet man im allgemeinen Dreieck den Kosinussatz statt des Sinussatzes?
-   - *Antwort:* Wenn alle drei Seiten (SSS) oder zwei Seiten und der eingeschlossene Winkel (SWS) gegeben sind (kein gegenüberliegendes Paar bekannt).
-4. **Frage:** Was besagt der Satz des Thales?
-   - *Antwort:* Liegt der Punkt $C$ eines Dreiecks $ABC$ auf dem Halbkreis über dem Durchmesser $AB$, so ist der Winkel bei $C$ ein rechter Winkel ($90^\circ$).
-5. **Frage:** Wie ändern sich Oberfläche und Volumen einer Kugel, wenn man ihren Radius verdreifacht?
-   - *Antwort:* Die Oberfläche verneunfacht sich ($k^2 = 3^2 = 9$), das Volumen versiebenundzwanzigfacht sich ($k^3 = 3^3 = 27$).
-6. **Frage:** Wie lautet $\sin(2\alpha)$ gemäss Doppelwinkelformel?
-   - *Antwort:* $\sin(2\alpha) = 2\sin(\alpha)\cos(\alpha)$.
+#flashcards
+
+**Warum darf man bei $\sin(2x) = \cos(x)$ nicht einfach beide Seiten durch $\cos(x)$ teilen?** :: Weil $\cos(x) = 0$ sein kann; durch Division würde man alle Lösungen mit $\cos(x) = 0$ ($x = \frac{\pi}{2}, \frac{3\pi}{2}$) verlieren. Korrekt ist Ausklammern!
+**Wie rechnet man $\frac{5\pi}{6}$ ins Gradmass um?** :: $\frac{5\pi}{6} \cdot \frac{180^\circ}{\pi} = 5 \cdot 30^\circ = 150^\circ$.
+**Wann verwendet man im allgemeinen Dreieck den Kosinussatz statt des Sinussatzes?** :: Wenn alle drei Seiten (SSS) oder zwei Seiten und der eingeschlossene Winkel (SWS) gegeben sind (kein gegenüberliegendes Paar bekannt).
+**Was besagt der Satz des Thales?** :: Liegt der Punkt $C$ eines Dreiecks $ABC$ auf dem Halbkreis über dem Durchmesser $AB$, so ist der Winkel bei $C$ ein rechter Winkel ($90^\circ$).
+**Wie ändern sich Oberfläche und Volumen einer Kugel, wenn man ihren Radius verdreifacht?** :: Die Oberfläche verneunfacht sich ($k^2 = 3^2 = 9$), das Volumen versiebenundzwanzigfacht sich ($k^3 = 3^3 = 27$).
+**Wie lautet $\sin(2\alpha)$ gemäss Doppelwinkelformel?** :: $\sin(2\alpha) = 2\sin(\alpha)\cos(\alpha)$.
 
 ---
 

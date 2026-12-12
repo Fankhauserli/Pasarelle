@@ -218,20 +218,15 @@ Da Dramen aus Dialogen bestehen, musst du analysieren können, *wie* Figuren mit
 
 ## Active Recall (Selbsttest)
 
-1. **Worin liegt der fundamentale Unterschied zwischen Haupttext und Nebentext im Drama?**
-   *Antwort:* Haupttext = die gesprochenen Dialoge/Monologe der Figuren; Nebentext = Titel, Personenverzeichnis, Akt-/Szenenangaben und Regieanweisungen.
-2. **Was sind die «drei Einheiten» des geschlossenen Dramas?**
-   *Antwort:* Einheit der Handlung, Einheit der Zeit (max. 24 h) und Einheit des Ortes.
-3. **Welche Funktion hat das «retardierende Moment» im 4. Akt?**
-   *Antwort:* Es verzögert kurz vor der Katastrophe scheinbar den Untergang des Helden, weckt noch einmal Hoffnung und steigert dadurch die tragische Fallhöhe.
-4. **Was unterscheidet ein analytisches Drama von einem Zieldrama?**
-   *Antwort:* Im analytischen Drama liegt das entscheidende Ereignis *vor* Beginn des Stücks und wird während der Handlung schrittweise aufgedeckt; im Zieldrama entwickelt sich der Konflikt während der Bühnenhandlung auf die Zukunft hin.
-5. **Was versteht man unter «Katharsis» bei Aristoteles — und warum lehnt Brecht sie ab?**
-   *Antwort:* Katharsis ist die seelische Reinigung durch Mitleid und Furcht (Einfühlung). Brecht lehnt sie ab, weil emotionale Betäubung das Publikum passiv macht statt es zum kritischen Denken und politischen Handeln anzuregen.
-6. **Nenne drei konkrete Mittel des Verfremdungseffekts (V-Effekt) im Epischen Theater.**
-   *Antwort:* Z. B. Spruchbänder/Projektionen (die den Ausgang vorwegnehmen), Songs/Lieder, direkte Publikumsansprache, sichtbares Heraustreten aus der Rolle, Historisierung.
-7. **Warum bevorzugt Friedrich Dürrenmatt für die moderne Welt die Tragikomödie statt der klassischen Tragödie?**
-   *Antwort:* Weil in der anonymen, hochkomplexen modernen Welt keine einzelnen tragischen Helden mehr schuldig werden, sondern ganze Systeme und Mitläufer; nur die groteske Komödie entlarvt diese Absurdität.
+#flashcards
+
+**Worin liegt der fundamentale Unterschied zwischen Haupttext und Nebentext im Drama?** :: Haupttext = die gesprochenen Dialoge/Monologe der Figuren; Nebentext = Titel, Personenverzeichnis, Akt-/Szenenangaben und Regieanweisungen.
+**Was sind die «drei Einheiten» des geschlossenen Dramas?** :: Einheit der Handlung, Einheit der Zeit (max. 24 h) und Einheit des Ortes.
+**Welche Funktion hat das «retardierende Moment» im 4. Akt?** :: Es verzögert kurz vor der Katastrophe scheinbar den Untergang des Helden, weckt noch einmal Hoffnung und steigert dadurch die tragische Fallhöhe.
+**Was unterscheidet ein analytisches Drama von einem Zieldrama?** :: Im analytischen Drama liegt das entscheidende Ereignis *vor* Beginn des Stücks und wird während der Handlung schrittweise aufgedeckt; im Zieldrama entwickelt sich der Konflikt während der Bühnenhandlung auf die Zukunft hin.
+**Was versteht man unter «Katharsis» bei Aristoteles — und warum lehnt Brecht sie ab?** :: Katharsis ist die seelische Reinigung durch Mitleid und Furcht (Einfühlung). Brecht lehnt sie ab, weil emotionale Betäubung das Publikum passiv macht statt es zum kritischen Denken und politischen Handeln anzuregen.
+**Nenne drei konkrete Mittel des Verfremdungseffekts (V-Effekt) im Epischen Theater.** :: Z. B. Spruchbänder/Projektionen (die den Ausgang vorwegnehmen), Songs/Lieder, direkte Publikumsansprache, sichtbares Heraustreten aus der Rolle, Historisierung.
+**Warum bevorzugt Friedrich Dürrenmatt für die moderne Welt die Tragikomödie statt der klassischen Tragödie?** :: Weil in der anonymen, hochkomplexen modernen Welt keine einzelnen tragischen Helden mehr schuldig werden, sondern ganze Systeme und Mitläufer; nur die groteske Komödie entlarvt diese Absurdität.
 
 ---
 

@@ -213,18 +213,14 @@ Bei der **Elektrolyse** wird durch Anlegen einer äusseren Gleichspannung ($U > 
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Woran erkennt man sofort, ob ein Stoff als Oxidationsmittel gewirkt hat?
-   *Antwort:* Er hat Elektronen aufgenommen, seine Oxidationszahl ist gesunken (er wurde selbst reduziert).
-2. **Frage:** Welche Aufgabe hat die Salzbrücke (oder das Diaphragma) im Daniell-Element?
-   *Antwort:* Sie schliesst den inneren Stromkreis durch Ionenwanderung (Ladungsausgleich in beiden Halbzellen), verhindert aber gleichzeitig die direkte Vermischung der beiden Lösungen.
-3. **Frage:** Wie funktioniert eine Zink-Opferanode an einem Schiffsrumpf aus Stahl?
-   *Antwort:* Zink ist unedler als Eisen ($E^0(\text{Zn}) = -0{,}76\,\text{V} < E^0(\text{Fe}) = -0{,}44\,\text{V}$). Bei elektrisch leitender Verbindung im Salzwasser wird bevorzugt das Zink oxidiert (Anode), während der Eisenrumpf zur Kathode wird und vor Oxidation geschützt bleibt.
-4. **Frage:** Warum darf man Standardpotentiale $E^0$ beim Ausgleichen von Redoxgleichungen nicht mit den stöchiometrischen Koeffizienten multiplizieren?
-   *Antwort:* Weil das elektrische Potential (Spannung in Volt = Energie pro Ladung) eine intensive Grösse ist, die unabhängig von der Stoffmenge ist.
-5. **Frage:** Welcher Unterschied besteht zwischen der Anode im galvanischen Element und der Anode bei einer Elektrolyse?
-   *Antwort:* An der Anode findet **immer** die Oxidation statt. Im galvanischen Element ist sie der Minuspol, bei der Elektrolyse der Pluspol.
-6. **Frage:** Was passiert mit der Spannung einer Konzentrationskette, wenn sich die beiden Ionenkonzentrationen angleichen?
-   *Antwort:* Die Spannung sinkt und erreicht exakt $0\,\text{V}$, sobald beide Konzentrationen gleich gross sind (chemisches Gleichgewicht, $\lg(1) = 0$).
+#flashcards
+
+**Woran erkennt man sofort, ob ein Stoff als Oxidationsmittel gewirkt hat?** :: Er hat Elektronen aufgenommen, seine Oxidationszahl ist gesunken (er wurde selbst reduziert).
+**Welche Aufgabe hat die Salzbrücke (oder das Diaphragma) im Daniell-Element?** :: Sie schliesst den inneren Stromkreis durch Ionenwanderung (Ladungsausgleich in beiden Halbzellen), verhindert aber gleichzeitig die direkte Vermischung der beiden Lösungen.
+**Wie funktioniert eine Zink-Opferanode an einem Schiffsrumpf aus Stahl?** :: Zink ist unedler als Eisen ($E^0(\text{Zn}) = -0{,}76\,\text{V} < E^0(\text{Fe}) = -0{,}44\,\text{V}$). Bei elektrisch leitender Verbindung im Salzwasser wird bevorzugt das Zink oxidiert (Anode), während der Eisenrumpf zur Kathode wird und vor Oxidation geschützt bleibt.
+**Warum darf man Standardpotentiale $E^0$ beim Ausgleichen von Redoxgleichungen nicht mit den stöchiometrischen Koeffizienten multiplizieren?** :: Weil das elektrische Potential (Spannung in Volt = Energie pro Ladung) eine intensive Grösse ist, die unabhängig von der Stoffmenge ist.
+**Welcher Unterschied besteht zwischen der Anode im galvanischen Element und der Anode bei einer Elektrolyse?** :: An der Anode findet **immer** die Oxidation statt. Im galvanischen Element ist sie der Minuspol, bei der Elektrolyse der Pluspol.
+**Was passiert mit der Spannung einer Konzentrationskette, wenn sich die beiden Ionenkonzentrationen angleichen?** :: Die Spannung sinkt und erreicht exakt $0\,\text{V}$, sobald beide Konzentrationen gleich gross sind (chemisches Gleichgewicht, $\lg(1) = 0$).
 
 ---
 

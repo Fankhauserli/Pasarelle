@@ -223,20 +223,15 @@ flowchart LR
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Warum widerlegt der photoelektrische Effekt die klassische Wellentheorie des Lichts?
-   **Antwort:** Klassisch müsste intensives rotes Licht irgendwann genug Energie akkumulieren, um Elektronen zu lösen. Experimentell bestimmt jedoch allein die *Frequenz* ($f > f_G$), ob Elektronen gelöst werden, und die Auslösung erfolgt verzögerungsfrei – was nur durch Photonen ($E = hf$) erklärbar ist.
-2. **Frage:** Wie berechnet sich die de-Broglie-Wellenlänge eines Teilchens?
-   **Antwort:** $\lambda = \frac{h}{p} = \frac{h}{mv}$.
-3. **Frage:** Wie entstehen das kontinuierliche Spektrum und die scharfen Linien einer Röntgenröhre?
-   **Antwort:** Kontinuum = Bremsstrahlung (Abbremsung von Elektronen an Atomkernen); scharfe Linien = charakteristische Strahlung (Elektronenübergänge zwischen inneren Schalen der Anodenatome).
-4. **Frage:** Was ist der Massendefekt eines Atomkerns?
-   **Antwort:** Die Differenz zwischen der Summe der Massen der freien Nukleonen und der tatsächlichen (kleineren) Masse des gebundenen Kerns. Sie entspricht über $E = \Delta m c^2$ der Bindungsenergie.
-5. **Frage:** Warum setzen sowohl Kernspaltung schwerer Kerne als auch Kernfusion leichter Kerne Energie frei?
-   **Antwort:** Weil die Bindungsenergie pro Nukleon bei mittelgrossen Kernen (um Eisen $^{56}\text{Fe}$) maximal ist. Beide Prozesse bewegen sich in Richtung höherer Bindungsenergie pro Nukleon.
-6. **Frage:** Wie hängen Zerfallskonstante $\lambda$ und Halbwertszeit $T_{1/2}$ zusammen?
-   **Antwort:** $\lambda = \frac{\ln 2}{T_{1/2}}$.
-7. **Frage:** Warum ist $\alpha$-Strahlung ausserhalb des Körpers leicht abschirmbar, im Körperinneren (Inkorporation) aber extrem gefährlich?
-   **Antwort:** Weil $\alpha$-Teilchen sehr schwer und doppelt geladen sind, geben sie ihre gesamte Energie auf kürzester Distanz ab (sehr hohes Ionisationsvermögen, $w_R = 20$). Aussen stoppt sie die oberste Hautschicht; innen zerstören sie direkt lebendes Zellgewebe/DNA.
+#flashcards
+
+**Warum widerlegt der photoelektrische Effekt die klassische Wellentheorie des Lichts?** :: Klassisch müsste intensives rotes Licht irgendwann genug Energie akkumulieren, um Elektronen zu lösen. Experimentell bestimmt jedoch allein die *Frequenz* ($f > f_G$), ob Elektronen gelöst werden, und die Auslösung erfolgt verzögerungsfrei – was nur durch Photonen ($E = hf$) erklärbar ist.
+**Wie berechnet sich die de-Broglie-Wellenlänge eines Teilchens?** :: $\lambda = \frac{h}{p} = \frac{h}{mv}$.
+**Wie entstehen das kontinuierliche Spektrum und die scharfen Linien einer Röntgenröhre?** :: Kontinuum = Bremsstrahlung (Abbremsung von Elektronen an Atomkernen); scharfe Linien = charakteristische Strahlung (Elektronenübergänge zwischen inneren Schalen der Anodenatome).
+**Was ist der Massendefekt eines Atomkerns?** :: Die Differenz zwischen der Summe der Massen der freien Nukleonen und der tatsächlichen (kleineren) Masse des gebundenen Kerns. Sie entspricht über $E = \Delta m c^2$ der Bindungsenergie.
+**Warum setzen sowohl Kernspaltung schwerer Kerne als auch Kernfusion leichter Kerne Energie frei?** :: Weil die Bindungsenergie pro Nukleon bei mittelgrossen Kernen (um Eisen $^{56}\text{Fe}$) maximal ist. Beide Prozesse bewegen sich in Richtung höherer Bindungsenergie pro Nukleon.
+**Wie hängen Zerfallskonstante $\lambda$ und Halbwertszeit $T_{1/2}$ zusammen?** :: $\lambda = \frac{\ln 2}{T_{1/2}}$.
+**Warum ist $\alpha$-Strahlung ausserhalb des Körpers leicht abschirmbar, im Körperinneren (Inkorporation) aber extrem gefährlich?** :: Weil $\alpha$-Teilchen sehr schwer und doppelt geladen sind, geben sie ihre gesamte Energie auf kürzester Distanz ab (sehr hohes Ionisationsvermögen, $w_R = 20$). Aussen stoppt sie die oberste Hautschicht; innen zerstören sie direkt lebendes Zellgewebe/DNA.
 
 ---
 

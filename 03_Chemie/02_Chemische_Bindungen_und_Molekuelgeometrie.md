@@ -209,20 +209,15 @@ Beim Gefrieren ($0\,^\circ\text{C}$) bilden diese gerichteten H-Brücken ein sta
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Warum leitet festes Kochsalz keinen elektrischen Strom, geschmolzenes oder in Wasser gelöstes Kochsalz aber sehr gut?
-   *Antwort:* Im festen Ionengitter sind die Ionen ortsfest fixiert; erst in der Schmelze oder Lösung sind die geladenen Ionen frei beweglich und können Ladung transportieren.
-2. **Frage:** Warum sind Metalle verformbar, Salzkristalle aber spröde?
-   *Antwort:* Im Metall gleiten die Atomrümpfe im flexiblen Elektronengas aneinander vorbei; im Salz führt eine Verschiebung der Ionenschichten dazu, dass gleichnamige Ladungen direkt nebeneinander liegen und sich abstossen (Kristall zerbricht).
-3. **Frage:** Welche zwei Bedingungen müssen erfüllt sein, damit ein Molekül ein permanenter Dipol ist?
-   *Antwort:* 1) Es muss polare Bindungen besitzen ($\Delta\text{EN} \ge 0{,}4$) UND 2) seine 3D-Geometrie muss asymmetrisch sein, sodass die Ladungsschwerpunkte nicht zusammenfallen.
-4. **Frage:** Warum ist der Bindungswinkel in $\text{H}_2\text{O}$ ($104{,}5^\circ$) kleiner als im idealen Tetraeder ($109{,}5^\circ$)?
-   *Antwort:* Die zwei freien Elektronenpaare am Sauerstoff beanspruchen mehr Raum als die zwei bindenden Paare und drücken die $\text{O}-\text{H}$-Bindungen enger zusammen.
-5. **Frage:** Wann treten Wasserstoffbrückenbindungen auf?
-   *Antwort:* Wenn ein H-Atom kovalent an ein stark elektronegatives, kleines Atom ($\text{F}$, $\text{O}$ oder $\text{N}$) gebunden ist und mit einem freien Elektronenpaar eines anderen $\text{F}$-, $\text{O}$- oder $\text{N}$-Atoms wechselwirkt.
-6. **Frage:** Wie hängen Van-der-Waals-Kräfte von der Molekülstruktur ab?
-   *Antwort:* Sie nehmen mit steigender Elektronenzahl (Masse) und grösserer Moleküloberfläche (weniger Verzweigung) zu.
-7. **Frage:** Warum schwimmt Eis auf flüssigem Wasser?
-   *Antwort:* Im Eiskristall bilden die gerichteten Wasserstoffbrücken ein weitmaschiges hexagonales Gitter mit Hohlräumen, wodurch das Volumen grösser und die Dichte geringer ist als in flüssigem Wasser.
+#flashcards
+
+**Warum leitet festes Kochsalz keinen elektrischen Strom, geschmolzenes oder in Wasser gelöstes Kochsalz aber sehr gut?** :: Im festen Ionengitter sind die Ionen ortsfest fixiert; erst in der Schmelze oder Lösung sind die geladenen Ionen frei beweglich und können Ladung transportieren.
+**Warum sind Metalle verformbar, Salzkristalle aber spröde?** :: Im Metall gleiten die Atomrümpfe im flexiblen Elektronengas aneinander vorbei; im Salz führt eine Verschiebung der Ionenschichten dazu, dass gleichnamige Ladungen direkt nebeneinander liegen und sich abstossen (Kristall zerbricht).
+**Welche zwei Bedingungen müssen erfüllt sein, damit ein Molekül ein permanenter Dipol ist?** :: 1) Es muss polare Bindungen besitzen ($\Delta\text{EN} \ge 0{,}4$) UND 2) seine 3D-Geometrie muss asymmetrisch sein, sodass die Ladungsschwerpunkte nicht zusammenfallen.
+**Warum ist der Bindungswinkel in $\text{H}_2\text{O}$ ($104{,}5^\circ$) kleiner als im idealen Tetraeder ($109{,}5^\circ$)?** :: Die zwei freien Elektronenpaare am Sauerstoff beanspruchen mehr Raum als die zwei bindenden Paare und drücken die $\text{O}-\text{H}$-Bindungen enger zusammen.
+**Wann treten Wasserstoffbrückenbindungen auf?** :: Wenn ein H-Atom kovalent an ein stark elektronegatives, kleines Atom ($\text{F}$, $\text{O}$ oder $\text{N}$) gebunden ist und mit einem freien Elektronenpaar eines anderen $\text{F}$-, $\text{O}$- oder $\text{N}$-Atoms wechselwirkt.
+**Wie hängen Van-der-Waals-Kräfte von der Molekülstruktur ab?** :: Sie nehmen mit steigender Elektronenzahl (Masse) und grösserer Moleküloberfläche (weniger Verzweigung) zu.
+**Warum schwimmt Eis auf flüssigem Wasser?** :: Im Eiskristall bilden die gerichteten Wasserstoffbrücken ein weitmaschiges hexagonales Gitter mit Hohlräumen, wodurch das Volumen grösser und die Dichte geringer ist als in flüssigem Wasser.
 
 ---
 

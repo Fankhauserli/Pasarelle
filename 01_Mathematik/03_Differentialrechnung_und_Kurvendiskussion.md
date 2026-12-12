@@ -290,20 +290,15 @@ Gesucht ist ein Polynom $n$-ten Grades (hat $n+1$ unbekannte Koeffizienten, z. B
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Was ist der Unterschied zwischen Differenzenquotient und Differentialquotient?
-   - *Antwort:* Der Differenzenquotient $\frac{f(x_0+h)-f(x_0)}{h}$ ist die mittlere Änderungsrate (Sekantensteigung) über das Intervall $[x_0; x_0+h]$. Der Differentialquotient ist dessen Grenzwert für $h \to 0$ und gibt die momentane Änderungsrate (Tangentensteigung) $f'(x_0)$ an.
-2. **Frage:** Warum reicht $f'(x_0) = 0$ nicht aus, um ein lokales Extremum zu beweisen?
-   - *Antwort:* Es könnte auch ein Sattelpunkt vorliegen (wie bei $f(x) = x^3$ an $x_0 = 0$). Man braucht zusätzlich eine hinreichende Bedingung ($f''(x_0) \neq 0$ oder Vorzeichenwechsel von $f'$).
-3. **Frage:** Wie hängen die Steigungen von Tangente und Normale zusammen?
-   - *Antwort:* $m_t \cdot m_n = -1$, also $m_n = -\frac{1}{f'(x_0)}$.
-4. **Frage:** Welche Bedingung muss erfüllt sein, damit man die Regel von l'Hôpital anwenden darf?
-   - *Antwort:* Der Grenzwert muss ein unbestimmter Ausdruck vom Typ $\frac{0}{0}$ oder $\frac{\infty}{\infty}$ sein (sonst liefert l'Hôpital falsche Resultate!).
-5. **Frage:** Was gilt für die Krümmung einer Funktion, wenn $f''(x) > 0$ ist?
-   - *Antwort:* Die Funktion ist linksgekrümmt (konvex), d. h. die Steigung $f'(x)$ nimmt zu.
-6. **Frage:** Wie lautet die Ableitung von $a^x$ ($a > 0$)?
-   - *Antwort:* $(a^x)' = a^x \cdot \ln(a)$.
-7. **Frage:** Was ist ein Sattelpunkt (Terrassenpunkt)?
-   - *Antwort:* Ein Wendepunkt mit waagrechter Tangente, also $f'(x_0) = 0$, $f''(x_0) = 0$ und $f'''(x_0) \neq 0$.
+#flashcards
+
+**Was ist der Unterschied zwischen Differenzenquotient und Differentialquotient?** :: Der Differenzenquotient $\frac{f(x_0+h)-f(x_0)}{h}$ ist die mittlere Änderungsrate (Sekantensteigung) über das Intervall $[x_0; x_0+h]$. Der Differentialquotient ist dessen Grenzwert für $h \to 0$ und gibt die momentane Änderungsrate (Tangentensteigung) $f'(x_0)$ an.
+**Warum reicht $f'(x_0) = 0$ nicht aus, um ein lokales Extremum zu beweisen?** :: Es könnte auch ein Sattelpunkt vorliegen (wie bei $f(x) = x^3$ an $x_0 = 0$). Man braucht zusätzlich eine hinreichende Bedingung ($f''(x_0) \neq 0$ oder Vorzeichenwechsel von $f'$).
+**Wie hängen die Steigungen von Tangente und Normale zusammen?** :: $m_t \cdot m_n = -1$, also $m_n = -\frac{1}{f'(x_0)}$.
+**Welche Bedingung muss erfüllt sein, damit man die Regel von l'Hôpital anwenden darf?** :: Der Grenzwert muss ein unbestimmter Ausdruck vom Typ $\frac{0}{0}$ oder $\frac{\infty}{\infty}$ sein (sonst liefert l'Hôpital falsche Resultate!).
+**Was gilt für die Krümmung einer Funktion, wenn $f''(x) > 0$ ist?** :: Die Funktion ist linksgekrümmt (konvex), d. h. die Steigung $f'(x)$ nimmt zu.
+**Wie lautet die Ableitung von $a^x$ ($a > 0$)?** :: $(a^x)' = a^x \cdot \ln(a)$.
+**Was ist ein Sattelpunkt (Terrassenpunkt)?** :: Ein Wendepunkt mit waagrechter Tangente, also $f'(x_0) = 0$, $f''(x_0) = 0$ und $f'''(x_0) \neq 0$.
 
 ---
 

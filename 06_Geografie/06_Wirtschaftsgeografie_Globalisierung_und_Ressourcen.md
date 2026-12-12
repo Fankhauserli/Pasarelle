@@ -184,22 +184,16 @@ flowchart LR
 
 ## 🧠 Active Recall (Selbsttest)
 
-1. **Wie verteilen sich die Erwerbstätigen in der Schweiz grob auf die drei Wirtschaftssektoren?**
-   > Ca. 2 % im 1. Sektor (Landwirtschaft), ca. 20 % im 2. Sektor (Industrie/Bau), ca. 78 % im 3. Sektor (Dienstleistungen).
-2. **Nenne je zwei harte und zwei weiche Standortfaktoren.**
-   > Hart: Lohnkosten, Steuern, Verkehrsanbindung, Grundstückspreise. Weich: Wohn-/Freizeitwert, Image, Bildungsqualität, Innovationsklima.
-3. **Welche zentrale Rolle spielt der Standard-Container in der Globalisierung?**
-   > Er standardisiert den intermodalen Umschlag (Schiff–Bahn–LKW), senkt Ladezeiten und Transportkosten drastisch und ermöglicht erst globale Just-in-time-Wertschöpfungsketten.
-4. **Was ist der Unterschied zwischen Offshoring und Reshoring?**
-   > Offshoring = Verlagerung von Produktion ins Ausland (oft Niedriglohnländer); Reshoring = Rückverlagerung von Produktion ins eigene Heimatland (z. B. wegen Lieferkettenrisiken oder Automatisierung).
-5. **Was versteht man unter Land Grabbing?**
-   > Grossflächiger Erwerb oder Pacht von fruchtbarem Ackerland im Globalen Süden durch ausländische Staaten oder Konzerne, oft auf Kosten lokaler Kleinbauern.
-6. **Warum ist die Abhängigkeit von China bei Seltenen Erden strategisch so brisant?**
-   > China kontrolliert rund 60 % des Abbaus und über 85 % der Weiterverarbeitung von Seltenen Erden, die für Windräder, E-Motoren, Chips und Rüstung unverzichtbar sind.
-7. **Was besagt der Begriff «Ressourcenfluch»?**
-   > Viele rohstoffreiche Länder bleiben trotz enormer Bodenschätze arm und instabil (wegen Korruption, Konflikten, fehlender Diversifizierung und Preisabhängigkeit).
-8. **Worin unterscheidet sich der Schweizer Strommix vom Schweizer Gesamtenergiemix?**
-   > Der Strommix ist fast $\text{CO}_2$-frei (~60 % Wasser, ~30 % Kernkraft, ~10 % Solar/übrige); der Gesamtenergiemix ist wegen Verkehr (Erdöl) und Heizungen (Öl/Gas) noch zu über 60 % fossil.
+#flashcards
+
+**Wie verteilen sich die Erwerbstätigen in der Schweiz grob auf die drei Wirtschaftssektoren?** :: Ca. 2 % im 1. Sektor (Landwirtschaft), ca. 20 % im 2. Sektor (Industrie/Bau), ca. 78 % im 3. Sektor (Dienstleistungen).
+**Nenne je zwei harte und zwei weiche Standortfaktoren.** :: Hart: Lohnkosten, Steuern, Verkehrsanbindung, Grundstückspreise. Weich: Wohn-/Freizeitwert, Image, Bildungsqualität, Innovationsklima.
+**Welche zentrale Rolle spielt der Standard-Container in der Globalisierung?** :: Er standardisiert den intermodalen Umschlag (Schiff–Bahn–LKW), senkt Ladezeiten und Transportkosten drastisch und ermöglicht erst globale Just-in-time-Wertschöpfungsketten.
+**Was ist der Unterschied zwischen Offshoring und Reshoring?** :: Offshoring = Verlagerung von Produktion ins Ausland (oft Niedriglohnländer); Reshoring = Rückverlagerung von Produktion ins eigene Heimatland (z. B. wegen Lieferkettenrisiken oder Automatisierung).
+**Was versteht man unter Land Grabbing?** :: Grossflächiger Erwerb oder Pacht von fruchtbarem Ackerland im Globalen Süden durch ausländische Staaten oder Konzerne, oft auf Kosten lokaler Kleinbauern.
+**Warum ist die Abhängigkeit von China bei Seltenen Erden strategisch so brisant?** :: China kontrolliert rund 60 % des Abbaus und über 85 % der Weiterverarbeitung von Seltenen Erden, die für Windräder, E-Motoren, Chips und Rüstung unverzichtbar sind.
+**Was besagt der Begriff «Ressourcenfluch»?** :: Viele rohstoffreiche Länder bleiben trotz enormer Bodenschätze arm und instabil (wegen Korruption, Konflikten, fehlender Diversifizierung und Preisabhängigkeit).
+**Worin unterscheidet sich der Schweizer Strommix vom Schweizer Gesamtenergiemix?** :: Der Strommix ist fast $\text{CO}_2$-frei (~60 % Wasser, ~30 % Kernkraft, ~10 % Solar/übrige); der Gesamtenergiemix ist wegen Verkehr (Erdöl) und Heizungen (Öl/Gas) noch zu über 60 % fossil.
 
 ---
 

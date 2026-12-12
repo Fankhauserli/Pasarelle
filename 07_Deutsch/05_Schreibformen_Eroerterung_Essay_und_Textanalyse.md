@@ -224,20 +224,15 @@ flowchart LR
 
 ## Active Recall (Selbsttest)
 
-1. **Wie funktioniert das Sanduhr-Prinzip in der dialektischen Erörterung?**
-   *Antwort:* Zuerst die Gegenposition vom stärksten zum schwächsten Argument, dann eine Überleitung, danach die eigene Position vom schwächsten zum stärksten Argument (inkl. Entkräftung der Gegenseite).
-2. **Wofür steht das T-B-B-F-Schema eines starken Argument-Absatzes?**
-   *Antwort:* **T**hese – **B**egründung – **B**eispiel/Beleg – **F**olgerung/Rückbezug.
-3. **Worin unterscheidet sich ein Essay grundlegend von einer Erörterung?**
-   *Antwort:* Die Erörterung ist sachlich, objektiv und streng nach Pro/Contra gegliedert; der Essay ist subjektiv («Ich»), gedanklich offen, stilistisch-bildhaft und folgt einem freieren roten Faden.
-4. **In welchem Tempus und welchem Modus werden Sachtextinhalte in einer Sachtextanalyse wiedergegeben?**
-   *Antwort:* Im **Präsens** und im **Konjunktiv I** (bei Übereinstimmung mit dem Indikativ Ausweichen auf Konjunktiv II).
-5. **Wie solltest du die 240 Minuten der schriftlichen Passerelle-Prüfung aufteilen?**
-   *Antwort:* 30 min Themenwahl & Analyse, 30 min Stoffsammlung & Gliederung, 150 min Reinschrift, 30 min Überarbeitung & Korrektur.
-6. **Wie kennzeichnet man Auslassungen und eigene grammatikalische Anpassungen in einem wörtlichen Zitat?**
-   *Antwort:* Auslassungen mit `[...]`, eigene Anpassungen ebenfalls in eckigen Klammern, z. B. `[d]er`.
-7. **Was ist der Unterschied zwischen `(Z. 12 f.)` und `(Z. 12 ff.)`?**
-   *Antwort:* `f.` = diese und die **eine** folgende Zeile (Z. 12–13); `ff.` = diese und **mehrere** folgende Zeilen (besser ist aber die genaue Angabe wie `Z. 12–16`).
+#flashcards
+
+**Wie funktioniert das Sanduhr-Prinzip in der dialektischen Erörterung?** :: Zuerst die Gegenposition vom stärksten zum schwächsten Argument, dann eine Überleitung, danach die eigene Position vom schwächsten zum stärksten Argument (inkl. Entkräftung der Gegenseite).
+**Wofür steht das T-B-B-F-Schema eines starken Argument-Absatzes?** :: **T**hese – **B**egründung – **B**eispiel/Beleg – **F**olgerung/Rückbezug.
+**Worin unterscheidet sich ein Essay grundlegend von einer Erörterung?** :: Die Erörterung ist sachlich, objektiv und streng nach Pro/Contra gegliedert; der Essay ist subjektiv («Ich»), gedanklich offen, stilistisch-bildhaft und folgt einem freieren roten Faden.
+**In welchem Tempus und welchem Modus werden Sachtextinhalte in einer Sachtextanalyse wiedergegeben?** :: Im **Präsens** und im **Konjunktiv I** (bei Übereinstimmung mit dem Indikativ Ausweichen auf Konjunktiv II).
+**Wie solltest du die 240 Minuten der schriftlichen Passerelle-Prüfung aufteilen?** :: 30 min Themenwahl & Analyse, 30 min Stoffsammlung & Gliederung, 150 min Reinschrift, 30 min Überarbeitung & Korrektur.
+**Wie kennzeichnet man Auslassungen und eigene grammatikalische Anpassungen in einem wörtlichen Zitat?** :: Auslassungen mit `[...]`, eigene Anpassungen ebenfalls in eckigen Klammern, z. B. `[d]er`.
+**Was ist der Unterschied zwischen `(Z. 12 f.)` und `(Z. 12 ff.)`?** :: `f.` = diese und die **eine** folgende Zeile (Z. 12–13); `ff.` = diese und **mehrere** folgende Zeilen (besser ist aber die genaue Angabe wie `Z. 12–16`).
 
 ---
 

@@ -245,22 +245,16 @@ Nutzt das ATP und $\text{NADPH}+\text{H}^+$ aus der Lichtreaktion, um $\text{CO}
 
 ## 🧠 Active Recall (Selbsttest)
 
-1. **Frage:** Ändert ein Enzym die freie Reaktionsenthalpie $\Delta G$ oder die Aktivierungsenergie $E_A$?
-   - *Antwort:* Nur die **Aktivierungsenergie $E_A$** (wird gesenkt). $\Delta G$ und das Gleichgewicht bleiben unverändert.
-2. **Frage:** Warum fällt die Enzymaktivität bei hohen Temperaturen steil ab, während sie bei $0\,^\circ\text{C}$ nur langsam gegen null geht?
-   - *Antwort:* Bei Hitze erfolgt eine irreversible **Denaturierung** (Zerstörung der Raumstruktur); bei Kälte sinkt lediglich die Teilchenbewegung (reversibel).
-3. **Frage:** Was bedeutet ein sehr kleiner $K_M$-Wert eines Enzyms?
-   - *Antwort:* Sehr **hohe Affinität** zum Substrat (bereits eine geringe Substratkonzentration reicht für $\frac{1}{2}\,v_{\max}$).
-4. **Frage:** Wo in der Zelle finden die vier Schritte der Zellatmung statt?
-   - *Antwort:* Glykolyse im **Zytoplasma**; oxidative Decarboxylierung & Citratzyklus in der **Mitochondrien-Matrix**; Atmungskette an der **inneren Mitochondrienmembran**.
-5. **Frage:** Welche Rolle spielt Sauerstoff ($\text{O}_2$) in der Zellatmung?
-   - *Antwort:* Er ist der **terminale Elektronenakzeptor** am Ende der Atmungskette (wird mit $\text{H}^+$ zu $\text{H}_2\text{O}$ reduziert).
-6. **Frage:** Was sind die Produkte der Lichtreaktion der Photosynthese, die direkt im Calvin-Zyklus benötigt werden?
-   - *Antwort:* **ATP** und **$\text{NADPH} + \text{H}^+$** (zudem entsteht $\text{O}_2$ als Nebenprodukt, das abgegeben wird).
-7. **Frage:** Welches Enzym fixiert $\text{CO}_2$ im Calvin-Zyklus, und wo befindet es sich?
-   - *Antwort:* **RuBisCO**, im **Stroma** der Chloroplasten.
-8. **Frage:** Was versteht man unter dem Lichtkompensationspunkt einer Pflanze?
-   - *Antwort:* Die Lichtintensität, bei der die Photosyntheserate exakt gleich gross ist wie die Zellatmungsrate (Netto-$\text{O}_2$- und $\text{CO}_2$-Austausch = 0).
+#flashcards
+
+**Ändert ein Enzym die freie Reaktionsenthalpie $\Delta G$ oder die Aktivierungsenergie $E_A$?** :: Nur die **Aktivierungsenergie $E_A$** (wird gesenkt). $\Delta G$ und das Gleichgewicht bleiben unverändert.
+**Warum fällt die Enzymaktivität bei hohen Temperaturen steil ab, während sie bei $0\,^\circ\text{C}$ nur langsam gegen null geht?** :: Bei Hitze erfolgt eine irreversible **Denaturierung** (Zerstörung der Raumstruktur); bei Kälte sinkt lediglich die Teilchenbewegung (reversibel).
+**Was bedeutet ein sehr kleiner $K_M$-Wert eines Enzyms?** :: Sehr **hohe Affinität** zum Substrat (bereits eine geringe Substratkonzentration reicht für $\frac{1}{2}\,v_{\max}$).
+**Wo in der Zelle finden die vier Schritte der Zellatmung statt?** :: Glykolyse im **Zytoplasma**; oxidative Decarboxylierung & Citratzyklus in der **Mitochondrien-Matrix**; Atmungskette an der **inneren Mitochondrienmembran**.
+**Welche Rolle spielt Sauerstoff ($\text{O}_2$) in der Zellatmung?** :: Er ist der **terminale Elektronenakzeptor** am Ende der Atmungskette (wird mit $\text{H}^+$ zu $\text{H}_2\text{O}$ reduziert).
+**Was sind die Produkte der Lichtreaktion der Photosynthese, die direkt im Calvin-Zyklus benötigt werden?** :: **ATP** und **$\text{NADPH} + \text{H}^+$** (zudem entsteht $\text{O}_2$ als Nebenprodukt, das abgegeben wird).
+**Welches Enzym fixiert $\text{CO}_2$ im Calvin-Zyklus, und wo befindet es sich?** :: **RuBisCO**, im **Stroma** der Chloroplasten.
+**Was versteht man unter dem Lichtkompensationspunkt einer Pflanze?** :: Die Lichtintensität, bei der die Photosyntheserate exakt gleich gross ist wie die Zellatmungsrate (Netto-$\text{O}_2$- und $\text{CO}_2$-Austausch = 0).
 
 ---
 

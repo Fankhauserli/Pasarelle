@@ -294,24 +294,17 @@ Gletscher bewegen sich langsam unter ihrem eigenen Gewicht und schleifen mit ein
 
 ## 🧠 Active Recall (Selbsttest)
 
-1. **Worin unterscheiden sich Lithosphäre und Asthenosphäre?**
-   > Die Lithosphäre (Kruste + oberster Mantel) ist starr und in Platten zerbrochen; die darunterliegende Asthenosphäre ist teilgeschmolzen und plastisch/duktil verformbar, sodass sich die Platten darauf bewegen können.
-2. **Warum wird ozeanische Kruste nie älter als ca. 200 Mio. Jahre, kontinentale aber bis zu 4 Mrd. Jahre?**
-   > Ozeanische Kruste ist dichter ($\approx 3{,}0\text{ g/cm}^3$) und wird an Subduktionszonen ständig wieder in den Erdmantel recycelt; kontinentale Kruste ($\approx 2{,}7\text{ g/cm}^3$) ist zu leicht für Subduktion und bleibt an der Oberfläche.
-3. **Was ist der Hauptantrieb der Plattentektonik?**
-   > Der Plattenzug (*Slab Pull*): Das Absinken schwerer, kalter ozeanischer Lithosphäre an Subduktionszonen zieht die gesamte Platte nach.
-4. **Warum explodieren Schichtvulkane viel heftiger als Schildvulkane?**
-   > Ihr Magma ist $\text{SiO}_2$-reich und dadurch sehr zähflüssig (hohe Viskosität) sowie gasreich. Die Gase können nicht entweichen, bauen extremen Überdruck auf und sprengen das Magma explosiv auseinander.
-5. **Um welchen Faktor nimmt die Energie eines Erdbebens bei einem Magnitudenanstieg von $+2$ zu?**
-   > Um den Faktor $10^{1{,}5 \cdot 2} = 10^3 = 1000$.
-6. **Warum lösen Transformstörungen unter Wasser normalerweise keine grossen Tsunamis aus?**
-   > Weil die Platten horizontal aneinander vorbeigleiten und die Wassersäule nicht grossflächig vertikal angehoben oder abgesenkt wird.
-7. **Wie unterscheidet sich die Entstehung von Granit und Basalt?**
-   > Beide sind Magmatite. Granit ist ein Tiefengestein (Plutonit, langsame Abkühlung $\rightarrow$ grosse Kristalle, $\text{SiO}_2$-reich); Basalt ist ein Ergussgestein (Vulkanit, schnelle Abkühlung $\rightarrow$ feinkörnig, $\text{SiO}_2$-arm).
-8. **Was geschieht an Prallhang und Gleithang eines Flussmäanders?**
-   > Am Prallhang (Aussenseite) fliesst das Wasser schneller $\rightarrow$ Erosion (Steilufer). Am Gleithang (Innenseite) fliesst es langsamer $\rightarrow$ Sedimentation (Flachufer).
-9. **Wie entsteht ein Findling im Schweizer Mittelland?**
-   > Eiszeitliche Alpengletscher transportierten riesige Felsblöcke aus den Alpen bis ins Mittelland/Jura und liessen sie beim Abschmelzen zurück.
+#flashcards
+
+**Worin unterscheiden sich Lithosphäre und Asthenosphäre?** :: Die Lithosphäre (Kruste + oberster Mantel) ist starr und in Platten zerbrochen; die darunterliegende Asthenosphäre ist teilgeschmolzen und plastisch/duktil verformbar, sodass sich die Platten darauf bewegen können.
+**Warum wird ozeanische Kruste nie älter als ca. 200 Mio. Jahre, kontinentale aber bis zu 4 Mrd. Jahre?** :: Ozeanische Kruste ist dichter ($\approx 3{,}0\text{ g/cm}^3$) und wird an Subduktionszonen ständig wieder in den Erdmantel recycelt; kontinentale Kruste ($\approx 2{,}7\text{ g/cm}^3$) ist zu leicht für Subduktion und bleibt an der Oberfläche.
+**Was ist der Hauptantrieb der Plattentektonik?** :: Der Plattenzug (*Slab Pull*): Das Absinken schwerer, kalter ozeanischer Lithosphäre an Subduktionszonen zieht die gesamte Platte nach.
+**Warum explodieren Schichtvulkane viel heftiger als Schildvulkane?** :: Ihr Magma ist $\text{SiO}_2$-reich und dadurch sehr zähflüssig (hohe Viskosität) sowie gasreich. Die Gase können nicht entweichen, bauen extremen Überdruck auf und sprengen das Magma explosiv auseinander.
+**Um welchen Faktor nimmt die Energie eines Erdbebens bei einem Magnitudenanstieg von $+2$ zu?** :: Um den Faktor $10^{1{,}5 \cdot 2} = 10^3 = 1000$.
+**Warum lösen Transformstörungen unter Wasser normalerweise keine grossen Tsunamis aus?** :: Weil die Platten horizontal aneinander vorbeigleiten und die Wassersäule nicht grossflächig vertikal angehoben oder abgesenkt wird.
+**Wie unterscheidet sich die Entstehung von Granit und Basalt?** :: Beide sind Magmatite. Granit ist ein Tiefengestein (Plutonit, langsame Abkühlung $\rightarrow$ grosse Kristalle, $\text{SiO}_2$-reich); Basalt ist ein Ergussgestein (Vulkanit, schnelle Abkühlung $\rightarrow$ feinkörnig, $\text{SiO}_2$-arm).
+**Was geschieht an Prallhang und Gleithang eines Flussmäanders?** :: Am Prallhang (Aussenseite) fliesst das Wasser schneller $\rightarrow$ Erosion (Steilufer). Am Gleithang (Innenseite) fliesst es langsamer $\rightarrow$ Sedimentation (Flachufer).
+**Wie entsteht ein Findling im Schweizer Mittelland?** :: Eiszeitliche Alpengletscher transportierten riesige Felsblöcke aus den Alpen bis ins Mittelland/Jura und liessen sie beim Abschmelzen zurück.
 
 ---
 

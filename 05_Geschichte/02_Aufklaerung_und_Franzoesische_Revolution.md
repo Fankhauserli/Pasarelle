@@ -215,22 +215,16 @@ Unter Leitung des österreichischen Staatskanzlers **Fürst Klemens von Metterni
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Auf welche fünf Säulen stützte sich der französische Absolutismus unter Ludwig XIV.?
-   - **Antwort:** Stehendes Heer, zentralisierte Bürokratie, Merkantilismus, Staatskirche und höfische Repräsentation (Versailles).
-2. **Frage:** Worin bestand die zentrale Ungerechtigkeit der Ständegesellschaft im Ancien Régime?
-   - **Antwort:** Der 1. und 2. Stand (Klerus und Adel, ca. 2 % der Bevölkerung) genossen Steuerfreiheit und politische Privilegien, während der 3. Stand (98 %, Bürger und Bauern) fast alle Steuern zahlte, aber politisch rechtlos war.
-3. **Frage:** Welcher Aufklärer entwickelte die klassische Dreiteilung der Staatsgewalt?
-   - **Antwort:** Charles de Montesquieu (Legislative, Exekutive, Judikative).
-4. **Frage:** Warum waren die Generalstände im Mai 1789 der unmittelbare Auslöser der Revolution?
-   - **Antwort:** Der Streit über das Abstimmungsverfahren (nach Ständen vs. nach Köpfen) führte zur Abspaltung des 3. Standes als Nationalversammlung (Ballhausschwur).
-5. **Frage:** Was kritisierte Olympe de Gouges 1791 an der Erklärung der Menschen- und Bürgerrechte?
-   - **Antwort:** Dass sie Frauen vollständig von den politischen und bürgerlichen Rechten ausschloss; sie verfasste daher die *Erklärung der Rechte der Frau und Bürgerin*.
-6. **Frage:** Was waren die Hauptursachen für die Radikalisierung der Revolution zum Jakobinerterror (1793/94)?
-   - **Antwort:** Vertrauensbruch des Königs (Fluchtversuch), äusserer Krieg gegen Österreich/Preussen, innere Aufstände und schwere wirtschaftliche Not/Hunger.
-7. **Frage:** Was ist der *Code Civil* (1804) und warum war er so bedeutsam?
-   - **Antwort:** Napoleons einheitliches Zivilgesetzbuch; es verankerte Rechtsgleichheit der Männer, Abschaffung der Feudalordnung und Eigentumsschutz dauerhaft in Frankreich und vielen Teilen Europas.
-8. **Frage:** Nenne die vier Leitprinzipien des Wiener Kongresses (1815).
-   - **Antwort:** Restauration, Legitimität, Solidarität und europäisches Gleichgewicht.
+#flashcards
+
+**Auf welche fünf Säulen stützte sich der französische Absolutismus unter Ludwig XIV.?** :: Stehendes Heer, zentralisierte Bürokratie, Merkantilismus, Staatskirche und höfische Repräsentation (Versailles).
+**Worin bestand die zentrale Ungerechtigkeit der Ständegesellschaft im Ancien Régime?** :: Der 1. und 2. Stand (Klerus und Adel, ca. 2 % der Bevölkerung) genossen Steuerfreiheit und politische Privilegien, während der 3. Stand (98 %, Bürger und Bauern) fast alle Steuern zahlte, aber politisch rechtlos war.
+**Welcher Aufklärer entwickelte die klassische Dreiteilung der Staatsgewalt?** :: Charles de Montesquieu (Legislative, Exekutive, Judikative).
+**Warum waren die Generalstände im Mai 1789 der unmittelbare Auslöser der Revolution?** :: Der Streit über das Abstimmungsverfahren (nach Ständen vs. nach Köpfen) führte zur Abspaltung des 3. Standes als Nationalversammlung (Ballhausschwur).
+**Was kritisierte Olympe de Gouges 1791 an der Erklärung der Menschen- und Bürgerrechte?** :: Dass sie Frauen vollständig von den politischen und bürgerlichen Rechten ausschloss; sie verfasste daher die *Erklärung der Rechte der Frau und Bürgerin*.
+**Was waren die Hauptursachen für die Radikalisierung der Revolution zum Jakobinerterror (1793/94)?** :: Vertrauensbruch des Königs (Fluchtversuch), äusserer Krieg gegen Österreich/Preussen, innere Aufstände und schwere wirtschaftliche Not/Hunger.
+**Was ist der *Code Civil* (1804) und warum war er so bedeutsam?** :: Napoleons einheitliches Zivilgesetzbuch; es verankerte Rechtsgleichheit der Männer, Abschaffung der Feudalordnung und Eigentumsschutz dauerhaft in Frankreich und vielen Teilen Europas.
+**Nenne die vier Leitprinzipien des Wiener Kongresses (1815).** :: Restauration, Legitimität, Solidarität und europäisches Gleichgewicht.
 
 ---
 

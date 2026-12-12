@@ -193,18 +193,14 @@ Bereite dich nicht nur auf Inhaltsfragen vor, sondern trainiere **Vernetzungsfra
 
 ## Active Recall (Selbsttest)
 
-1. **Wie lange dauern Vorbereitung und Prüfungsgespräch in der mündlichen Deutschprüfung, und wie viel zählt sie?**
-   *Antwort:* 15 Minuten Vorbereitung + 15 Minuten Prüfung; sie zählt **50 %** der gesamten Deutschnote.
-2. **Wo findest du die rechtsverbindliche Werkliste für deine Passerelle-Prüfung 2027?**
-   *Antwort:* Auf der offiziellen Website des SBFI (`sbfi.admin.ch`, PDF «Literarische Werke» für die entsprechende Prüfungssession).
-3. **Welche Hilfsmittel darfst du in der Regel in die 15-minütige Vorbereitung mitnehmen?**
-   *Antwort:* Saubere, **unmarkierte** Textausgaben deiner gewählten Werke (gemäss aktueller SBFI-Weisung).
-4. **Wie teilst du die 15 Minuten Vorbereitungszeit optimal auf?**
-   *Antwort:* Min. 0–4: Leitfragen & Text lesen/verorten; Min. 4–11: Analyse (Inhalt, Form/Perspektive, Sprache + Textbelege); Min. 11–14: 5-Punkte-Gliederung; Min. 14–15: Einstiegssatz formulieren.
-5. **Was ist der häufigste Fehler in Teil 1 der mündlichen Prüfung?**
-   *Antwort:* Den Textauszug bloss nachzuerzählen oder vom Text weg ins allgemeine Biografie-Wissen abzuschweifen, statt eng am Text zu analysieren und zu zitieren.
-6. **Warum solltest du deine 3–4 Werke nach «Vergleichsachsen» auswählen?**
-   *Antwort:* Weil im dritten Teil der Prüfung fast immer epochenübergreifende Vergleiche zwischen deinen Werken verlangt werden (z. B. Menschenbild, Gesellschaftskritik, Form).
+#flashcards
+
+**Wie lange dauern Vorbereitung und Prüfungsgespräch in der mündlichen Deutschprüfung, und wie viel zählt sie?** :: 15 Minuten Vorbereitung + 15 Minuten Prüfung; sie zählt **50 %** der gesamten Deutschnote.
+**Wo findest du die rechtsverbindliche Werkliste für deine Passerelle-Prüfung 2027?** :: Auf der offiziellen Website des SBFI (`sbfi.admin.ch`, PDF «Literarische Werke» für die entsprechende Prüfungssession).
+**Welche Hilfsmittel darfst du in der Regel in die 15-minütige Vorbereitung mitnehmen?** :: Saubere, **unmarkierte** Textausgaben deiner gewählten Werke (gemäss aktueller SBFI-Weisung).
+**Wie teilst du die 15 Minuten Vorbereitungszeit optimal auf?** :: Min. 0–4: Leitfragen & Text lesen/verorten; Min. 4–11: Analyse (Inhalt, Form/Perspektive, Sprache + Textbelege); Min. 11–14: 5-Punkte-Gliederung; Min. 14–15: Einstiegssatz formulieren.
+**Was ist der häufigste Fehler in Teil 1 der mündlichen Prüfung?** :: Den Textauszug bloss nachzuerzählen oder vom Text weg ins allgemeine Biografie-Wissen abzuschweifen, statt eng am Text zu analysieren und zu zitieren.
+**Warum solltest du deine 3–4 Werke nach «Vergleichsachsen» auswählen?** :: Weil im dritten Teil der Prüfung fast immer epochenübergreifende Vergleiche zwischen deinen Werken verlangt werden (z. B. Menschenbild, Gesellschaftskritik, Form).
 
 ---
 

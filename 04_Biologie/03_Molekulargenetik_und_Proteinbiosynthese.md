@@ -245,20 +245,15 @@ Mutationen sind ungerichtete, sprunghafte Veränderungen der DNA (spontan durch 
 
 ## 🧠 Active Recall (Selbsttest)
 
-1. **Frage:** Wie viele Wasserstoffbrücken bestehen zwischen A–T und wie viele zwischen G–C?
-   - *Antwort:* A–T: **2** H-Brücken; G–C: **3** H-Brücken.
-2. **Frage:** In welcher Richtung synthetisieren DNA- und RNA-Polymerasen immer?
-   - *Antwort:* Ausschliesslich in **$5' \rightarrow 3'$-Richtung** (Matrize wird in $3' \rightarrow 5'$ gelesen).
-3. **Frage:** Nenne die Funktion von Helicase, Primase und Ligase bei der Replikation.
-   - *Antwort:* Helicase entwindet die Doppelhelix (trennt H-Brücken); Primase setzt den RNA-Primer (Startpunkt); Ligase verknüpft die Okazaki-Fragmente im Rückgrat.
-4. **Frage:** Was ist der Unterschied zwischen Exons und Introns?
-   - *Antwort:* **Exons** sind codierende Sequenzen, die in der reifen mRNA bleiben ("**ex**pressed"); **Introns** sind nicht-codierende Zwischenstücke, die beim Spleissen herausgeschnitten werden.
-5. **Frage:** Was bedeutet "der genetische Code ist degeneriert, aber eindeutig"?
-   - *Antwort:* **Eindeutig:** 1 Codon = immer genau 1 bestimmte Aminosäure. **Degeneriert:** 1 Aminosäure kann durch mehrere verschiedene Codons codiert werden.
-6. **Frage:** Was ist der Unterschied zwischen Substratinduktion (*lac*-Operon) und Endproduktrepression (*trp*-Operon)?
-   - *Antwort:* Beim *lac*-Operon ist der Repressor standardmässig **aktiv** (Gen AUS) und wird durch das Substrat Lactose inaktiviert (Gen AN). Beim *trp*-Operon ist er standardmässig **inaktiv** (Gen AN) und wird durch das Endprodukt Tryptophan aktiviert (Gen AUS).
-7. **Frage:** Warum ist eine Deletion von 1 Base viel schlimmer als eine Deletion von 3 Basen?
-   - *Antwort:* 1 Base erzeugt eine **Rastermutation (Frameshift)**, sodass alle nachfolgenden Tripletts falsch abgelesen werden. Bei 3 Basen geht nur genau 1 Aminosäure verloren, das Leseraster dahinter bleibt intakt.
+#flashcards
+
+**Wie viele Wasserstoffbrücken bestehen zwischen A–T und wie viele zwischen G–C?** :: A–T: **2** H-Brücken; G–C: **3** H-Brücken.
+**In welcher Richtung synthetisieren DNA- und RNA-Polymerasen immer?** :: Ausschliesslich in **$5' \rightarrow 3'$-Richtung** (Matrize wird in $3' \rightarrow 5'$ gelesen).
+**Nenne die Funktion von Helicase, Primase und Ligase bei der Replikation.** :: Helicase entwindet die Doppelhelix (trennt H-Brücken); Primase setzt den RNA-Primer (Startpunkt); Ligase verknüpft die Okazaki-Fragmente im Rückgrat.
+**Was ist der Unterschied zwischen Exons und Introns?** :: **Exons** sind codierende Sequenzen, die in der reifen mRNA bleiben ("**ex**pressed"); **Introns** sind nicht-codierende Zwischenstücke, die beim Spleissen herausgeschnitten werden.
+**Was bedeutet "der genetische Code ist degeneriert, aber eindeutig"?** :: **Eindeutig:** 1 Codon = immer genau 1 bestimmte Aminosäure. **Degeneriert:** 1 Aminosäure kann durch mehrere verschiedene Codons codiert werden.
+**Was ist der Unterschied zwischen Substratinduktion (*lac*-Operon) und Endproduktrepression (*trp*-Operon)?** :: Beim *lac*-Operon ist der Repressor standardmässig **aktiv** (Gen AUS) und wird durch das Substrat Lactose inaktiviert (Gen AN). Beim *trp*-Operon ist er standardmässig **inaktiv** (Gen AN) und wird durch das Endprodukt Tryptophan aktiviert (Gen AUS).
+**Warum ist eine Deletion von 1 Base viel schlimmer als eine Deletion von 3 Basen?** :: 1 Base erzeugt eine **Rastermutation (Frameshift)**, sodass alle nachfolgenden Tripletts falsch abgelesen werden. Bei 3 Basen geht nur genau 1 Aminosäure verloren, das Leseraster dahinter bleibt intakt.
 
 ---
 

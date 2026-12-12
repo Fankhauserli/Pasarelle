@@ -208,18 +208,14 @@ $$\text{CH}_3-\text{CH}_2-\text{OH} \xrightarrow{\text{H}_2\text{SO}_4,\,\Delta}
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Welche Hybridisierung und welchen Bindungswinkel hat ein Kohlenstoffatom in einer $\text{C}=\text{C}$-Doppelbindung?
-   *Antwort:* $sp^2$-Hybridisierung, trigonal-planar, Bindungswinkel $120^\circ$.
-2. **Frage:** Warum sind Carbonsäuren ($\text{R}-\text{COOH}$, $pK_S \approx 4{,}8$) deutlich saurer als Alkohole ($\text{R}-\text{OH}$, $pK_S \approx 16$)?
-   *Antwort:* Nach Protonenabgabe ist die negative Ladung im Carboxylat-Ion ($\text{R}-\text{COO}^-$) über beide Sauerstoffatome **mesomeriestabilisiert** (delokalisiert), während sie im Alkoholat-Ion ($\text{R}-\text{O}^-$) an einem einzigen O-Atom lokalisiert ist.
-3. **Frage:** Was besagt die Regel von Markovnikov?
-   *Antwort:* Bei der elektrophilen Addition von $\text{H}-\text{X}$ an ein unsymmetrisches Alken bindet das H-Atom bevorzugt an das C-Atom der Doppelbindung, das bereits mehr H-Atome trägt.
-4. **Frage:** Warum reagiert Benzol ($\text{C}_6\text{H}_6$) nicht wie ein normales Alken durch Addition mit Brom?
-   *Antwort:* Die 6 $\pi$-Elektronen sind ringförmig delokalisiert (aromatische Mesomeriestabilisierung). Eine Addition würde dieses extrem stabile aromatische System zerstören.
-5. **Frage:** Was ist ein Racemat?
-   *Antwort:* Ein exakt $1:1$-Gemisch aus beiden Enantiomeren einer chiralen Verbindung; es dreht polarisiertes Licht insgesamt nicht (optisch inaktiv).
-6. **Frage:** Welche Produkte entstehen bei der Verseifung von Essigsäureethylester mit Natronlauge ($\text{NaOH}$)?
-   *Antwort:* Natriumacetat ($\text{CH}_3\text{COONa}$) und Ethanol ($\text{CH}_3\text{CH}_2\text{OH}$).
+#flashcards
+
+**Welche Hybridisierung und welchen Bindungswinkel hat ein Kohlenstoffatom in einer $\text{C}=\text{C}$-Doppelbindung?** :: $sp^2$-Hybridisierung, trigonal-planar, Bindungswinkel $120^\circ$.
+**Warum sind Carbonsäuren ($\text{R}-\text{COOH}$, $pK_S \approx 4{,}8$) deutlich saurer als Alkohole ($\text{R}-\text{OH}$, $pK_S \approx 16$)?** :: Nach Protonenabgabe ist die negative Ladung im Carboxylat-Ion ($\text{R}-\text{COO}^-$) über beide Sauerstoffatome **mesomeriestabilisiert** (delokalisiert), während sie im Alkoholat-Ion ($\text{R}-\text{O}^-$) an einem einzigen O-Atom lokalisiert ist.
+**Was besagt die Regel von Markovnikov?** :: Bei der elektrophilen Addition von $\text{H}-\text{X}$ an ein unsymmetrisches Alken bindet das H-Atom bevorzugt an das C-Atom der Doppelbindung, das bereits mehr H-Atome trägt.
+**Warum reagiert Benzol ($\text{C}_6\text{H}_6$) nicht wie ein normales Alken durch Addition mit Brom?** :: Die 6 $\pi$-Elektronen sind ringförmig delokalisiert (aromatische Mesomeriestabilisierung). Eine Addition würde dieses extrem stabile aromatische System zerstören.
+**Was ist ein Racemat?** :: Ein exakt $1:1$-Gemisch aus beiden Enantiomeren einer chiralen Verbindung; es dreht polarisiertes Licht insgesamt nicht (optisch inaktiv).
+**Welche Produkte entstehen bei der Verseifung von Essigsäureethylester mit Natronlauge ($\text{NaOH}$)?** :: Natriumacetat ($\text{CH}_3\text{COONa}$) und Ethanol ($\text{CH}_3\text{CH}_2\text{OH}$).
 
 ---
 

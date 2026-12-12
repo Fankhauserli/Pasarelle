@@ -215,22 +215,16 @@ Nenne **niemals** ein formales Merkmal isoliert! Verbinde *Form* und *Inhalt* im
 
 ## Active Recall (Selbsttest)
 
-1. **Warum unterscheidet man zwischen «Autor» und «lyrischem Ich»?**
-   *Antwort:* Das lyrische Ich ist eine fiktive Sprechinstanz innerhalb des Gedichts und darf nicht biografisch mit der realen Autorperson gleichgesetzt werden.
-2. **Wie ist ein klassisches Sonett aufgebaut?**
-   *Antwort:* 14 Verse, gegliedert in zwei Quartette (je 4 Verse, oft umarmender Reim `abba`) und zwei Terzette (je 3 Verse).
-3. **Wie unterscheidest du Jambus ($\cup -$) und Trochäus ($- \cup$)?**
-   *Antwort:* Jambus beginnt unbetont und steigt an (z. B. *Ge-**dicht***); Trochäus beginnt betont und fällt ab (z. B. ***Som**-mer*).
-4. **Was ist der Unterschied zwischen männlicher und weiblicher Kadenz?**
-   *Antwort:* Männliche (stumpfe) Kadenz endet auf einer betonten Silbe; weibliche (klingende) Kadenz endet auf einer unbetonten Silbe.
-5. **Was versteht man unter einem Enjambement?**
-   *Antwort:* Einen Zeilensprung, bei dem ein Satz ohne Pause über das Versende hinaus in den nächsten Vers weiterläuft.
-6. **Worin unterscheiden sich Metapher, Vergleich und Personifikation?**
-   *Antwort:* Vergleich nutzt «wie/als» (*kalt wie Eis*); Metapher verschmilzt Bild und Sache ohne «wie» (*Eis im Herzen*); Personifikation vermenschlicht Unbelebtes/Abstraktes (*die Kälte greift nach mir*).
-7. **Was ist der Unterschied zwischen Oxymoron und Paradoxon?**
-   *Antwort:* Oxymoron verbindet zwei gegensätzliche Wörter direkt (*bittersüss*); Paradoxon ist eine scheinbar widersinnige ganze Aussage mit tieferem Sinn (*Weniger ist mehr*).
-8. **Was bedeutet «Synästhesie»?**
-   *Antwort:* Die Verschmelzung verschiedener Sinneswahrnehmungen (z. B. Sehen + Hören: *«schreiendes Rot»*).
+#flashcards
+
+**Warum unterscheidet man zwischen «Autor» und «lyrischem Ich»?** :: Das lyrische Ich ist eine fiktive Sprechinstanz innerhalb des Gedichts und darf nicht biografisch mit der realen Autorperson gleichgesetzt werden.
+**Wie ist ein klassisches Sonett aufgebaut?** :: 14 Verse, gegliedert in zwei Quartette (je 4 Verse, oft umarmender Reim `abba`) und zwei Terzette (je 3 Verse).
+**Wie unterscheidest du Jambus ($\cup -$) und Trochäus ($- \cup$)?** :: Jambus beginnt unbetont und steigt an (z. B. *Ge-**dicht***); Trochäus beginnt betont und fällt ab (z. B. ***Som**-mer*).
+**Was ist der Unterschied zwischen männlicher und weiblicher Kadenz?** :: Männliche (stumpfe) Kadenz endet auf einer betonten Silbe; weibliche (klingende) Kadenz endet auf einer unbetonten Silbe.
+**Was versteht man unter einem Enjambement?** :: Einen Zeilensprung, bei dem ein Satz ohne Pause über das Versende hinaus in den nächsten Vers weiterläuft.
+**Worin unterscheiden sich Metapher, Vergleich und Personifikation?** :: Vergleich nutzt «wie/als» (*kalt wie Eis*); Metapher verschmilzt Bild und Sache ohne «wie» (*Eis im Herzen*); Personifikation vermenschlicht Unbelebtes/Abstraktes (*die Kälte greift nach mir*).
+**Was ist der Unterschied zwischen Oxymoron und Paradoxon?** :: Oxymoron verbindet zwei gegensätzliche Wörter direkt (*bittersüss*); Paradoxon ist eine scheinbar widersinnige ganze Aussage mit tieferem Sinn (*Weniger ist mehr*).
+**Was bedeutet «Synästhesie»?** :: Die Verschmelzung verschiedener Sinneswahrnehmungen (z. B. Sehen + Hören: *«schreiendes Rot»*).
 
 ---
 

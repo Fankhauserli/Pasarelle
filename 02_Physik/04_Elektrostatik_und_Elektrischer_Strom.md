@@ -212,18 +212,14 @@ $$U_{\text{Kl}} = U_0 - I \cdot R_i \qquad \text{mit } I = \frac{U_0}{R_i + R_a}
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Wie ist die Richtung elektrischer Feldlinien definiert?
-   **Antwort:** Stets in Richtung der Kraft auf eine *positive* Probeladung – sie beginnen auf positiven Ladungen und enden auf negativen Ladungen.
-2. **Frage:** Wie gross ist die Energie $1\text{ eV}$ in Joule?
-   **Antwort:** $1\text{ eV} = 1.602 \cdot 10^{-19}\text{ J}$.
-3. **Frage:** Warum steht in der Formel für die Kondensatorenergie $E = \frac{1}{2} Q U$ der Faktor $\frac{1}{2}$?
-   **Antwort:** Weil die Spannung während des Aufladens nicht konstant $U$ ist, sondern linear von $0$ auf $U$ ansteigt (mittlere Spannung ist $\frac{1}{2}U$; Dreiecksfläche im $Q$-$U$-Diagramm).
-4. **Frage:** Auf welchen physikalischen Erhaltungssätzen beruhen die beiden Kirchhoffschen Regeln?
-   **Antwort:** Knotenregel = Ladungserhaltung; Maschenregel = Energieerhaltung.
-5. **Frage:** Warum sinkt die Klemmenspannung einer Batterie, wenn ein grosser Verbraucher eingeschaltet wird?
-   **Antwort:** Weil ein grösserer Strom $I$ einen grösseren inneren Spannungsabfall $I \cdot R_i$ am Innenwiderstand der Batterie verursacht ($U_{\text{Kl}} = U_0 - I R_i$).
-6. **Frage:** Wie gross ist die Zeitkonstante $\tau$ eines RC-Glieds und welche Bedeutung hat sie?
-   **Antwort:** $\tau = R \cdot C$. Nach der Zeit $t = \tau$ ist die Spannung beim Entladen auf $1/e \approx 36.8\%$ des Anfangswerts abgesunken.
+#flashcards
+
+**Wie ist die Richtung elektrischer Feldlinien definiert?** :: Stets in Richtung der Kraft auf eine *positive* Probeladung – sie beginnen auf positiven Ladungen und enden auf negativen Ladungen.
+**Wie gross ist die Energie $1\text{ eV}$ in Joule?** :: $1\text{ eV} = 1.602 \cdot 10^{-19}\text{ J}$.
+**Warum steht in der Formel für die Kondensatorenergie $E = \frac{1}{2} Q U$ der Faktor $\frac{1}{2}$?** :: Weil die Spannung während des Aufladens nicht konstant $U$ ist, sondern linear von $0$ auf $U$ ansteigt (mittlere Spannung ist $\frac{1}{2}U$; Dreiecksfläche im $Q$-$U$-Diagramm).
+**Auf welchen physikalischen Erhaltungssätzen beruhen die beiden Kirchhoffschen Regeln?** :: Knotenregel = Ladungserhaltung; Maschenregel = Energieerhaltung.
+**Warum sinkt die Klemmenspannung einer Batterie, wenn ein grosser Verbraucher eingeschaltet wird?** :: Weil ein grösserer Strom $I$ einen grösseren inneren Spannungsabfall $I \cdot R_i$ am Innenwiderstand der Batterie verursacht ($U_{\text{Kl}} = U_0 - I R_i$).
+**Wie gross ist die Zeitkonstante $\tau$ eines RC-Glieds und welche Bedeutung hat sie?** :: $\tau = R \cdot C$. Nach der Zeit $t = \tau$ ist die Spannung beim Entladen auf $1/e \approx 36.8\%$ des Anfangswerts abgesunken.
 
 ---
 

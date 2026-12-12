@@ -242,22 +242,16 @@ Der aktuelle Klimawandel ist durch **positive Rückkopplungseffekte (selbstverst
 
 ## 🧠 Active Recall (Selbsttest)
 
-1. **Warum nimmt die Temperatur in der Stratosphäre nach oben hin wieder zu?**
-   > Weil die Ozonschicht ($\text{O}_3$) dort energiereiche UV-Strahlung der Sonne absorbiert und in Wärme umwandelt.
-2. **Wie funktioniert der Treibhauseffekt in einem Satz?**
-   > Treibhausgase lassen kurzwellige Sonnenstrahlung durch, absorbieren aber die von der Erde abgestrahlte langwellige Infrarotstrahlung und strahlen einen Teil davon als Gegenstrahlung zurück.
-3. **In welche Richtung lenkt die Corioliskraft Winde auf der Nordhalbkugel ab?**
-   > In Bewegungsrichtung nach **rechts** (daher strömt Luft gegen den Uhrzeigersinn in ein Tief und im Uhrzeigersinn aus einem Hoch).
-4. **Was versteht man unter der ITC?**
-   > Die Innertropische Konvergenzzone: eine Tiefdruckrinne in Äquatornähe, wo Nordost- und Südostpassat zusammenströmen und starke Zenitalregen auslösen.
-5. **Warum kühlt sich aufsteigende Luft feuchtadiabatisch langsamer ab als trockenadiabatisch?**
-   > Weil bei der Kondensation von Wasserdampf zu Wolken latente Kondensationswärme freigesetzt wird, die der Abkühlung entgegenwirkt.
-6. **Wann gilt ein Monat im Walter-Lieth-Klimadiagramm als arid?**
-   > Wenn die Niederschlagskurve unterhalb der Temperaturkurve liegt ($N\text{ [mm]} < 2 \cdot T\text{ [}^\circ\text{C]}$).
-7. **Was unterscheidet das Mittelmeerklima vom tropischen Savannenklima?**
-   > Mittelmeerklima: **Winterregen** und trockene, heisse Sommer; Savannenklima: **Sommerregen** (durch die ITC) und trockene Winter bei ganzjährig hohen Temperaturen.
-8. **Nenne zwei wichtige positive Rückkopplungen im globalen Klimasystem.**
-   > Eis-Albedo-Rückkopplung (schmelzendes Eis senkt Albedo) und Permafrost-Rückkopplung (Auftauen setzt $\text{CH}_4$ und $\text{CO}_2$ frei).
+#flashcards
+
+**Warum nimmt die Temperatur in der Stratosphäre nach oben hin wieder zu?** :: Weil die Ozonschicht ($\text{O}_3$) dort energiereiche UV-Strahlung der Sonne absorbiert und in Wärme umwandelt.
+**Wie funktioniert der Treibhauseffekt in einem Satz?** :: Treibhausgase lassen kurzwellige Sonnenstrahlung durch, absorbieren aber die von der Erde abgestrahlte langwellige Infrarotstrahlung und strahlen einen Teil davon als Gegenstrahlung zurück.
+**In welche Richtung lenkt die Corioliskraft Winde auf der Nordhalbkugel ab?** :: In Bewegungsrichtung nach **rechts** (daher strömt Luft gegen den Uhrzeigersinn in ein Tief und im Uhrzeigersinn aus einem Hoch).
+**Was versteht man unter der ITC?** :: Die Innertropische Konvergenzzone: eine Tiefdruckrinne in Äquatornähe, wo Nordost- und Südostpassat zusammenströmen und starke Zenitalregen auslösen.
+**Warum kühlt sich aufsteigende Luft feuchtadiabatisch langsamer ab als trockenadiabatisch?** :: Weil bei der Kondensation von Wasserdampf zu Wolken latente Kondensationswärme freigesetzt wird, die der Abkühlung entgegenwirkt.
+**Wann gilt ein Monat im Walter-Lieth-Klimadiagramm als arid?** :: Wenn die Niederschlagskurve unterhalb der Temperaturkurve liegt ($N\text{ [mm]} < 2 \cdot T\text{ [}^\circ\text{C]}$).
+**Was unterscheidet das Mittelmeerklima vom tropischen Savannenklima?** :: Mittelmeerklima: **Winterregen** und trockene, heisse Sommer; Savannenklima: **Sommerregen** (durch die ITC) und trockene Winter bei ganzjährig hohen Temperaturen.
+**Nenne zwei wichtige positive Rückkopplungen im globalen Klimasystem.** :: Eis-Albedo-Rückkopplung (schmelzendes Eis senkt Albedo) und Permafrost-Rückkopplung (Auftauen setzt $\text{CH}_4$ und $\text{CO}_2$ frei).
 
 ---
 

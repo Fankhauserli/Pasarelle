@@ -175,22 +175,16 @@ Die Schweiz liegt mitten auf der wichtigsten europäischen Nord-Süd-Achse (Rott
 
 ## 🧠 Active Recall (Selbsttest)
 
-1. **Wie verteilen sich Fläche und Bevölkerung auf Jura, Mittelland und Alpen?**
-   > Jura: 10 % Fläche / ~10 % Bev.; Mittelland: 30 % Fläche / ~65–70 % Bev.; Alpen: 60 % Fläche / ~20–25 % Bev.
-2. **In welche vier Meere entwässert die Schweiz ihr Wasser?**
-   > Nordsee (Rhein), westliches Mittelmeer (Rhone), Adria/Mittelmeer (Ticino/Po) und Schwarzes Meer (Inn/Donau).
-3. **Was ist der Unterschied zwischen Faltenjura und Tafeljura?**
-   > Der Faltenjura wurde durch den Schub der Alpenbildung in parallele Falten gelegt; der Tafeljura (v. a. Baselland/Aargau) blieb ungefaltet und besteht aus flachen, durch Brüche zerteilten Kalktafeln.
-4. **Warum hat die Schweiz kein Primatstadtsystem?**
-   > Wegen ihres föderalistischen Aufbaus und der historischen Entwicklung verteilen sich politische, wirtschaftliche und kulturelle Zentren auf mehrere vernetzte Metropolräume (Zürich, Genf-Lausanne, Basel, Bern).
-5. **Welches ist die wichtigste Exportbranche der Schweiz?**
-   > Die Chemie- und Pharmaindustrie (über 40 % des gesamten Exportwerts).
-6. **Warum heisst die NEAT eine «Flachbahn durch die Alpen»?**
-   > Weil die Basistunnel (Gotthard, Lötschberg, Ceneri) tief am Fuss der Berge liegen (Scheitelhöhe Gotthard-Basistunnel nur ca. $550\text{ m}$ statt $1150\text{ m}$), sodass schwere Güterzüge ohne steile Rampen und Zusatzlokomotiven durchfahren können.
-7. **Warum erwärmt sich die Schweiz etwa doppelt so schnell wie der globale Durchschnitt?**
-   > Weil sich Landmassen schneller erwärmen als die Ozeane (geringere Wärmekapazität) und im Alpenraum zusätzlich die **Schnee- und Eis-Albedo-Rückkopplung** wirkt.
-8. **Was versteht man unter «multifunktionaler Landwirtschaft» in der Schweiz?**
-   > Sie produziert nicht nur Nahrungsmittel, sondern pflegt gegen staatliche Direktzahlungen auch die Kulturlandschaft, fördert die Biodiversität und sichert die dezentrale Besiedlung.
+#flashcards
+
+**Wie verteilen sich Fläche und Bevölkerung auf Jura, Mittelland und Alpen?** :: Jura: 10 % Fläche / ~10 % Bev.; Mittelland: 30 % Fläche / ~65–70 % Bev.; Alpen: 60 % Fläche / ~20–25 % Bev.
+**In welche vier Meere entwässert die Schweiz ihr Wasser?** :: Nordsee (Rhein), westliches Mittelmeer (Rhone), Adria/Mittelmeer (Ticino/Po) und Schwarzes Meer (Inn/Donau).
+**Was ist der Unterschied zwischen Faltenjura und Tafeljura?** :: Der Faltenjura wurde durch den Schub der Alpenbildung in parallele Falten gelegt; der Tafeljura (v. a. Baselland/Aargau) blieb ungefaltet und besteht aus flachen, durch Brüche zerteilten Kalktafeln.
+**Warum hat die Schweiz kein Primatstadtsystem?** :: Wegen ihres föderalistischen Aufbaus und der historischen Entwicklung verteilen sich politische, wirtschaftliche und kulturelle Zentren auf mehrere vernetzte Metropolräume (Zürich, Genf-Lausanne, Basel, Bern).
+**Welches ist die wichtigste Exportbranche der Schweiz?** :: Die Chemie- und Pharmaindustrie (über 40 % des gesamten Exportwerts).
+**Warum heisst die NEAT eine «Flachbahn durch die Alpen»?** :: Weil die Basistunnel (Gotthard, Lötschberg, Ceneri) tief am Fuss der Berge liegen (Scheitelhöhe Gotthard-Basistunnel nur ca. $550\text{ m}$ statt $1150\text{ m}$), sodass schwere Güterzüge ohne steile Rampen und Zusatzlokomotiven durchfahren können.
+**Warum erwärmt sich die Schweiz etwa doppelt so schnell wie der globale Durchschnitt?** :: Weil sich Landmassen schneller erwärmen als die Ozeane (geringere Wärmekapazität) und im Alpenraum zusätzlich die **Schnee- und Eis-Albedo-Rückkopplung** wirkt.
+**Was versteht man unter «multifunktionaler Landwirtschaft» in der Schweiz?** :: Sie produziert nicht nur Nahrungsmittel, sondern pflegt gegen staatliche Direktzahlungen auch die Kulturlandschaft, fördert die Biodiversität und sichert die dezentrale Besiedlung.
 
 ---
 

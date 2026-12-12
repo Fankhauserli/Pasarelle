@@ -221,18 +221,14 @@ Read the short passage below and complete Exercises 1–3:
 
 ## Active Recall (Selbsttest)
 
-1. **What is the difference between skimming and scanning?**
-   *Answer:* **Skimming** is fast reading for the overall gist, structure, and thesis (e.g., reading titles and topic sentences). **Scanning** is searching rapidly for a specific detail, name, date, or keyword.
-2. **Why is "lifting" penalized in Passerelle reading comprehension?**
-   *Answer:* Copying source sentences verbatim fails to demonstrate genuine comprehension or C1 linguistic range; examiners test your ability to process and re-encode ideas independently.
-3. **Name three techniques to paraphrase effectively without just swapping synonyms.**
-   *Answer:* (1) Changing word classes (verb → noun), (2) altering voice/syntax (active ↔ passive, clause reordering), (3) replacing specific examples with abstract umbrella terms (hypernyms).
-4. **What are the three Aristotelian modes of persuasion?**
-   *Answer:* **Ethos** (credibility/authority/trustworthiness), **Pathos** (emotional appeal), and **Logos** (logic, data, and structured reasoning).
-5. **What textual clues signal that an author is being ironic or sarcastic?**
-   *Answer:* Exaggerated praise (*Naturally, brilliantly*), scare quotation marks (*"progress"*), and an immediate juxtaposition between a flattering statement and damning factual evidence.
-6. **In an Open Cloze task, what types of words are most frequently tested?**
-   *Answer:* Grammatical/function words: prepositions, auxiliary verbs, relative pronouns, conjunctions/linkers, determiners, and fixed idiomatic expressions.
+#flashcards
+
+**What is the difference between skimming and scanning?** :: **Skimming** is fast reading for the overall gist, structure, and thesis (e.g., reading titles and topic sentences). **Scanning** is searching rapidly for a specific detail, name, date, or keyword.
+**Why is "lifting" penalized in Passerelle reading comprehension?** :: Copying source sentences verbatim fails to demonstrate genuine comprehension or C1 linguistic range; examiners test your ability to process and re-encode ideas independently.
+**Name three techniques to paraphrase effectively without just swapping synonyms.** :: (1) Changing word classes (verb → noun), (2) altering voice/syntax (active ↔ passive, clause reordering), (3) replacing specific examples with abstract umbrella terms (hypernyms).
+**What are the three Aristotelian modes of persuasion?** :: **Ethos** (credibility/authority/trustworthiness), **Pathos** (emotional appeal), and **Logos** (logic, data, and structured reasoning).
+**What textual clues signal that an author is being ironic or sarcastic?** :: Exaggerated praise (*Naturally, brilliantly*), scare quotation marks (*"progress"*), and an immediate juxtaposition between a flattering statement and damning factual evidence.
+**In an Open Cloze task, what types of words are most frequently tested?** :: Grammatical/function words: prepositions, auxiliary verbs, relative pronouns, conjunctions/linkers, determiners, and fixed idiomatic expressions.
 
 ---
 

@@ -223,18 +223,14 @@ $$\text{CO}_2\,(g) + \text{H}_2\text{O}\,(l) \rightleftharpoons \text{H}_2\text{
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Was ist der Unterschied zwischen einer Säure nach Brønsted und einer Base nach Brønsted?
-   *Antwort:* Eine Säure ist ein Protonendonator ($\text{H}^+$-Abgeber), eine Base ein Protonenakzeptor ($\text{H}^+$-Aufnehmer).
-2. **Frage:** Warum hat eine Säure mit $pK_S = 2{,}0$ eine 100-mal grössere Säurekonstante $K_S$ als eine Säure mit $pK_S = 4{,}0$?
-   *Antwort:* Weil die $pK_S$-Skala negativ dekadisch logarithmisch ist: $K_S = 10^{-2}$ vs. $10^{-4}$ (Faktor $10^2 = 100$).
-3. **Frage:** Welcher pH-Wert herrscht exakt am Halbäquivalenzpunkt einer Titration einer schwachen Säure mit $\text{NaOH}$?
-   *Antwort:* $\text{pH} = pK_S$, weil exakt die Hälfte der Säure in ihre korrespondierende Base umgewandelt wurde ($c(\text{HA}) = c(\text{A}^-) \implies \lg(1) = 0$).
-4. **Frage:** Warum liegt der Äquivalenzpunkt bei der Titration von Essigsäure mit $\text{NaOH}$ im basischen Bereich ($\text{pH} \approx 8{,}7$)?
-   *Antwort:* Am Äquivalenzpunkt wurde die gesamte Essigsäure in Natriumacetat umgewandelt; das Acetat-Ion ($\text{CH}_3\text{COO}^-$) ist eine schwache Base, die mit Wasser zu $\text{OH}^-$ protolysiert.
-5. **Frage:** Was passiert mit dem pH-Wert eines Puffers, wenn man ihn mit dem doppelten Volumen reinem Wasser verdünnt?
-   *Antwort:* Er bleibt (in guter Näherung) konstant, da beide Konzentrationen $c(\text{A}^-)$ und $c(\text{HA})$ um denselben Faktor sinken und das Verhältnis $\frac{c(\text{A}^-)}{c(\text{HA})}$ unverändert bleibt (nur die Pufferkapazität sinkt).
-6. **Frage:** Warum kann man bei einer pH-Abnahme des Blutes (Azidose) durch schnelleres Atmen (Hyperventilation) gegensteuern?
-   *Antwort:* Durch verstärktes Abatmen sinkt $c(\text{CO}_2)$ im Blut; nach Le Chatelier verschiebt sich $\text{H}^+ + \text{HCO}_3^- \rightleftharpoons \text{H}_2\text{CO}_3 \rightleftharpoons \text{H}_2\text{O} + \text{CO}_2$ nach rechts, wodurch $\text{H}^+$-Ionen verbraucht werden und der pH wieder steigt.
+#flashcards
+
+**Was ist der Unterschied zwischen einer Säure nach Brønsted und einer Base nach Brønsted?** :: Eine Säure ist ein Protonendonator ($\text{H}^+$-Abgeber), eine Base ein Protonenakzeptor ($\text{H}^+$-Aufnehmer).
+**Warum hat eine Säure mit $pK_S = 2{,}0$ eine 100-mal grössere Säurekonstante $K_S$ als eine Säure mit $pK_S = 4{,}0$?** :: Weil die $pK_S$-Skala negativ dekadisch logarithmisch ist: $K_S = 10^{-2}$ vs. $10^{-4}$ (Faktor $10^2 = 100$).
+**Welcher pH-Wert herrscht exakt am Halbäquivalenzpunkt einer Titration einer schwachen Säure mit $\text{NaOH}$?** :: $\text{pH} = pK_S$, weil exakt die Hälfte der Säure in ihre korrespondierende Base umgewandelt wurde ($c(\text{HA}) = c(\text{A}^-) \implies \lg(1) = 0$).
+**Warum liegt der Äquivalenzpunkt bei der Titration von Essigsäure mit $\text{NaOH}$ im basischen Bereich ($\text{pH} \approx 8{,}7$)?** :: Am Äquivalenzpunkt wurde die gesamte Essigsäure in Natriumacetat umgewandelt; das Acetat-Ion ($\text{CH}_3\text{COO}^-$) ist eine schwache Base, die mit Wasser zu $\text{OH}^-$ protolysiert.
+**Was passiert mit dem pH-Wert eines Puffers, wenn man ihn mit dem doppelten Volumen reinem Wasser verdünnt?** :: Er bleibt (in guter Näherung) konstant, da beide Konzentrationen $c(\text{A}^-)$ und $c(\text{HA})$ um denselben Faktor sinken und das Verhältnis $\frac{c(\text{A}^-)}{c(\text{HA})}$ unverändert bleibt (nur die Pufferkapazität sinkt).
+**Warum kann man bei einer pH-Abnahme des Blutes (Azidose) durch schnelleres Atmen (Hyperventilation) gegensteuern?** :: Durch verstärktes Abatmen sinkt $c(\text{CO}_2)$ im Blut; nach Le Chatelier verschiebt sich $\text{H}^+ + \text{HCO}_3^- \rightleftharpoons \text{H}_2\text{CO}_3 \rightleftharpoons \text{H}_2\text{O} + \text{CO}_2$ nach rechts, wodurch $\text{H}^+$-Ionen verbraucht werden und der pH wieder steigt.
 
 ---
 

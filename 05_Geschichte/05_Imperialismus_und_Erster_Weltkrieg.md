@@ -183,22 +183,16 @@ Auf der **Pariser Friedenskonferenz (1919)** verhandelten nur die Siegermächte 
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Nenne die vier Hauptmotivgruppen des Hochimperialismus (1880–1914).
-   - **Antwort:** Wirtschaftliche (Rohstoffe, Märkte), machtpolitisch-strategische (Prestige, Seewege), innenpolitische (Sozialimperialismus) und ideologische Motive (Sozialdarwinismus, Rassismus/Sendungsbewusstsein).
-2. **Frage:** Was wurde auf der Berliner Kongokonferenz (1884/85) beschlossen?
-   - **Antwort:** Die europäischen Mächte legten Spielregeln für die koloniale Aufteilung Afrikas fest («Wettlauf um Afrika») – komplett ohne Beteiligung afrikanischer Vertreter.
-3. **Frage:** Welcher aussenpolitische Fehler Wilhelms II. 1890 ermöglichte das Bündnis zwischen Frankreich und Russland?
-   - **Antwort:** Die Nichtverlängerung von Bismarcks Rückversicherungsvertrag mit Russland.
-4. **Frage:** Welche drei Staaten bildeten 1907 die *Triple Entente*?
-   - **Antwort:** Frankreich, Grossbritannien und Russland.
-5. **Frage:** Was versteht man unter dem «Blankoscheck» vom Juli 1914?
-   - **Antwort:** Die bedingungslose Bündniszusage Deutschlands an Österreich-Ungarn nach dem Attentat von Sarajevo, auch für den Fall eines russischen Eingreifens.
-6. **Frage:** Welche zwei Ereignisse im Jahr 1917 veränderten den Verlauf des Ersten Weltkriegs grundlegend?
-   - **Antwort:** Der Kriegseintritt der USA (April 1917) und die Russischen Revolutionen (Feb./Okt. 1917, Ausscheiden Russlands im Frieden von Brest-Litowsk 1918).
-7. **Frage:** Was besagte die deutsche «Dolchstosslegende» ab 1918?
-   - **Antwort:** Die falsche Propagandabehauptung der Militärs und Rechten, das deutsche Heer sei «im Felde unbesiegt» geblieben und durch Revolutionäre/Demokraten in der Heimat «von hinten erdolcht» worden.
-8. **Frage:** Welche Stadt war ab 1920 der Sitz des Völkerbundes?
-   - **Antwort:** Genf (Schweiz).
+#flashcards
+
+**Nenne die vier Hauptmotivgruppen des Hochimperialismus (1880–1914).** :: Wirtschaftliche (Rohstoffe, Märkte), machtpolitisch-strategische (Prestige, Seewege), innenpolitische (Sozialimperialismus) und ideologische Motive (Sozialdarwinismus, Rassismus/Sendungsbewusstsein).
+**Was wurde auf der Berliner Kongokonferenz (1884/85) beschlossen?** :: Die europäischen Mächte legten Spielregeln für die koloniale Aufteilung Afrikas fest («Wettlauf um Afrika») – komplett ohne Beteiligung afrikanischer Vertreter.
+**Welcher aussenpolitische Fehler Wilhelms II. 1890 ermöglichte das Bündnis zwischen Frankreich und Russland?** :: Die Nichtverlängerung von Bismarcks Rückversicherungsvertrag mit Russland.
+**Welche drei Staaten bildeten 1907 die *Triple Entente*?** :: Frankreich, Grossbritannien und Russland.
+**Was versteht man unter dem «Blankoscheck» vom Juli 1914?** :: Die bedingungslose Bündniszusage Deutschlands an Österreich-Ungarn nach dem Attentat von Sarajevo, auch für den Fall eines russischen Eingreifens.
+**Welche zwei Ereignisse im Jahr 1917 veränderten den Verlauf des Ersten Weltkriegs grundlegend?** :: Der Kriegseintritt der USA (April 1917) und die Russischen Revolutionen (Feb./Okt. 1917, Ausscheiden Russlands im Frieden von Brest-Litowsk 1918).
+**Was besagte die deutsche «Dolchstosslegende» ab 1918?** :: Die falsche Propagandabehauptung der Militärs und Rechten, das deutsche Heer sei «im Felde unbesiegt» geblieben und durch Revolutionäre/Demokraten in der Heimat «von hinten erdolcht» worden.
+**Welche Stadt war ab 1920 der Sitz des Völkerbundes?** :: Genf (Schweiz).
 
 ---
 

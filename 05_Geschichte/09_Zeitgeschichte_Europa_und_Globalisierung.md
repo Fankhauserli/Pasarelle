@@ -174,22 +174,16 @@ Der **Nahostkonflikt** (Israelisch-Palästinensischer Konflikt) zählt zu den ko
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Welches übergeordnete politische Ziel verfolgte die Montanunion (EGKS, 1951)?
-   - **Antwort:** Dauerhafte Friedenssicherung in Europa durch gemeinsame supranationale Kontrolle der kriegswichtigen Kohle- und Stahlindustrie (Überwindung der deutsch-französischen Feindschaft).
-2. **Frage:** Wann wurde die Europäische Union (EU) formell gegründet und durch welchen Vertrag?
-   - **Antwort:** 1992 durch den Vertrag von Maastricht (in Kraft getreten 1993).
-3. **Frage:** Welches strukturelle Problem der Eurozone wurde in der Schuldenkrise ab 2010 sichtbar?
-   - **Antwort:** Eine gemeinsame Geldpolitik und Währung (Euro/EZB), aber ohne gemeinsame Fiskal-, Steuer- und Wirtschaftspolitik der Mitgliedstaaten.
-4. **Frage:** Was bedeutet der Wandel von einer *unipolaren* zu einer *multipolaren* Weltordnung seit 1991?
-   - **Antwort:** Nach dem Zerfall der UdSSR waren die USA kurzzeitig die einzige globale Supermacht (unipolar); seit ca. 2008 verteilen sich wirtschaftliche und geopolitische Macht wieder auf mehrere Zentren – v. a. USA, China, EU, Indien und Russland (multipolar).
-5. **Frage:** Welche langfristigen geopolitischen Folgen hatte der US-Irakkrieg von 2003?
-   - **Antwort:** Schwere Destabilisierung des Nahen Ostens, Stärkung des Irans, Entstehung des «Islamischen Staates» (IS) und massiver Verlust an internationaler Glaubwürdigkeit der USA.
-6. **Frage:** Was war das zentrale Ergebnis des Sechstagekriegs (1967) im Nahostkonflikt?
-   - **Antwort:** Israel besiegte die arabischen Nachbarstaaten und eroberte das Westjordanland, Ostjerusalem, den Gazastreifen, den Sinai und die Golanhöhen (Beginn der Besatzung und Siedlungspolitik).
-7. **Frage:** Worin liegt der historische Kernkonflikt in der globalen Klimapolitik zwischen Industrie- und Schwellenländern?
-   - **Antwort:** Industriestaaten verursachten den Grossteil der historischen CO₂-Emissionen; Schwellenländer (China, Indien) verursachen heute grosse Anteile, fordern aber ihr Recht auf wirtschaftliche Entwicklung und finanzielle Unterstützung ein.
-8. **Frage:** Nenne drei Haupttreiber der modernen Globalisierung seit den 1980er/90er Jahren.
-   - **Antwort:** Containertransport (sinkende Transportkosten), Internet/Digitalisierung, Fall des Eisernen Vorhangs und Liberalisierung des Welthandels (WTO 1995).
+#flashcards
+
+**Welches übergeordnete politische Ziel verfolgte die Montanunion (EGKS, 1951)?** :: Dauerhafte Friedenssicherung in Europa durch gemeinsame supranationale Kontrolle der kriegswichtigen Kohle- und Stahlindustrie (Überwindung der deutsch-französischen Feindschaft).
+**Wann wurde die Europäische Union (EU) formell gegründet und durch welchen Vertrag?** :: 1992 durch den Vertrag von Maastricht (in Kraft getreten 1993).
+**Welches strukturelle Problem der Eurozone wurde in der Schuldenkrise ab 2010 sichtbar?** :: Eine gemeinsame Geldpolitik und Währung (Euro/EZB), aber ohne gemeinsame Fiskal-, Steuer- und Wirtschaftspolitik der Mitgliedstaaten.
+**Was bedeutet der Wandel von einer *unipolaren* zu einer *multipolaren* Weltordnung seit 1991?** :: Nach dem Zerfall der UdSSR waren die USA kurzzeitig die einzige globale Supermacht (unipolar); seit ca. 2008 verteilen sich wirtschaftliche und geopolitische Macht wieder auf mehrere Zentren – v. a. USA, China, EU, Indien und Russland (multipolar).
+**Welche langfristigen geopolitischen Folgen hatte der US-Irakkrieg von 2003?** :: Schwere Destabilisierung des Nahen Ostens, Stärkung des Irans, Entstehung des «Islamischen Staates» (IS) und massiver Verlust an internationaler Glaubwürdigkeit der USA.
+**Was war das zentrale Ergebnis des Sechstagekriegs (1967) im Nahostkonflikt?** :: Israel besiegte die arabischen Nachbarstaaten und eroberte das Westjordanland, Ostjerusalem, den Gazastreifen, den Sinai und die Golanhöhen (Beginn der Besatzung und Siedlungspolitik).
+**Worin liegt der historische Kernkonflikt in der globalen Klimapolitik zwischen Industrie- und Schwellenländern?** :: Industriestaaten verursachten den Grossteil der historischen CO₂-Emissionen; Schwellenländer (China, Indien) verursachen heute grosse Anteile, fordern aber ihr Recht auf wirtschaftliche Entwicklung und finanzielle Unterstützung ein.
+**Nenne drei Haupttreiber der modernen Globalisierung seit den 1980er/90er Jahren.** :: Containertransport (sinkende Transportkosten), Internet/Digitalisierung, Fall des Eisernen Vorhangs und Liberalisierung des Welthandels (WTO 1995).
 
 ---
 

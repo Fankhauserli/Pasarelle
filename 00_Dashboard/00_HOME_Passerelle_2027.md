@@ -73,7 +73,23 @@ aliases: ["Home", "Dashboard", "Passerelle 2027"]
 - [ ] **09. – 13. August 2027:** Schriftliche Prüfungen Passerelle Sommersession 2027
 - [ ] **28. Aug – 04. Sept 2027:** Mündliche Prüfungen Passerelle Sommersession 2027
 
-### Automatische Übersicht (falls Community-Plugin *Dataview* aktiviert ist)
+### Automatischer Fortschritt pro Fach (DataviewJS)
+```dataviewjs
+const pages = dv.pages('#passerelle2027').where(p => p.chapter > 0);
+const subjects = [...new Set(pages.map(p => p.subject))].sort();
+const rows = subjects.map(sub => {
+  const sp = pages.where(p => p.subject === sub);
+  const total = sp.length;
+  const done = sp.where(p => p.status === "gemeistert").length;
+  const wip = sp.where(p => p.status === "in_arbeit" || p.status === "wiederholen").length;
+  const hrsLeft = sp.where(p => p.status !== "gemeistert").map(p => Number(p.estimated_hours) || 0).array().reduce((a, b) => a + b, 0);
+  const pct = total ? Math.round((done / total) * 100) : 0;
+  return [sub, `${done} / ${total}`, wip, `${pct}%`, `${hrsLeft} h`];
+});
+dv.table(["Fach", "Gemeistert", "In Arbeit / Wdh.", "Fortschritt", "Restaufwand"], rows);
+```
+
+### Alle Kapitel im Überblick (Dataview)
 ```dataview
 TABLE subject AS "Fach", chapter AS "Kap.", bm_gap AS "BM-Gap", status AS "Status", estimated_hours AS "Std."
 FROM #passerelle2027

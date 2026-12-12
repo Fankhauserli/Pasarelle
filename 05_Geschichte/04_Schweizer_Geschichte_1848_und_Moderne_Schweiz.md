@@ -181,22 +181,16 @@ Die Rolle der Schweiz im Zweiten Weltkrieg zählt zu den wichtigsten und prüfun
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Welches Ziel verfolgte die Helvetische Republik (1798–1803) und warum scheiterte sie?
-   - **Antwort:** Ein zentralistischer Einheitsstaat nach französischem Vorbild mit Rechtsgleichheit und ohne Untertanengebiete; sie scheiterte am Widerstand gegen den Zentralismus, wirtschaftlicher Ausbeutung durch Frankreich und inneren Aufständen.
-2. **Frage:** Welche zwei völkerrechtlich zentralen Beschlüsse fasste der Wiener Kongress 1815 für die Schweiz?
-   - **Antwort:** Anerkennung der immerwährenden bewaffneten Neutralität und Festlegung der modernen Grenzen mit 22 Kantonen (neu Genf, Wallis, Neuenburg).
-3. **Frage:** Wer war General Guillaume-Henri Dufour und was war seine historische Leistung 1847?
-   - **Antwort:** Oberbefehlshaber der eidgenössischen Truppen im Sonderbundskrieg; er führte den Krieg rasch und äusserst schonend (wenige Opfer), was die rasche Versöhnung und die Bundesstaatsgründung 1848 ermöglichte.
-4. **Frage:** Wann wurden das fakultative Referendum und die Volksinitiative auf Teilrevision eingeführt?
-   - **Antwort:** Fakultatives Referendum 1874 (Totalrevision der Bundesverfassung); Volksinitiative auf Teilrevision 1891.
-5. **Frage:** Was war die wichtigste sofortige politische Folge des Landesstreiks von 1918 (bzw. der zeitgleichen Abstimmung)?
-   - **Antwort:** Die Einführung des Proporzwahlrechts für den Nationalrat (ab 1919) sowie der 48-Stunden-Woche (1919).
-6. **Frage:** Was verstand man unter dem *Réduit national* (1940)?
-   - **Antwort:** General Guisans Verteidigungsstrategie, die Hauptkräfte der Schweizer Armee in die stark befestigten Alpen (Gotthard/Simplon) zurückzuziehen, um einen deutschen Angriff möglichst kostspielig zu machen.
-7. **Frage:** Wie setzte sich die ursprüngliche «Zauberformel» (1959–2003) im Bundesrat zusammen?
-   - **Antwort:** 2 FDP, 2 CVP, 2 SP, 1 SVP.
-8. **Frage:** Welche politische Weichenstellung erfolgte am 6. Dezember 1992?
-   - **Antwort:** Das knappe Nein des Schweizer Volkes zum EWR-Beitritt, woraufhin der Bundesrat den **Bilateralen Weg** mit der EU einschlug.
+#flashcards
+
+**Welches Ziel verfolgte die Helvetische Republik (1798–1803) und warum scheiterte sie?** :: Ein zentralistischer Einheitsstaat nach französischem Vorbild mit Rechtsgleichheit und ohne Untertanengebiete; sie scheiterte am Widerstand gegen den Zentralismus, wirtschaftlicher Ausbeutung durch Frankreich und inneren Aufständen.
+**Welche zwei völkerrechtlich zentralen Beschlüsse fasste der Wiener Kongress 1815 für die Schweiz?** :: Anerkennung der immerwährenden bewaffneten Neutralität und Festlegung der modernen Grenzen mit 22 Kantonen (neu Genf, Wallis, Neuenburg).
+**Wer war General Guillaume-Henri Dufour und was war seine historische Leistung 1847?** :: Oberbefehlshaber der eidgenössischen Truppen im Sonderbundskrieg; er führte den Krieg rasch und äusserst schonend (wenige Opfer), was die rasche Versöhnung und die Bundesstaatsgründung 1848 ermöglichte.
+**Wann wurden das fakultative Referendum und die Volksinitiative auf Teilrevision eingeführt?** :: Fakultatives Referendum 1874 (Totalrevision der Bundesverfassung); Volksinitiative auf Teilrevision 1891.
+**Was war die wichtigste sofortige politische Folge des Landesstreiks von 1918 (bzw. der zeitgleichen Abstimmung)?** :: Die Einführung des Proporzwahlrechts für den Nationalrat (ab 1919) sowie der 48-Stunden-Woche (1919).
+**Was verstand man unter dem *Réduit national* (1940)?** :: General Guisans Verteidigungsstrategie, die Hauptkräfte der Schweizer Armee in die stark befestigten Alpen (Gotthard/Simplon) zurückzuziehen, um einen deutschen Angriff möglichst kostspielig zu machen.
+**Wie setzte sich die ursprüngliche «Zauberformel» (1959–2003) im Bundesrat zusammen?** :: 2 FDP, 2 CVP, 2 SP, 1 SVP.
+**Welche politische Weichenstellung erfolgte am 6. Dezember 1992?** :: Das knappe Nein des Schweizer Volkes zum EWR-Beitritt, woraufhin der Bundesrat den **Bilateralen Weg** mit der EU einschlug.
 
 ---
 

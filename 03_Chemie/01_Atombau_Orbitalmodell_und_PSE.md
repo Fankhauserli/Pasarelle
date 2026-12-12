@@ -258,22 +258,16 @@ Entscheidend für alle Trends sind zwei Grössen:
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Worin unterscheiden sich ein homogenes Gemisch (z. B. Salzwasser) und eine chemische Verbindung (z. B. Wasser)?
-   *Antwort:* Ein homogenes Gemisch hat eine variable Zusammensetzung, keine scharfen Schmelz-/Siedepunkte und lässt sich physikalisch trennen; eine Verbindung hat eine feste stöchiometrische Zusammensetzung, konstante Kennwerte und lässt sich nur chemisch zerlegen.
-2. **Frage:** Welches Ergebnis des Rutherford-Streuversuchs bewies die Existenz eines winzigen, positiv geladenen Atomkerns?
-   *Antwort:* Fast alle $\alpha$-Teilchen durchdrangen die Goldfolie ungehindert (leerer Raum), aber sehr wenige wurden stark abgelenkt oder zurückgeworfen (Konzentration von Masse und positiver Ladung auf winzigstem Raum).
-3. **Frage:** Wie viele Orbitale und wie viele Elektronen passen maximal in die 3. Schale ($n=3$)?
-   *Antwort:* $s$ (1 Orbital), $p$ (3 Orbitale), $d$ (5 Orbitale) = 9 Orbitale $\implies$ maximal $2 \cdot 3^2 = 18$ Elektronen.
-4. **Frage:** Was besagt die Hundsche Regel?
-   *Antwort:* Energiegleiche (entartete) Orbitale werden zuerst einfach mit parallelem Spin besetzt, bevor ein Orbital doppelt besetzt wird.
-5. **Frage:** Warum hat Kalium ($Z=19$) sein letztes Elektron im $4s$- und nicht im $3d$-Orbital?
-   *Antwort:* Durch stärkere Durchdringung der inneren Schalen (geringere Abschirmung) ist das $4s$-Orbital energetisch tiefer als das $3d$-Orbital.
-6. **Frage:** Warum nimmt der Atomradius innerhalb einer Periode von links nach rechts ab, obwohl mehr Elektronen hinzukommen?
-   *Antwort:* Die Elektronen kommen in dieselbe Schale, während die Kernladungszahl $Z$ steigt; die höhere effektive Kernladung zieht die Elektronenhülle stärker an.
-7. **Frage:** Warum ist die 1. Ionisierungsenergie von Stickstoff ($[\text{He}]\,2s^2\,2p^3$) leicht höher als die von Sauerstoff ($[\text{He}]\,2s^2\,2p^4$)?
-   *Antwort:* Stickstoff besitzt eine energetisch besonders stabile, exakt halbgefüllte $2p$-Unterschale; bei Sauerstoff bewirkt die Elektronenpaarung in einem $2p$-Orbital zusätzliche Abstossung, sodass das 4. $p$-Elektron leichter entfernt wird.
-8. **Frage:** Was ist die Definition der Elektronegativität nach Pauling, und welches Element hat den höchsten Wert?
-   *Antwort:* Mass für das Bestreben eines Atoms, in einer chemischen Bindung die Bindungselektronen an sich zu ziehen. Höchster Wert: Fluor ($\text{EN} = 4{,}0$).
+#flashcards
+
+**Worin unterscheiden sich ein homogenes Gemisch (z. B. Salzwasser) und eine chemische Verbindung (z. B. Wasser)?** :: Ein homogenes Gemisch hat eine variable Zusammensetzung, keine scharfen Schmelz-/Siedepunkte und lässt sich physikalisch trennen; eine Verbindung hat eine feste stöchiometrische Zusammensetzung, konstante Kennwerte und lässt sich nur chemisch zerlegen.
+**Welches Ergebnis des Rutherford-Streuversuchs bewies die Existenz eines winzigen, positiv geladenen Atomkerns?** :: Fast alle $\alpha$-Teilchen durchdrangen die Goldfolie ungehindert (leerer Raum), aber sehr wenige wurden stark abgelenkt oder zurückgeworfen (Konzentration von Masse und positiver Ladung auf winzigstem Raum).
+**Wie viele Orbitale und wie viele Elektronen passen maximal in die 3. Schale ($n=3$)?** :: $s$ (1 Orbital), $p$ (3 Orbitale), $d$ (5 Orbitale) = 9 Orbitale $\implies$ maximal $2 \cdot 3^2 = 18$ Elektronen.
+**Was besagt die Hundsche Regel?** :: Energiegleiche (entartete) Orbitale werden zuerst einfach mit parallelem Spin besetzt, bevor ein Orbital doppelt besetzt wird.
+**Warum hat Kalium ($Z=19$) sein letztes Elektron im $4s$- und nicht im $3d$-Orbital?** :: Durch stärkere Durchdringung der inneren Schalen (geringere Abschirmung) ist das $4s$-Orbital energetisch tiefer als das $3d$-Orbital.
+**Warum nimmt der Atomradius innerhalb einer Periode von links nach rechts ab, obwohl mehr Elektronen hinzukommen?** :: Die Elektronen kommen in dieselbe Schale, während die Kernladungszahl $Z$ steigt; die höhere effektive Kernladung zieht die Elektronenhülle stärker an.
+**Warum ist die 1. Ionisierungsenergie von Stickstoff ($[\text{He}]\,2s^2\,2p^3$) leicht höher als die von Sauerstoff ($[\text{He}]\,2s^2\,2p^4$)?** :: Stickstoff besitzt eine energetisch besonders stabile, exakt halbgefüllte $2p$-Unterschale; bei Sauerstoff bewirkt die Elektronenpaarung in einem $2p$-Orbital zusätzliche Abstossung, sodass das 4. $p$-Elektron leichter entfernt wird.
+**Was ist die Definition der Elektronegativität nach Pauling, und welches Element hat den höchsten Wert?** :: Mass für das Bestreben eines Atoms, in einer chemischen Bindung die Bindungselektronen an sich zu ziehen. Höchster Wert: Fluor ($\text{EN} = 4{,}0$).
 
 ---
 

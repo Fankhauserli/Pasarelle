@@ -230,18 +230,14 @@ $$(x - m_1)^2 + (y - m_2)^2 + (z - m_3)^2 = r^2$$
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Woran erkennt man sofort, ob zwei Vektoren orthogonal (senkrecht) zueinander sind?
-   - *Antwort:* Ihr Skalarprodukt ist gleich $0$: $\vec{a} \cdot \vec{b} = 0$.
-2. **Frage:** Was liefert der Betrag des Kreuzprodukts $|\vec{a} \times \vec{b}|$ geometrisch?
-   - *Antwort:* Den Flächeninhalt des von $\vec{a}$ und $\vec{b}$ aufgespannten Parallelogramms (und die Hälfte davon ist die Dreiecksfläche).
-3. **Frage:** Warum steht in der Schnittwinkelformel zwischen Gerade und Ebene $\sin\alpha$ statt $\cos\alpha$?
-   - *Antwort:* Weil wir den Winkel zwischen dem Richtungsvektor $\vec{v}$ und dem **Normalenvektor** $\vec{n}$ (der senkrecht auf der Ebene steht) berechnen. Der gesuchte Winkel zur Ebene ist der Komplementärwinkel $90^\circ - \beta$, und $\cos(90^\circ - \alpha) = \sin\alpha$.
-4. **Frage:** Was bedeutet es, wenn zwei Geraden im Raum «windschief» sind?
-   - *Antwort:* Sie sind nicht parallel und haben keinen gemeinsamen Schnittpunkt (sie liegen in keiner gemeinsamen Ebene – dies ist erst ab dem $\mathbb{R}^3$ möglich).
-5. **Frage:** Wie berechnet man den Schnittkreisradius $r_K$, wenn eine Ebene eine Kugel (Radius $r$) im Abstand $d < r$ schneidet?
-   - *Antwort:* Nach dem Satz des Pythagoras gilt $r_K = \sqrt{r^2 - d^2}$.
-6. **Frage:** Wofür nutzt man das Spatprodukt $(\vec{a} \times \vec{b}) \cdot \vec{c}$?
-   - *Antwort:* Sein Betrag ist das Volumen des von $\vec{a}, \vec{b}, \vec{c}$ aufgespannten Spats (und $\frac{1}{6}$ davon das Volumen des Tetraeders). Ist es $0$, sind die drei Vektoren komplanar (linear abhängig).
+#flashcards
+
+**Woran erkennt man sofort, ob zwei Vektoren orthogonal (senkrecht) zueinander sind?** :: Ihr Skalarprodukt ist gleich $0$: $\vec{a} \cdot \vec{b} = 0$.
+**Was liefert der Betrag des Kreuzprodukts $|\vec{a} \times \vec{b}|$ geometrisch?** :: Den Flächeninhalt des von $\vec{a}$ und $\vec{b}$ aufgespannten Parallelogramms (und die Hälfte davon ist die Dreiecksfläche).
+**Warum steht in der Schnittwinkelformel zwischen Gerade und Ebene $\sin\alpha$ statt $\cos\alpha$?** :: Weil wir den Winkel zwischen dem Richtungsvektor $\vec{v}$ und dem **Normalenvektor** $\vec{n}$ (der senkrecht auf der Ebene steht) berechnen. Der gesuchte Winkel zur Ebene ist der Komplementärwinkel $90^\circ - \beta$, und $\cos(90^\circ - \alpha) = \sin\alpha$.
+**Was bedeutet es, wenn zwei Geraden im Raum «windschief» sind?** :: Sie sind nicht parallel und haben keinen gemeinsamen Schnittpunkt (sie liegen in keiner gemeinsamen Ebene – dies ist erst ab dem $\mathbb{R}^3$ möglich).
+**Wie berechnet man den Schnittkreisradius $r_K$, wenn eine Ebene eine Kugel (Radius $r$) im Abstand $d < r$ schneidet?** :: Nach dem Satz des Pythagoras gilt $r_K = \sqrt{r^2 - d^2}$.
+**Wofür nutzt man das Spatprodukt $(\vec{a} \times \vec{b}) \cdot \vec{c}$?** :: Sein Betrag ist das Volumen des von $\vec{a}, \vec{b}, \vec{c}$ aufgespannten Spats (und $\frac{1}{6}$ davon das Volumen des Tetraeders). Ist es $0$, sind die drei Vektoren komplanar (linear abhängig).
 
 ---
 

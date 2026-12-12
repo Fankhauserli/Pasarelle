@@ -327,22 +327,16 @@ After verbs/adjectives of demand, recommendation, or urgency (*insist, demand, s
 
 ## Active Recall (Selbsttest)
 
-1. **What is the grammatical difference between *didn't need to do* and *needn't have done*?**
-   *Answer:* *Didn't need to do* means something wasn't necessary (so you usually didn't do it). *Needn't have done* means you **did** it, even though it turned out to be unnecessary.
-2. **When is it forbidden to use the relative pronoun *that*?**
-   *Answer:* In non-defining relative clauses (after a comma) and directly after a preposition (use *which/whom*, not *in that* as a relative).
-3. **Form a Mixed Conditional (Type 3 + Type 2) and explain its time reference.**
-   *Answer:* `If + Past Perfect, ... would + V1`. It connects an unreal **past condition** to an unreal **present result** (e.g., *If I had moved to London, I would live there now*).
-4. **Why is the sentence *"Having read the report, the flaws were obvious"* grammatically incorrect?**
-   *Answer:* It is a **dangling participle**. The subject of the main clause (*the flaws*) did not read the report. Fix: *Having read the report, **we** found the flaws obvious.*
-5. **What is the difference between *I stopped smoking* and *I stopped to smoke*?**
-   *Answer:* *Stopped smoking* = quit the habit permanently/completely. *Stopped to smoke* = paused another activity in order to smoke a cigarette.
-6. **How do you invert a Type 3 conditional without *if*?**
-   *Answer:* Drop *if* and front *Had*: *Had they acted earlier, the disaster would have been prevented.*
-7. **Which auxiliary verb is used for past negative logical deduction (impossibility)?**
-   *Answer:* `can't have + V3` or `couldn't have + V3` (NEVER *mustn't have*!).
-8. **Why is *"The society must protect the environment"* partly wrong in English?**
-   *Answer:* *Society* (general abstract noun) takes **no article** (*Ø Society*). (*The environment* is an established fixed phrase referring to our planet's natural world, so *the* is correct there.)
+#flashcards
+
+**What is the grammatical difference between *didn't need to do* and *needn't have done*?** :: *Didn't need to do* means something wasn't necessary (so you usually didn't do it). *Needn't have done* means you **did** it, even though it turned out to be unnecessary.
+**When is it forbidden to use the relative pronoun *that*?** :: In non-defining relative clauses (after a comma) and directly after a preposition (use *which/whom*, not *in that* as a relative).
+**Form a Mixed Conditional (Type 3 + Type 2) and explain its time reference.** :: `If + Past Perfect, ... would + V1`. It connects an unreal **past condition** to an unreal **present result** (e.g., *If I had moved to London, I would live there now*).
+**Why is the sentence *"Having read the report, the flaws were obvious"* grammatically incorrect?** :: It is a **dangling participle**. The subject of the main clause (*the flaws*) did not read the report. Fix: *Having read the report, **we** found the flaws obvious.*
+**What is the difference between *I stopped smoking* and *I stopped to smoke*?** :: *Stopped smoking* = quit the habit permanently/completely. *Stopped to smoke* = paused another activity in order to smoke a cigarette.
+**How do you invert a Type 3 conditional without *if*?** :: Drop *if* and front *Had*: *Had they acted earlier, the disaster would have been prevented.*
+**Which auxiliary verb is used for past negative logical deduction (impossibility)?** :: `can't have + V3` or `couldn't have + V3` (NEVER *mustn't have*!).
+**Why is *"The society must protect the environment"* partly wrong in English?** :: *Society* (general abstract noun) takes **no article** (*Ø Society*). (*The environment* is an established fixed phrase referring to our planet's natural world, so *the* is correct there.)
 
 ---
 

@@ -213,18 +213,14 @@ $$\eta = \frac{m_{\text{tatsächlich}}}{m_{\text{theoretisch}}} \cdot 100\,\% = 
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Wie viele Sauerstoffatome sind in $0{,}5\,\text{mol}$ $\text{H}_2\text{SO}_4$ enthalten?
-   *Antwort:* Pro Molekül 4 O-Atome $\implies n(\text{O}) = 4 \cdot 0{,}5 = 2\,\text{mol} \implies N(\text{O}) = 2 \cdot 6{,}022\cdot 10^{23} = 1{,}204\cdot 10^{24}$ O-Atome.
-2. **Frage:** Warum haben $1\,\text{mol}\,\text{H}_2$ und $1\,\text{mol}\,\text{CO}_2$ bei gleichen $p, T$-Bedingungen dasselbe Gasvolumen, obwohl $\text{CO}_2$ 22-mal schwerer ist?
-   *Antwort:* In idealen Gasen ist der Abstand zwischen den Molekülen riesig im Vergleich zur Molekülgrösse; das Volumen wird daher nur durch die Teilchenzahl $n$, Temperatur $T$ und Druck $p$ bestimmt (Satz von Avogadro).
-3. **Frage:** Welche 7 Elemente treten elementar immer als zweiatomige Moleküle auf?
-   *Antwort:* $\text{H}_2, \text{O}_2, \text{F}_2, \text{Br}_2, \text{I}_2, \text{N}_2, \text{Cl}_2$ (HOFBrINCl).
-4. **Frage:** Wie findet man rechnerisch den limitierenden Reaktanden heraus?
-   *Antwort:* Man teilt die vorhandene Stoffmenge $n$ jedes Edukts durch dessen stöchiometrischen Koeffizienten in der ausgeglichenen Gleichung; der kleinste Quotient gehört zum limitierenden Reaktanden.
-5. **Frage:** Was bleibt beim Verdünnen einer Lösung mit reinem Wasser konstant?
-   *Antwort:* Die Stoffmenge $n$ des gelösten Stoffes ($n_1 = n_2 \implies c_1 V_1 = c_2 V_2$).
-6. **Frage:** Welche Einheitenkombinationen funktionieren mit $R = 8{,}314\,\text{J}\,\text{mol}^{-1}\,\text{K}^{-1}$ in $pV = nRT$?
-   *Antwort:* $p$ in $\text{Pa}$ und $V$ in $\text{m}^3$, ODER $p$ in $\text{kPa}$ und $V$ in $\text{L}$ (und $T$ stets in $\text{K}$).
+#flashcards
+
+**Wie viele Sauerstoffatome sind in $0{,}5\,\text{mol}$ $\text{H}_2\text{SO}_4$ enthalten?** :: Pro Molekül 4 O-Atome $\implies n(\text{O}) = 4 \cdot 0{,}5 = 2\,\text{mol} \implies N(\text{O}) = 2 \cdot 6{,}022\cdot 10^{23} = 1{,}204\cdot 10^{24}$ O-Atome.
+**Warum haben $1\,\text{mol}\,\text{H}_2$ und $1\,\text{mol}\,\text{CO}_2$ bei gleichen $p, T$-Bedingungen dasselbe Gasvolumen, obwohl $\text{CO}_2$ 22-mal schwerer ist?** :: In idealen Gasen ist der Abstand zwischen den Molekülen riesig im Vergleich zur Molekülgrösse; das Volumen wird daher nur durch die Teilchenzahl $n$, Temperatur $T$ und Druck $p$ bestimmt (Satz von Avogadro).
+**Welche 7 Elemente treten elementar immer als zweiatomige Moleküle auf?** :: $\text{H}_2, \text{O}_2, \text{F}_2, \text{Br}_2, \text{I}_2, \text{N}_2, \text{Cl}_2$ (HOFBrINCl).
+**Wie findet man rechnerisch den limitierenden Reaktanden heraus?** :: Man teilt die vorhandene Stoffmenge $n$ jedes Edukts durch dessen stöchiometrischen Koeffizienten in der ausgeglichenen Gleichung; der kleinste Quotient gehört zum limitierenden Reaktanden.
+**Was bleibt beim Verdünnen einer Lösung mit reinem Wasser konstant?** :: Die Stoffmenge $n$ des gelösten Stoffes ($n_1 = n_2 \implies c_1 V_1 = c_2 V_2$).
+**Welche Einheitenkombinationen funktionieren mit $R = 8{,}314\,\text{J}\,\text{mol}^{-1}\,\text{K}^{-1}$ in $pV = nRT$?** :: $p$ in $\text{Pa}$ und $V$ in $\text{m}^3$, ODER $p$ in $\text{kPa}$ und $V$ in $\text{L}$ (und $T$ stets in $\text{K}$).
 
 ---
 

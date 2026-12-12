@@ -217,20 +217,15 @@ A summary condenses a source text to **25%–33% of its original length** (typic
 
 ## Active Recall (Selbsttest)
 
-1. **What are the three components of a strong academic essay introduction?**
-   *Answer:* (1) Hook / lead-in, (2) Context / problem definition, (3) Clear, debatable Thesis Statement.
-2. **What does the acronym PEEL stand for in body paragraph construction?**
-   *Answer:* **P**oint (topic sentence), **E**xplanation, **E**vidence/Example, **L**ink (back to thesis or to next paragraph).
-3. **Which grammatical tense must always be used when writing a Summary?**
-   *Answer:* **Present Simple** (*the author argues, emphasizes, concludes*), even when summarizing past events.
-4. **Why is *"AI increases output, however, it eliminates jobs"* grammatically incorrect?**
-   *Answer:* It is a **comma splice**. *However* is a conjunctive adverb, not a coordinating conjunction; it requires a **semicolon** (`; however,`) or a **full stop** (`. However,`).
-5. **What is the difference between *On the other hand* and *On the contrary*?**
-   *Answer:* *On the other hand* presents an alternative/contrasting aspect; *On the contrary* directly negates and contradicts a preceding negative statement.
-6. **What should you NEVER include in a summary?**
-   *Answer:* Personal opinions, direct quotations, minor examples/anecdotes, rhetorical questions, and external facts not found in the source text.
-7. **How should you allocate your 180 minutes in the written Passerelle English exam?**
-   *Answer:* Roughly 65–75 min for Reading Comprehension/Use of English, 15 min for Essay Planning, 70–75 min for Drafting, and 15–20 min for Proofreading.
+#flashcards
+
+**What are the three components of a strong academic essay introduction?** :: (1) Hook / lead-in, (2) Context / problem definition, (3) Clear, debatable Thesis Statement.
+**What does the acronym PEEL stand for in body paragraph construction?** :: **P**oint (topic sentence), **E**xplanation, **E**vidence/Example, **L**ink (back to thesis or to next paragraph).
+**Which grammatical tense must always be used when writing a Summary?** :: **Present Simple** (*the author argues, emphasizes, concludes*), even when summarizing past events.
+**Why is *"AI increases output, however, it eliminates jobs"* grammatically incorrect?** :: It is a **comma splice**. *However* is a conjunctive adverb, not a coordinating conjunction; it requires a **semicolon** (`; however,`) or a **full stop** (`. However,`).
+**What is the difference between *On the other hand* and *On the contrary*?** :: *On the other hand* presents an alternative/contrasting aspect; *On the contrary* directly negates and contradicts a preceding negative statement.
+**What should you NEVER include in a summary?** :: Personal opinions, direct quotations, minor examples/anecdotes, rhetorical questions, and external facts not found in the source text.
+**How should you allocate your 180 minutes in the written Passerelle English exam?** :: Roughly 65–75 min for Reading Comprehension/Use of English, 15 min for Essay Planning, 70–75 min for Drafting, and 15–20 min for Proofreading.
 
 ---
 

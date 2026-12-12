@@ -212,18 +212,14 @@ Verzehnfacht man die Übertragungsspannung $U$, sinkt der Strom $I$ auf $1/10$ u
 
 ## Active Recall (Selbsttest)
 
-1. **Frage:** Warum ändert die Lorentzkraft niemals die kinetische Energie eines geladenen Teilchens im reinen Magnetfeld?
-   **Antwort:** Weil $\vec{F}_L$ stets senkrecht auf der Geschwindigkeit $\vec{v}$ steht und somit keine mechanische Arbeit verrichtet ($W = \vec{F}_L \cdot \vec{s} = 0$).
-2. **Frage:** Welche Bedingung muss im Wien-Filter erfüllt sein, damit ein geladenes Teilchen unabgelenkt passiert?
-   **Antwort:** $F_{\text{el}} = F_L \implies qE = qvB \implies v = E/B$ (unabhängig von $q$ und $m$).
-3. **Frage:** Was besagt die Lenzsche Regel und auf welchem fundamentalen Prinzip beruht sie?
-   **Antwort:** Ein Induktionsstrom ist stets so gerichtet, dass sein Magnetfeld der Ursache seiner Entstehung entgegenwirkt. Sie ist eine direkte Folge des **Energieerhaltungssatzes**.
-4. **Frage:** Auf welche drei Arten kann man den magnetischen Fluss $\Phi = B \cdot A \cdot \cos\varphi$ ändern, um eine Spannung zu induzieren?
-   **Antwort:** Änderung der Flussdichte $B(t)$, Änderung der durchsetzten Fläche $A(t)$ oder Änderung des Winkels $\varphi(t)$ (Rotation).
-5. **Frage:** Wie hängen Scheitelspannung $\hat{U}$ und Effektivspannung $U_{\text{eff}}$ bei sinusförmigem Wechselstrom zusammen?
-   **Antwort:** $U_{\text{eff}} = \hat{U} / \sqrt{2}$ (bei $230\text{ V}$ Netzspannung beträgt $\hat{U} \approx 325\text{ V}$).
-6. **Frage:** Warum wird elektrische Energie über weite Strecken mit sehr hoher Spannung transportiert?
-   **Antwort:** Bei gegebener Leistung $P = UI$ sinkt der Strom $I$ proportional zu $1/U$, wodurch die ohmschen Leitungsverluste $P_V = I^2 R_L$ quadratisch ($1/U^2$) abnehmen.
+#flashcards
+
+**Warum ändert die Lorentzkraft niemals die kinetische Energie eines geladenen Teilchens im reinen Magnetfeld?** :: Weil $\vec{F}_L$ stets senkrecht auf der Geschwindigkeit $\vec{v}$ steht und somit keine mechanische Arbeit verrichtet ($W = \vec{F}_L \cdot \vec{s} = 0$).
+**Welche Bedingung muss im Wien-Filter erfüllt sein, damit ein geladenes Teilchen unabgelenkt passiert?** :: $F_{\text{el}} = F_L \implies qE = qvB \implies v = E/B$ (unabhängig von $q$ und $m$).
+**Was besagt die Lenzsche Regel und auf welchem fundamentalen Prinzip beruht sie?** :: Ein Induktionsstrom ist stets so gerichtet, dass sein Magnetfeld der Ursache seiner Entstehung entgegenwirkt. Sie ist eine direkte Folge des **Energieerhaltungssatzes**.
+**Auf welche drei Arten kann man den magnetischen Fluss $\Phi = B \cdot A \cdot \cos\varphi$ ändern, um eine Spannung zu induzieren?** :: Änderung der Flussdichte $B(t)$, Änderung der durchsetzten Fläche $A(t)$ oder Änderung des Winkels $\varphi(t)$ (Rotation).
+**Wie hängen Scheitelspannung $\hat{U}$ und Effektivspannung $U_{\text{eff}}$ bei sinusförmigem Wechselstrom zusammen?** :: $U_{\text{eff}} = \hat{U} / \sqrt{2}$ (bei $230\text{ V}$ Netzspannung beträgt $\hat{U} \approx 325\text{ V}$).
+**Warum wird elektrische Energie über weite Strecken mit sehr hoher Spannung transportiert?** :: Bei gegebener Leistung $P = UI$ sinkt der Strom $I$ proportional zu $1/U$, wodurch die ohmschen Leitungsverluste $P_V = I^2 R_L$ quadratisch ($1/U^2$) abnehmen.
 
 ---
 

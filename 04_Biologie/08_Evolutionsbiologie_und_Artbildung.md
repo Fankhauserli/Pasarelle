@@ -198,20 +198,15 @@ flowchart LR
 
 ## 🧠 Active Recall (Selbsttest)
 
-1. **Frage:** Worin liegt der zentrale Denkfehler in Lamarcks Evolutionstheorie?
-   - *Antwort:* Lamarck nahm an, dass sich Organismen aktiv anpassen und *im Leben erworbene Eigenschaften* an ihre Nachkommen vererben (tatsächlich werden nur Veränderungen in der DNA der Keimzellen vererbt).
-2. **Frage:** Definiere "Evolution" im Sinne der Synthetischen Evolutionstheorie.
-   - *Antwort:* Die Veränderung der Allelhäufigkeiten im Genpool einer Population über Generationen.
-3. **Frage:** Was ist der Unterschied zwischen Homologie und Analogie?
-   - *Antwort:* **Homologie:** gleicher evolutionärer Ursprung (Grundbauplan), oft verschiedene Funktion (Divergenz). **Analogie:** kein gemeinsamer Ursprung, aber gleiche Funktion/Form durch ähnliche Umweltanforderungen (Konvergenz).
-4. **Frage:** Welcher der 5 Evolutionsfaktoren ist der einzige *gerichtete* Faktor?
-   - *Antwort:* Die **Selektion** (Mutation und Gendrift sind rein zufällig!).
-5. **Frage:** Was ist der Unterschied zwischen Flaschenhalseffekt und Gründereffekt?
-   - *Antwort:* Beides sind Formen der **Gendrift**: Beim Flaschenhalseffekt überleben wenige Tiere eine Katastrophe am selben Ort; beim Gründereffekt wandern wenige Tiere ab und besiedeln einen neuen Lebensraum.
-6. **Frage:** Wofür stehen $p^2$, $2pq$ und $q^2$ in der Hardy-Weinberg-Gleichung?
-   - *Antwort:* $p^2$ = Anteil homozygot Dominant ($AA$), $2pq$ = Anteil Heterozygot ($Aa$), $q^2$ = Anteil homozygot Rezessiv ($aa$).
-7. **Frage:** Was versteht man unter adaptiver Radiation?
-   - *Antwort:* Die rasche Aufspaltung einer Stammart in viele neue, auf unterschiedliche ökologische Nischen spezialisierte Arten (z. B. Darwinfinken).
+#flashcards
+
+**Worin liegt der zentrale Denkfehler in Lamarcks Evolutionstheorie?** :: Lamarck nahm an, dass sich Organismen aktiv anpassen und *im Leben erworbene Eigenschaften* an ihre Nachkommen vererben (tatsächlich werden nur Veränderungen in der DNA der Keimzellen vererbt).
+**Definiere "Evolution" im Sinne der Synthetischen Evolutionstheorie.** :: Die Veränderung der Allelhäufigkeiten im Genpool einer Population über Generationen.
+**Was ist der Unterschied zwischen Homologie und Analogie?** :: **Homologie:** gleicher evolutionärer Ursprung (Grundbauplan), oft verschiedene Funktion (Divergenz). **Analogie:** kein gemeinsamer Ursprung, aber gleiche Funktion/Form durch ähnliche Umweltanforderungen (Konvergenz).
+**Welcher der 5 Evolutionsfaktoren ist der einzige *gerichtete* Faktor?** :: Die **Selektion** (Mutation und Gendrift sind rein zufällig!).
+**Was ist der Unterschied zwischen Flaschenhalseffekt und Gründereffekt?** :: Beides sind Formen der **Gendrift**: Beim Flaschenhalseffekt überleben wenige Tiere eine Katastrophe am selben Ort; beim Gründereffekt wandern wenige Tiere ab und besiedeln einen neuen Lebensraum.
+**Wofür stehen $p^2$, $2pq$ und $q^2$ in der Hardy-Weinberg-Gleichung?** :: $p^2$ = Anteil homozygot Dominant ($AA$), $2pq$ = Anteil Heterozygot ($Aa$), $q^2$ = Anteil homozygot Rezessiv ($aa$).
+**Was versteht man unter adaptiver Radiation?** :: Die rasche Aufspaltung einer Stammart in viele neue, auf unterschiedliche ökologische Nischen spezialisierte Arten (z. B. Darwinfinken).
 
 ---
 

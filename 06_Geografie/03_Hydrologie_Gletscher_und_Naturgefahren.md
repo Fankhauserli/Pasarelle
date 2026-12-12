@@ -213,22 +213,16 @@ $$\text{Risiko} = \text{Eintrittswahrscheinlichkeit} \times \text{Schadensausmas
 
 ## 🧠 Active Recall (Selbsttest)
 
-1. **Wie viel Prozent des globalen Wassers ist leicht zugängliches Süsswasser (Flüsse/Seen)?**
-   > Weniger als 1 % des Süsswassers (also unter 0,03 % des gesamten Weltwassers); 97,5 % ist Salzwasser, und vom Süsswasser sind ~69 % Eis und ~30 % Grundwasser.
-2. **Wie lautet die Wasserbilanzgleichung und was bedeutet $\Delta S < 0$?**
-   > $N = A + V + \Delta S$. $\Delta S < 0$ bedeutet Speicheraufbrauch (z. B. Abschmelzen von Gletschern oder Übernutzung von Grundwasser).
-3. **Wann hat ein glaziales, wann ein nivales und wann ein pluviales Abflussregime sein Maximum?**
-   > Glazial: Juli/August (Gletscherschmelze); Nival: Mai/Juni (Schneeschmelze); Pluvial: Winter/Vorfrühling (Regen & geringe Verdunstung).
-4. **Was trennt die Gleichgewichtslinie (ELA) auf einem Gletscher?**
-   > Sie trennt das obere **Nährgebiet** (Akkumulation > Ablation) vom unteren **Zehrgebiet** (Ablation > Akkumulation).
-5. **Was treibt die thermohaline Zirkulation (AMOC) im Nordatlantik an?**
-   > Hohe Dichte durch starke Abkühlung und hohen Salzgehalt (beim Gefrieren von Meereis bleibt Salz im Wasser zurück) $\rightarrow$ Absinken von Tiefenwasser.
-6. **Welcher Sektor verbraucht weltweit rund 70 % des entnommenen Süsswassers?**
-   > Die Landwirtschaft (v. a. Bewässerung).
-7. **Warum ist der Schutzwald eine der wichtigsten Massnahmen gegen Naturgefahren in den Alpen?**
-   > Er bremst Steinschlag, verhindert den Anriss von Lawinen, speichert Regenwasser und stabilisiert Hänge mit seinen Wurzeln gegen Erosion und Rutschungen.
-8. **Wie lautet die Grundformel für Risiko im Naturgefahrenmanagement?**
-   > $\text{Risiko} = \text{Eintrittswahrscheinlichkeit} \times \text{Schadensausmass}$.
+#flashcards
+
+**Wie viel Prozent des globalen Wassers ist leicht zugängliches Süsswasser (Flüsse/Seen)?** :: Weniger als 1 % des Süsswassers (also unter 0,03 % des gesamten Weltwassers); 97,5 % ist Salzwasser, und vom Süsswasser sind ~69 % Eis und ~30 % Grundwasser.
+**Wie lautet die Wasserbilanzgleichung und was bedeutet $\Delta S < 0$?** :: $N = A + V + \Delta S$. $\Delta S < 0$ bedeutet Speicheraufbrauch (z. B. Abschmelzen von Gletschern oder Übernutzung von Grundwasser).
+**Wann hat ein glaziales, wann ein nivales und wann ein pluviales Abflussregime sein Maximum?** :: Glazial: Juli/August (Gletscherschmelze); Nival: Mai/Juni (Schneeschmelze); Pluvial: Winter/Vorfrühling (Regen & geringe Verdunstung).
+**Was trennt die Gleichgewichtslinie (ELA) auf einem Gletscher?** :: Sie trennt das obere **Nährgebiet** (Akkumulation > Ablation) vom unteren **Zehrgebiet** (Ablation > Akkumulation).
+**Was treibt die thermohaline Zirkulation (AMOC) im Nordatlantik an?** :: Hohe Dichte durch starke Abkühlung und hohen Salzgehalt (beim Gefrieren von Meereis bleibt Salz im Wasser zurück) $\rightarrow$ Absinken von Tiefenwasser.
+**Welcher Sektor verbraucht weltweit rund 70 % des entnommenen Süsswassers?** :: Die Landwirtschaft (v. a. Bewässerung).
+**Warum ist der Schutzwald eine der wichtigsten Massnahmen gegen Naturgefahren in den Alpen?** :: Er bremst Steinschlag, verhindert den Anriss von Lawinen, speichert Regenwasser und stabilisiert Hänge mit seinen Wurzeln gegen Erosion und Rutschungen.
+**Wie lautet die Grundformel für Risiko im Naturgefahrenmanagement?** :: $\text{Risiko} = \text{Eintrittswahrscheinlichkeit} \times \text{Schadensausmass}$.
 
 ---
 
