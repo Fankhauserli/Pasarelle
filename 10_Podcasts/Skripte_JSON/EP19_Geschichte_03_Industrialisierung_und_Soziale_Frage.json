@@ -1,0 +1,330 @@
+[
+  {
+    "speaker": "LINA",
+    "text": "Willkommen zurück zu Passerelle auf die Ohren! Stell dir vor, Alex, wir schreiben das Jahr siebzehnhundertfünfundsiebzig in England. Ein Bergwerksbesitzer will Grundwasser aus seiner Kohlengrube pumpen und lässt dafür fünfzig Pferde im Kreis laufen."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Klingt nach einem ziemlich traurigen Karussell mit extrem schlechtem Wirkungsgrad. Und lass mich raten: Jetzt betritt ein schottischer Tüftler die Bühne?"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Genau, James Watt! Und weil ihm kein Mensch glaubte, wie stark seine verbesserte Dampfmaschine war, erfand er mal eben eine geniale Marketing-Einheit: die Pferdestärke! Er rechnete vor, wie viele echte Pferde eine einzige Maschine ersetzt."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Das ist genial! Der Erfinder der Dampfmaschine war also gleichzeitig der erste echte Tech-Marketer der Geschichte. Und damit hat er die Welt komplett auf den Kopf gestellt!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Absolut! Heute knacken wir Geschichte Kapitel drei: die Industrialisierung und die Soziale Frage. Von der englischen Kohlengrube über den faszinierenden Sonderfall Schweiz bis zu Karl Marx, Bismarck und unserem legendären Fabrikgesetz."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Als Techniker kenne ich Dampfmaschinen und Strom natürlich gut, aber an der Passerelle zählt die Gesellschafts- und Wirtschaftsgeschichte. Also legen wir los mit der klassischen Prüfungsfrage: Warum startete die Industrielle Revolution ab zirka siebzehnhundertsechzig ausgerechnet in Grossbritannien?"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Zuerst die Definition: Die Industrielle Revolution war der Übergang von einer handwerklich-agrarischen Welt, die an Muskel-, Wasser- und Windkraft hing, hin zu einer maschinellen Industriegesellschaft mit fossiler Energie. Und Grossbritannien zog damals den absoluten Sechser im Lotto."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Erzähl mir von diesem perfekten Bündel an Voraussetzungen! Was war der erste Dominostein, der alles ins Rollen brachte?"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Nummer eins: die Agrarrevolution und die sogenannten Enclosures, also Einhegungen. Durch besseren Fruchtwechsel und neue Geräte produzierten weniger Bauern plötzlich viel mehr Essen. Gleichzeitig wurden gemeinsame Dorfwiesen, die Allmende, eingezäunt und privatisiert."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Das heisst, tausende Kleinbauern verloren ihre Lebensgrundlage auf dem Land, zogen in die Städte und wurden zu billigen Lohnarbeitern! Plus die wachsende Bevölkerung brauchte natürlich auch neue Produkte."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Bingo! Nummer zwei war nämlich das rasante Bevölkerungswachstum durch sinkende Sterberaten bei hohen Geburtenraten. Das lieferte gleichzeitig billige Arbeitskräfte und einen riesigen Absatzmarkt."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Und Nummer drei liegt unter der Erde: Grossbritannien sass buchstäblich auf riesigen Vorkommen an Steinkohle und Eisenerz, oft direkt nebeneinander! Dazu kurze Wege zum Meer, schiffbare Flüsse und neue Kanäle."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Richtig! Nummer vier war das gigantische Kolonialreich. Der weltweite Handel, und leider auch der grausame transatlantische Dreiecks- und Sklavenhandel, spülte gewaltiges Kapital nach London und lieferte billige Baumwolle für die Fabriken."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Und politisch waren die Briten dem Rest Europas damals ja auch meilenweit voraus, oder?"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Ja, Nummer fünf sind die politischen Rahmenbedingungen! Seit der Glorious Revolution von sechzehnhundertachtundachtzig gab es ein starkes Parlament mit Wirtschaftsbürgertum, keine Binnenzölle, Gewerbefreiheit und ein strenges Patentrecht. Erfinder konnten endlich reich werden, statt einfach beklaut zu werden!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Kein Wunder, dass plötzlich alle wie wild tüftelten! Lass uns die technischen Leitsektoren als Nummer sechs durchgehen. Zuerst explodierte die Textilindustrie, stimmt es?"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Ja! Siebzehnhundertvierundsechzig erfand James Hargreaves die Spinnmaschine Spinning Jenny, und siebzehnhundertfünfundachtzig kam der mechanische Webstuhl dazu. Und dann kam James Watt mit seiner siebzehnhundertneunundsechzig entscheidend verbesserten Dampfmaschine."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Mein Thermodynamik-Herz jubelt! Durch seinen separaten Kondensator schoss der Wirkungsgrad hoch, und Wärme wurde effizient in mechanische Arbeit verwandelt. Das Allerwichtigste für die Geschichte: Fabriken mussten nicht mehr an Flüssen kleben, sondern konnten überall bei Kohle und Städten gebaut werden!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Genau! Zusammen mit der neuen Eisen- und Stahlproduktion mit Steinkohlekoks statt Holzkohle, später dem Puddel- und Bessemer-Verfahren, entstand ab achtzehnhundertfünfundzwanzig der nächste Turbo: George Stephensons Eisenbahn!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Fun Fact dazu: Als die ersten Züge mit unglaublichen dreissig Kilometern pro Stunde durch England ratterten, warnten manche Ärzte allen Ernstes, die hohe Geschwindigkeit würde den Passagieren das Gehirn zerrütten und Kühe neben den Gleisen würden keine Milch mehr geben!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Haha, die gute alte Technikpanik! Dabei war die Eisenbahn der ultimative Konjunkturmotor für Kohle, Stahl und Maschinenbau. Merk dir für Grossbritannien unsere erste Eselsbrücke, die KAK-P-Kette: Kohle, Agrarrevolution, Kolonialkapital und Patentrecht!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Kohle, Agrarrevolution, Kolonialkapital und Patentrecht, das sitzt! Auf dem europäischen Festland ging es dann erst verzögert los, oder? Belgien ab achtzehnhundert, Frankreich ab achtzehnhundertzwanzig und Deutschland ab achtzehnhundertfünfunddreissig nach dem Deutschen Zollverein von achtzehnhundertvierunddreissig."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Und jetzt kommt mein absoluter Lieblings-Plot-Twist für die Passerelle: der Sonderfall Schweiz! Schau dir die Schweiz um achtzehnhundert an: null Steinkohle, kaum Eisenerz, kein Zugang zum Meer. Eigentlich totale Loser-Bedingungen für eine Industriemacht, oder?"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Absolut! Und trotzdem gehörte die Schweiz zu den am frühesten industrialisierten Ländern ganz Europas. Wie zur Hölle haben wir das geschafft?"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Erstens durch die Proto-Industrialisierung! Schon im achtzehnten Jahrhundert gab es in der Ostschweiz, im Zürcher Oberland, im Aargau und im Jura ein dichtes Netz an Heimarbeit für Textilien und Uhren. Kapital und unternehmerisches Know-how waren also schon da."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Und als Energieersatz für die fehlende Kohle hatten wir unsere Alpenflüsse und Bäche! Mechanische Wasserkraft erst für Spinnereien und später für Elektrizität, die sogenannte weisse Kohle."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Genau! Drittens mussten wir Rohstoffe teuer importieren, also spezialisierte sich die Schweiz klug auf extrem hochwertige Nischen: Textilmaschinen von Escher Wyss, Sulzer und Rieter, Uhren im Jura und später Lebensmittel wie Nestlé und Schokolade."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Apropos Essen und Eisenbahn: Achtzehnhundertsiebenundvierzig fuhr die erste Schweizer Eisenbahn von Zürich nach Baden, die legendäre Spanisch-Brötli-Bahn! Und weisst du, warum sie so hiess?"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Oh ja, weil die reichen Zürcher endlich das berühmte Blätterteiggebäck aus Baden noch ofenwarm auf dem Frühstückstisch haben wollten! Und achtzehnhundertzweiundachtzig krönte die Gotthardbahn mit dem damals längsten Tunnel der Welt das Ganze."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Nicht zu vergessen zwei gewaltige Turbo-Faktoren in der Schweiz: die Gründung des Bundesstaates achtzehnhundertachtundvierzig, der über vierhundert kantonale Binnenzölle abschaffte und den Franken einführte, und achtzehnhundertfünfundfünfzig die Gründung der ETH Zürich für top ausgebildete Ingenieure!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Perfekt! Damit sind wir schon mitten in der Zweiten Industriellen Revolution ab zirka achtzehnhundertsiebzig bis neunzehnhundertvierzehn. Was ändert sich im Vergleich zur Ersten?"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Die Hardware und die Player! Deutschland und die USA überholen Grossbritannien, und die Schweiz spielt ganz vorne mit: Elektrotechnik wie BBC, heute ABB, und die Basler Chemie und Pharma mit Ciba, Geigy, Sandoz und Roche!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Genau! Statt Steinkohle und Dampf dominieren jetzt Elektrizität und Erdöl mit dem Verbrennungsmotor. Statt einzelnen Tüftlern in Familienbetrieben treiben jetzt systematische Industrieforschung, Hochschulen, Grossbanken und Aktiengesellschaften alles an."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Und in den Fabriken selbst ziehen der Taylorismus, also extreme Arbeitsteilung nach Stoppuhr, und ab neunzehnhundertdreizehn der Fordismus mit dem Fliessband ein! Henry Ford drückte die Bauzeit für ein Auto damit von zwölf Stunden auf sagenhafte dreiundneunzig Minuten!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Krass, oder? Unsere zweite Eselsbrücke macht den Vergleich prüfungssicher: Erste Revolution gleich Dampf, Textil und Tüftler. Zweite Revolution gleich Strom, Chemie und Fliessband-Forschung!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Okay, bisher klingt das nach einer einzigen Erfolgsstory voller Erfindungen. Aber die Medaille hat eine verdammt dunkle Rückseite: die Soziale Frage!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Ja, jetzt wird es brutal ehrlich. Die alte Ständegesellschaft zerbrach, und eine neue Klassengesellschaft entstand: oben die Bourgeoisie, also das Bürgertum, dem die Fabriken und Maschinen gehörten, und unten das Proletariat, die besitzlosen Lohnarbeiter."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Und weil so viele Menschen in die Städte strömten, gab es ein riesiges Überangebot an Arbeitskräften. Die Unternehmer konnten die Löhne gnadenlos drücken!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Die Folge war der Pauperismus, eine strukturelle Massenarmut. Fabrikarbeiter schufteten vierzehn bis sechzehn Stunden am Tag, oft nachts und sonntags, bei ohrenbetäubendem Lärm, giftigem Staub und null Unfallschutz. Wer zwei Minuten zu spät kam oder redete, bekam Lohn abgezogen."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Und weil der Hungerlohn des Vaters trotzdem nicht reichte, mussten Frauen und sogar Kinder ab sechs oder acht Jahren in den Fabriken und Bergwerken schuften! Kleine Kinder krochen unter laufende Webstühle, um gerissene Fäden zu knoten."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Ein erschütternder historischer Fakt: Als Preussen und Grossbritannien Mitte des neunzehnten Jahrhunderts junge Männer aus den Fabrikstädten für das Militär musterten, bekamen die Generäle einen Schock. Tausende waren durch Kinderarbeit, Rachitis und Mangelernährung völlig verkrüppelt und wehruntauglich!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Erst als ihnen die Soldaten ausgingen, merkten die Staaten, dass da etwas gewaltig schiefläuft. Und wie sah es in den Arbeitervierteln wie Manchester, im Ruhrgebiet oder in Zürich-Aussersihl aus?"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Katastrophal! Überfüllte Mietskasernen, keine Kanalisation, Seuchen wie Cholera und Tuberkulose. Viele Familien nahmen sogenannte Schlafgänger auf: Schichtarbeiter mieteten sich für acht Stunden ein noch warmes Bett, während der andere in der Fabrik stand."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Und wenn du krank wurdest, einen Arm in einer Maschine verloren hast oder zu alt warst, gab es keinerlei Versicherung. Du bist sofort auf der Strasse gelandet!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Genau diese explosive Krise nennt man die Soziale Frage. Und jetzt kommt der absolute Kern für die Passerelle-Prüfung: die fünf grossen Lösungsansätze des neunzehnten Jahrhunderts im direkten Vergleich!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Lass uns die der Reihe nach durchrocken! Nummer eins ist der Wirtschaftsliberalismus mit seinem berühmtesten Denker Adam Smith."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Genau! In seinem Werk Der Wohlstand der Nationen von siebzehnhundertsechsundsiebzig forderte Smith einen freien Markt ohne Staatseingriffe, also einen Nachtwächterstaat, der nur Eigentum und Sicherheit schützt. Das Eigeninteresse lenke über die unsichtbare Hand von Angebot und Nachfrage alles zum Gemeinwohl."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Die Idee brachte zwar riesiges Wachstum, aber im neunzehnten Jahrhundert versagte der ungezügelte Markt beim Schutz der Arbeiter komplett. Und genau dagegen schoss Ansatz Nummer zwei aus allen Rohren: der Marxismus!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Karl Marx und Friedrich Engels veröffentlichten im Revolutionsjahr achtzehnhundertachtundvierzig das Kommunistische Manifest, und achtzehnhundertsiebenundsechzig folgte Das Kapital. Ihre Grundthese: Die ganze Geschichte ist eine Geschichte von Klassenkämpfen!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Lustiger Fun Fact am Rande: Friedrich Engels war ausgerechnet selbst der Sohn eines reichen Textilfabrikanten in Manchester und überwies dem chronisch pleiten Karl Marx jahrzehntelang Geld, damit der den Kapitalismus zerlegen konnte!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Die Ironie der Geschichte! Marx erklärte die Ausbeutung mit dem Begriff Mehrwert: Der Arbeiter erzeugt durch seine Arbeit mehr Wert, als er als Lohn bekommt, und der Kapitalist steckt diesen Mehrwert als Profit ein."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Und weil Marx nicht an friedliche Einsicht der Unternehmer glaubte, forderte er die gewaltsame Revolution des Proletariats, die Abschaffung des Privateigentums an Produktionsmitteln und am Ende eine klassenlose Gesellschaft, den Kommunismus!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Proletarier aller Länder, vereinigt euch! Aber nicht alle Arbeiter wollten eine blutige Revolution. Und da kommt Ansatz Nummer drei ins Spiel: die Arbeiterbewegung mit Gewerkschaften, Genossenschaften und Arbeiterparteien."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Nach dem Prinzip Selbsthilfe und Solidarität! Allein ist ein Arbeiter sofort austauschbar, aber wenn alle zusammen streiken, können sie Gesamtarbeitsverträge, höhere Löhne und den Acht-Stunden-Tag erkämpfen."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Ganz genau! Und Ansatz Nummer vier waren die Kirchen und einzelne fürsorgliche Unternehmer. Papst Leo der Dreizehnte veröffentlichte achtzehnhunderteinundneunzig die berühmte Sozialenzyklika Rerum Novarum."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Er lehnte sowohl den rücksichtslosen Kapitalismus als auch den gottlosen Marxismus ab und forderte gerechte Löhne, Arbeitsschutz und christliche Gewerkschaften! Und Unternehmer wie Krupp in Deutschland oder Bally in der Schweiz bauten Werkswohnungen und Betriebskrankenkassen."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Stimmt, wobei diese Unternehmer-Fürsorge oft mit strenger Kontrolle und politischer Abhängigkeit verbunden war, man nennt das Paternalismus. Aber den wahren Durchbruch brachte Ansatz Nummer fünf: die staatliche Sozialpolitik!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Und hier haben wir zwei absolute Prüfungsklassiker: Reichskanzler Otto von Bismarck im Deutschen Reich und das Schweizer Fabrikgesetz!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Fangen wir bei Bismarck an. Der eiserne Kanzler hasste die Sozialdemokraten und fuhr die geniale Doppelstrategie Zuckerbrot und Peitsche! Die Peitsche war das Sozialistengesetz von achtzehnhundertachtundsiebzig: Verbot der SPD-Organisationen und Zeitungen."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Und weil Verbote allein die Wut der Arbeiter nur anheizten, verteilte er gleichzeitig das Zuckerbrot: die weltweit ersten staatlichen Pflicht-Sozialversicherungen! Und dafür habe ich eine mega Eselsbrücke!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Hau raus, Alex!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Merk dir einfach K-U-A für die achtziger Jahre, wie Kranke Unfall-Alte! Achtzehnhundertdreiundachtzig die Krankenversicherung, achtzehnhundertvierundachtzig die Unfallversicherung und achtzehnhundertneunundachtzig die Alters- und Invaliditätsversicherung!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "K-U-A, genial! Politisch ging Bismarcks Plan zwar nach hinten los, denn die SPD wurde trotzdem stärkste Partei. Aber historisch legte er das Fundament für den modernen europäischen Sozialstaat!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Und wie reagierte die Schweiz? Bei uns ging der Staat schon früher beim Arbeitsschutz voran, nämlich mit dem Eidgenössischen Fabrikgesetz von achtzehnhundertsiebenundsiebzig, das vom Volk sogar in einer Referendumsabstimmung knapp angenommen wurde!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Es war eines der fortschrittlichsten Gesetze Europas! Unsere vierte Eselsbrücke heisst Elf und Vierzehn: maximal elf Stunden Normalarbeitstag und striktes Verbot der Kinderarbeit unter vierzehn Jahren! Dazu Verbot von Nacht- und Sonntagsarbeit, Unternehmerhaftpflicht bei Unfällen und staatliche Fabrikinspektoren."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Wichtiger Unterschied zu Deutschland: Wegen unseres Föderalismus kamen grosse staatliche Sozialversicherungen wie die AHV in der Schweiz erst viel später, nämlich neunzehnhundertachtundvierzig!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Achtung, jetzt schrillt unser Prüfungsfallen-Alarm! Falle eins: Wirf an der Prüfung niemals Marxismus und Sozialdemokratie in einen Topf! Im späten neunzehnten Jahrhundert spaltete sich die Arbeiterbewegung: Die Sozialdemokraten wollten Reformen über Wahlen und Parlament, die Kommunisten wollten die gewaltsame Revolution."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Falle zwei: Mach Adam Smith nicht zum herzlosen Kinderarbeits-Befürworter! Er schrieb siebzehnhundertsechsundsiebzig noch vor dem Höhepunkt der Fabriken und betonte stets Moral und Rechtsstaat. Erst der radikale Manchester-Liberalismus des neunzehnten Jahrhunderts übertrieb seine Ideen."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Und Falle drei: Warum gab es trotz aller Not weder in Grossbritannien noch in der Schweiz eine kommunistische Revolution? Wegen rechtzeitiger Reformen wie dem Fabrikgesetz, demokratischer Teilhabe durch Wahlen und steigenden Reallöhnen ab achtzehnhundertsiebzig. Die Arbeiter hatten bald mehr zu verlieren als ihre Ketten!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Das sitzt bombenfest! Bin ich bereit für das Vier-Fragen-Schnell-Quiz?"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Absolut! Frage eins: Warum waren die Enclosures, also die Einhegungen in Grossbritannien, gleich doppelt wichtig für die Industrialisierung? Kurz überlegen..."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Erstens steigerten sie durch effizientere Landwirtschaft die Nahrungsproduktion für die wachsenden Städte. Zweitens verloren viele Kleinbauern ihre Weideflächen und zogen als billige, freie Lohnarbeiter in die neuen Fabriken!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Stark! Frage zwei: Nenne drei Faktoren, wie die Schweiz trotz fehlender Kohle und fehlendem Eisenerz zu einer frühen Industrienation wurde! Kurz überlegen..."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Erstens Wasserkraft als Energieersatz, zweitens die frühe Heimindustrie mit viel Know-how und Kapital, und drittens die Spezialisierung auf hochwertige Exportnischen wie Maschinenbau und Uhren, gestützt durch den Binnenmarkt von achtzehnhundertachtundvierzig und die ETH Zürich!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Perfekt! Frage drei: Worin bestand Otto von Bismarcks Doppelstrategie von Zuckerbrot und Peitsche? Kurz überlegen..."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Die Peitsche war das Sozialistengesetz von achtzehnhundertachtundsiebzig zum Verbot der Sozialdemokraten. Das Zuckerbrot waren die staatlichen Sozialversicherungen für Krankheit, Unfall und Alter in den achtziger Jahren, um die Arbeiter an den Staat zu binden!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Volltreffer! Letzte Frage, Nummer vier: Was bedeutete bei Karl Marx der Begriff Mehrwert, und welche zwei Zahlen musst du beim Schweizer Fabrikgesetz von achtzehnhundertsiebenundsiebzig kennen? Kurz überlegen..."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Mehrwert ist die Differenz zwischen dem Wert, den ein Arbeiter schafft, und dem tieferen Lohn, den er bekommt, den sich der Kapitalist als Profit einsteckt. Und beim Fabrikgesetz sind es elf Stunden Maximalarbeitstag und Verbot der Kinderarbeit unter vierzehn Jahren!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Vier von vier, du bist ready! Hier dein Takeaway zum Mitnehmen: Grossbritannien startete die Industrielle Revolution durch Agrarrevolution, Kohle, Kolonialkapital, Patentrecht und Dampfmaschine, während die Schweiz rohstoffarm auf Wasserkraft, Bildung und Hochwertiges setzte."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Und die brutale Soziale Frage spaltete die Gesellschaft in Bourgeoisie und Proletariat und provozierte fünf Antworten von Adam Smith über Karl Marx bis zur Kirche."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Entschärft wurde der Klassenkampf schliesslich durch Gewerkschaften, das Schweizer Fabrikgesetz und Bismarcks Sozialversicherungen, den Grundstein unseres modernen Sozialstaats!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Was für ein Ritt! Und in der nächsten Folge bleiben wir direkt in der Schweiz und schauen uns an, wie aus einem zerstrittenen Flickenteppich achtzehnhundertachtundvierzig der modernste Bundesstaat Europas wurde. Bis gleich!"
+  }
+]

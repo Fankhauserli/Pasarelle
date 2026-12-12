@@ -1,0 +1,306 @@
+[
+  {
+    "speaker": "LINA",
+    "text": "Alex, vergiss jeden Rap-Beef der Musikgeschichte! Der fieseste, schmutzigste Streit aller Zeiten fand im siebzehnten Jahrhundert zwischen zwei Genies in gepuderten Perücken statt: Isaac Newton gegen Gottfried Wilhelm Leibniz."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Worum ging es bei den beiden? Hat der eine dem anderen den Apfel geklaut?"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Viel grösser! Es ging um die Erfindung der Analysis, also der Differential- und Integralrechnung. Beide erfanden sie unabhängig voneinander, um Planetenbahnen und fliegende Kanonenkugeln exakt zu berechnen."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Moment, warum haben sie sich dann gehasst, wenn beide es erfunden haben?"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Newton war zwar früher, liess seine Notizen aber in der Schublade liegen. Leibniz veröffentlichte zuerst und schenkte uns das Integralzeichen. Da rastete Newton als Präsident der Royal Society aus, liess eine Kommission Leibniz verurteilen und schrieb den Bericht heimlich selbst!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Was für ein legendärer Plot-Twist! Heute nutzen wir übrigens fast überall Leibniz Schreibweise, also hat er am Ende doch irgendwie gewonnen. Willkommen zur grossen Analysis-Masterclass für die Passerelle!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Keine Angst vor trockenen Formeln! Heute übersetzen wir die gesamte Differential- und Integralrechnung in glasklare Bilder für dein Ohr. Und wir starten ganz am Anfang: mit Grenzwerten und Stetigkeit."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Ein Grenzwert, auch Limes genannt, klingt erst mal kompliziert, ist aber total intuitiv. Du schaust einfach, welchem Wert sich eine Funktion immer weiter annähert, wenn x gigantisch gross wird oder sich einer verbotenen Stelle annähert."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Beispiel: Stell dir eins geteilt durch x vor. Wird x eine Million oder eine Milliarde, schrumpft das Ergebnis immer näher an die Null heran, ohne sie je ganz zu berühren. Der Grenzwert für x gegen unendlich ist also schlicht null!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Und was bedeutet Stetigkeit? Mein liebster anschaulicher Trick: Eine Funktion ist genau dann stetig, wenn du ihren Graphen komplett durchzeichnen kannst, ohne ein einziges Mal den Stift vom Papier abzusetzen!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Genau! Keine Sprungstelle, kein Loch, keine Polstelle. Und genau auf dem Konzept des Grenzwerts ruht das Herz der Differentialrechnung: die Ableitung!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Stell dir vor, du fährst mit dem Auto hundert Kilometer in einer Stunde. Dann war deine Durchschnittsgeschwindigkeit hundert Kilometer pro Stunde. Geometrisch ist das die Steigung einer Sekante, die zwei Punkte der Kurve verbindet, der sogenannte Differenzenquotient."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Aber jetzt rauscht du an einem Radarblitzer vorbei! Den Polizisten interessiert dein Durchschnitt überhaupt nicht, sondern dein exaktes Tempo in genau dieser einzelnen Millisekunde. Das ist die Momentangeschwindigkeit!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Und wie kriegen wir die raus? Wir schieben die beiden Punkte der Sekante im Grenzwert unendlich nah zusammen, bis daraus eine einzige Berührungslinie wird: die Tangente! Der Grenzwert des Differenzenquotienten ist der Differentialquotient, also die erste Ableitung!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Starker Fun Fact für alle Physiker und Techniker: Die erste Ableitung deines Weges nach der Zeit ist deine Geschwindigkeit, und die zweite Ableitung ist deine Beschleunigung! Der Blitzer misst also buchstäblich deine erste Ableitung."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Zum Glück müssen wir nicht jedes Mal mühsam Grenzwerte ausrechnen, sondern haben fünf geniale Ableitungsregeln! Gehen wir sie der Reihe nach mit knackigen Eselsbrücken durch."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Regel eins, die Potenzregel: Zieh den Exponenten nach vorne und mach ihn oben um eins kleiner! Aus x hoch drei wird also drei mal x hoch zwei. Und reine Zahlen ohne x fallen einfach weg, weil eine flache Konstante null Steigung hat."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Regel zwei, die Faktor- und Summenregel: Vorfaktoren vor einem x bleiben einfach kleben, und alles, was mit Plus oder Minus getrennt ist, darfst du gemütlich Glied für Glied ableiten."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Regel drei, die Produktregel! Die brauchst du immer, wenn zwei Ausdrücke mit x miteinander multipliziert werden, etwa x Quadrat mal Sinus von x. Eselsbrücke Nummer eins: Abwechselnd ran, dazwischen ein Plus!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Genau: Erstes abgeleitet mal zweites unverändert, PLUS erstes unverändert mal zweites abgeleitet! Nie einfach beide gleichzeitig ableiten, das ist eine klassische Prüfungsfalle."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Regel vier, die Quotientenregel für Brüche mit x oben und unten! Merk dir diesen Rhythmus: Unten mal oben gestrichen, MINUS oben mal unten gestrichen, und das Ganze geteilt durch unten im Quadrat!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Und Regel fünf, der Star jeder Prüfung: die Kettenregel für verschachtelte Funktionen wie Sinus von x Quadrat! Eselsbrücke Nummer zwei: Zwiebel schälen! Erst die äussere Funktion ableiten und das Innere stehen lassen, dann mal die Ableitung des Inneren nehmen."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Vergiss dabei unsere drei Lieblings-Spezialfunktionen nicht! Die e-Funktion, also e hoch x, bleibt beim Ableiten einfach e hoch x, der unsterbliche Phönix der Mathematik. Der natürliche Logarithmus wird zu eins geteilt durch x."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Und bei Sinus und Kosinus merkst du dir ein Vierer-Karussell: Sinus abgeleitet wird Kosinus, Kosinus wird minus Sinus, minus Sinus wird minus Kosinus, und minus Kosinus schliesst den Kreis zurück zum Sinus!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Jetzt setzen wir diese Werkzeuge ein für den absoluten Prüfungs-Boss: die komplette Kurvendiskussion! Wie zerlegen wir eine unbekannte Funktion systematisch Schritt für Schritt?"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Schritt eins: Definitionsbereich und Symmetrie checken! Bei Polynomen gilt ein genialer Schnelltest: Hat die Funktion nur gerade Exponenten, ist sie achsensymmetrisch zur y-Achse. Hat sie nur ungerade Exponenten, ist sie punktsymmetrisch zum Ursprung."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Schritt zwei: Nullstellen! Wo schneidet die Kurve die x-Achse? Einfach die Funktion gleich null setzen und lösen, etwa durch Ausklammern, Mitternachtsformel oder Substitution."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Schritt drei: Extrempunkte, also Berggipfel als Hochpunkte und Talsohlen als Tiefpunkte! Was haben Gipfel und Tal gemeinsam? Ganz oben und ganz unten ist die Tangente für einen Moment exakt waagrecht, also Steigung null!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Deshalb lautet die notwendige Bedingung: Erste Ableitung gleich null setzen! Aber Achtung: Woher wissen wir, ob ein Kandidat ein Hochpunkt oder ein Tiefpunkt ist? Dafür setzen wir ihn in die zweite Ableitung ein!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Hier kommt Eselsbrücke Nummer drei, die legendäre Smiley-Regel! Ist die zweite Ableitung positiv, also Plus, denk an ein fröhliches lachendes Gesicht: Die Kurve ist linksgekrümmt wie ein U, also liegt der Tiefpunkt ganz unten im Lächeln!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Ist die zweite Ableitung negativ, also Minus, denk an einen traurigen Smiley mit hängenden Mundwinkeln: Die Kurve ist rechtsgekrümmt wie ein Berg, also sitzt oben ein Hochpunkt! Genial einfach, oder?"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Schritt vier: der Wendepunkt! Stell dir vor, du fährst mit dem Fahrrad eine S-Kurve von oben gesehen. Genau in dem Moment, wo dein Lenker von einer Rechtskurve in eine Linkskurve umschwenkt, hast du einen Wendepunkt!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Mathematisch ist dort die Krümmung null, also setzen wir die zweite Ableitung gleich null! Und als hinreichende Bedingung prüfen wir, ob die dritte Ableitung ungleich null ist. Dort ist übrigens immer die steilste Steigung oder das stärkste Gefälle der Kurve."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Und was ist ein Sattelpunkt, auch Terrassenpunkt genannt? Ein ganz besonderer Wendepunkt, bei dem die Kurve kurz komplett waagrecht wird, bevor sie in dieselbe Richtung weitersteigt oder fällt, genau wie bei x hoch drei im Ursprung!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Beim Sattelpunkt sind also sowohl die erste Ableitung ALS AUCH die zweite Ableitung gleich null, während die dritte Ableitung ungleich null ist. Ein wunderbarer Fang für die Prüfung!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Manchmal stösst man bei Grenzwerten von Brüchen auf das mathematische Horror-Ergebnis null geteilt durch null oder unendlich geteilt durch unendlich. Zum Glück rettet uns ein französischer Marquis: die Regel von l'Hôpital!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Fun Fact: Der Marquis de l'Hôpital hat die Regel gar nicht selbst erfunden! Er war ein reicher Adliger und zahlte dem genialen Basler Mathematiker Johann Bernoulli eine fette Pension, damit Bernoulli ihm seine neuen Entdeckungen für ein Lehrbuch überliess. Eigentlich ist es eine Schweizer Regel!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Typisch Schweiz, wieder heimlich Weltklasse! Und so funktioniert die Regel: Kommt null durch null oder unendlich durch unendlich heraus, leitest du einfach den Zähler für sich ab und den Nenner für sich ab, und nimmst erneut den Grenzwert."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Riesen-Warnung: Dabei benutzt du NICHT die Quotientenregel, sondern leitest oben und unten komplett getrennt ab! Jetzt zu zwei mega beliebten Textaufgaben-Typen: Optimierungsaufgaben und Steckbriefaufgaben."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Bei Optimierungsaufgaben, etwa wie man mit hundert Metern Zaun die grösstmögliche Weide einzäunt oder eine Getränkedose mit minimalem Blech baut, rettet dich immer derselbe Vier-Schritte-Plan!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Schritt eins: Hauptbedingung aufschreiben, also die Formel für die Grösse, die maximal oder minimal werden soll. Schritt zwei: Nebenbedingung aus der festen Vorgabe formulieren, etwa den festen Umfang oder das feste Volumen."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Schritt drei: Nebenbedingung nach einer Variablen auflösen und in die Hauptbedingung einsetzen, sodass du eine Zielfunktion mit nur noch einer einzigen Unbekannten hast. Schritt vier: Ableiten, gleich null setzen, Maximum oder Minimum prüfen und Randwerte checken!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Und bei Steckbriefaufgaben drehst du das Spiel einfach um! Du bist ein Detektiv und suchst eine unbekannte Polynomfunktion anhand von Hinweisen im Text."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Jeder Satz im Text übersetzt sich direkt in eine Gleichung! Geht durch Punkt P liefert einen normalen Funktionswert. Hat einen Hochpunkt bei x gleich zwei liefert gleich zwei Gleichungen: den Funktionswert UND erste Ableitung bei zwei gleich null!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Und hat einen Wendepunkt bei x gleich drei bedeutet: zweite Ableitung bei drei gleich null! Am Ende löst du das lineare Gleichungssystem und hast die gesuchte Funktion im Sack."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Halbzeit! Jetzt wechseln wir die Perspektive und tauchen in die zweite grosse Hälfte der Analysis ein: die Integralrechnung!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Wofür brauchte die Menschheit überhaupt Integrale? Stell dir vor, du willst die exakte Fläche unter einer krummen Kurve berechnen. Rechtecke kann jedes Kind, aber krumme Linien sind knifflig."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Die geniale Idee: Wir zerschneiden die Fläche in ganz viele schmale, stehende Rechtecke und addieren sie! Wenn wir die Rechtecke unendlich dünn machen, verschwindet jeder kleine Treppenfehler. Und genau deshalb ist Leibniz Integralzeichen einfach ein langgezogenes S für Summe!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Und jetzt kommt der wohl atemberaubendste Moment der gesamten Schulmathematik: der Hauptsatz der Differential- und Integralrechnung!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Jahrhundertelang dachten Mathematiker, Tangentensteigungen und Flächenberechnungen hätten absolut nichts miteinander zu tun. Dann entdeckten Newton und Leibniz: Integrieren ist schlicht und einfach das genaue Gegenteil vom Ableiten!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Um das bestimmte Integral von einer Untergrenze a bis zur Obergrenze b auszurechnen, suchst du einfach eine Stammfunktion gross F, die abgeleitet wieder deine Funktion ergibt. Und dann rechnest du bloss noch: Obergrenze minus Untergrenze, also gross F von b minus gross F von a!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Beim Aufleiten von Potenzen drehst du die Potenzregel einfach um: Exponent um eins erhöhen und durch den neuen Exponenten teilen! Aus x hoch zwei wird also ein Drittel mal x hoch drei. Und beim unbestimmten Integral nicht die Integrationskonstante plus C vergessen!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Achtung, gigantische Prüfungsfalle bei Flächen! Ein bestimmtes Integral berechnet immer die orientierte Flächenbilanz. Liegt die Kurve unterhalb der x-Achse, zählt das Integral diese Fläche als negativ!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Wenn die Kurve also genau so viel Fläche über wie unter der x-Achse hat, spuckt das Integral null aus, obwohl da natürlich echte Fläche ist! Deshalb bei der Frage nach dem gesamten Flächeninhalt immer zuerst die Nullstellen suchen, von Nullstelle zu Nullstelle getrennt integrieren und die positiven Beträge addieren!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Für trickreiche Integrale brauchst du an der Passerelle zwei Profi-Techniken: die Substitution und die partielle Integration."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Die Substitution ist einfach die rückwärts gedachte Kettenregel! Siehst du im Integral eine verschachtelte Funktion, bei der die Ableitung des inneren Teils praktischerweise direkt daneben steht, ersetzt du den inneren Ausdruck durch u und kürzt das d x elegant weg."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Die partielle Integration ist die rückwärts gedachte Produktregel! Perfekt für Produkte wie x mal e hoch x oder x mal Sinus von x. Du wählst einen Faktor zum Ableiten, idealerweise das x, weil es dabei zu eins verschwindet, und den anderen zum Aufleiten."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Und was machen wir, wenn die Prüfung nach der Fläche zwischen zwei sich schneidenden Kurven fragt?"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Super strukturiert vorgehen! Zuerst setzt du beide Funktionen gleich, um alle Schnittpunkte als Integrationsgrenzen zu finden. Dann integrierst du einfach die Differenz aus oberer Funktion minus unterer Funktion. Oder du nimmst sicherheitshalber den Betrag pro Abschnitt!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Zum grossen Finale der Analysis noch ein echtes Ingenieurs-Highlight: Rotationskörper! Stell dir vor, du nimmst eine Kurve über der x-Achse und drehst sie blitzschnell um die x-Achse, wie auf einer Töpferscheibe. Es entsteht eine dreidimensionale Vase oder ein Weinglas!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Wie berechnen wir das Volumen dieses Rotationskörpers? Genau wie bei der Fläche, nur in drei Dimensionen! Wir schneiden die Vase in unendlich dünne, kreisrunde Scheiben."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Jede einzelne Scheibe ist ein winziger Zylinder! Ihr Radius ist genau der Funktionswert f von x, ihre Kreisfläche also Pi mal Radius zum Quadrat. Summieren wir alle unendlich dünnen Scheiben auf, lautet die berühmte Volumenformel: Pi mal das Integral von a bis b über f von x zum Quadrat!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Genial anschaulich! Wenn du dir immer diese dünnen Kreisscheiben vorstellst, vergisst du weder das Pi noch das Quadrat bei der Formel."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Achtung, Prüfungsfallen-Alarm! Drei Fehler, die an der Mathe-Passerelle ständig Punkte kosten: Erstens, bei der Regel von l'Hôpital niemals die Quotientenregel anwenden, sondern Zähler und Nenner getrennt ableiten!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Zweitens, eine erste Ableitung gleich null garantiert noch keinen Extrempunkt! Es könnte auch ein Sattelpunkt sein, also immer die zweite Ableitung oder den Vorzeichenwechsel prüfen."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Und drittens, bei Flächenberechnungen niemals blind über Nullstellen hinweg integrieren, weil sich positive und negative Teilflächen sonst gegenseitig wegfressen! Bereit für unser Vier-Fragen-Schnell-Quiz?"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Los gehts! Frage eins: Was sagt dir die Smiley-Regel, wenn bei einem Extrempunkt-Kandidaten die zweite Ableitung negativ ist? Kurz überlegen..."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Negativ bedeutet trauriger Smiley, Rechtskrümmung wie ein Berg, also liegt dort ein Hochpunkt!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Volltreffer! Frage zwei: Welche beiden Ableitungsregeln stehen hinter den beiden Integrationstechniken Substitution und partielle Integration? Kurz überlegen..."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Substitution ist die umgekehrte Kettenregel, und partielle Integration ist die umgekehrte Produktregel!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Absolut präzise! Frage drei: Welche zwei Bedingungen müssen erfüllt sein, damit ein Punkt ein Sattelpunkt ist? Kurz überlegen..."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Sowohl die erste als auch die zweite Ableitung müssen dort gleich null sein, und die dritte Ableitung ungleich null!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Und letzte Frage: Wie lautet die Formel für das Volumen eines Rotationskörpers, wenn eine Kurve um die x-Achse rotiert? Kurz überlegen..."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Pi mal das bestimmte Integral von a bis b über die Funktion f von x im Quadrat!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Vier von vier, du bist ready für jede Analysis-Prüfung! Hier dein Drei-Satz-Takeaway: Erstens, Ableiten misst die momentane Steigung einer Kurve und entschlüsselt mit Potenz-, Produkt-, Quotienten- und Kettenregel jede Kurvendiskussion und Optimierung."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Zweitens, Integrieren summiert Streifen zu Flächen und Scheiben zu Rotationskörpern, perfekt verbunden durch den Hauptsatz. Und drittens, wer Nullstellen bei Flächen beachtet und die Smiley-Regel kennt, räumt volle Punkte ab! Bis zur nächsten Folge mit Vektoren und Stochastik!"
+  }
+]

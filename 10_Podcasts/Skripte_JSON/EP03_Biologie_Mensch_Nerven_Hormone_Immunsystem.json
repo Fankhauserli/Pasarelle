@@ -1,0 +1,290 @@
+[
+  {
+    "speaker": "LINA",
+    "text": "Alex, eine kleine Schätzfrage zum Start: Wie viele Liter Flüssigkeit filtern deine beiden Nieren heute aus deinem Blut? Ein Liter? Fünf Liter?"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Naja, man trinkt ja so zwei bis drei Liter am Tag, also sage ich mal grosszügig zehn Liter?"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Weit daneben! Deine Nieren filtern jeden einzelnen Tag rund einhundertachtzig Liter Primärharn — eine randvolle Badewanne! Zum Glück recyceln sie neunundneunzig Prozent davon, sonst müsstest du alle zwanzig Sekunden aufs Klo rennen."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Einhundertachtzig Liter?! Das ist ja eine absolute Hochleistungs-Kläranlage! Willkommen zu Episode drei: der Mensch mit Kreislauf, Nerven, Hormonen und Immunsystem!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Starten wir bei deiner unermüdlichen Hydraulikpumpe: dem Herzen. Fun Fact: Es schlägt in deinem Leben rund drei Milliarden Mal, ohne jemals Ferien zu machen!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Und es betreibt einen doppelten Kreislauf! Wichtigste Eselsbrücke überhaupt: Arterien führen IMMER vom Herzen weg, Venen IMMER zum Herzen hin — egal, ob das Blut sauerstoffreich oder sauerstoffarm ist!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Mega wichtig! Im kleinen Lungenkreislauf pumpt die rechte Herzkammer sauerstoffarmes Blut über die Lungenarterie zur Lunge. Dort tankt es Sauerstoff und fliesst über die Lungenvene in den linken Vorhof."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Dann übernimmt die muskulöse linke Herzkammer im grossen Körperkreislauf: Sie presst das sauerstoffreiche Blut in der Auswurfphase, der Systole, durch die Aorta in den ganzen Körper. In der Diastole entspannt sich das Herz und füllt sich neu."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Und damit nichts zurückfliesst, arbeiten vier Ventile: Segelklappen zwischen Vorhöfen und Kammern, und Taschenklappen zwischen Kammern und den grossen Arterien."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Apropos Blut: Warum kann man bei einer Transfusion nicht einfach irgendein Blut nehmen? Wegen dem A B Null System und dem Rhesusfaktor!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Auf roten Blutkörperchen sitzen Oberflächen-Antigene, und im Blutplasma schwimmen passende Antikörper gegen fremde Merkmale. Blutgruppe A hat A-Antigene und Anti-B-Antikörper. Blutgruppe B genau umgekehrt."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Blutgruppe A B hat beide Antigene und gar keine Antikörper — also Universalempfänger! Und Blutgruppe Null hat gar keine Antigene auf den Zellen, darum sind Erythrozyten der Gruppe Null der perfekte Universalspender im Notfall."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Beim Rhesusfaktor geht es um das D-Antigen. Kritisch wird es in der Schwangerschaft, wenn eine Rhesus-negative Mutter ein Rhesus-positives Kind trägt. Bei der ersten Geburt bildet sie Antikörper, die ab dem zweiten Kind das Blut des Babys zerstören könnten — wenn man nicht rechtzeitig eine Anti-D-Spritze gibt."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Jetzt kurz zur Atmung: In deiner Lunge hängen dreihundert Millionen winzige Lungenbläschen, die Alveolen. Fun Fact: Würde man sie alle flach ausbreiten, ergäben sie die Fläche eines halben Tennisplatzes!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Nur durch diese gigantische Fläche klappt die Diffusion von Sauerstoff ins Blut und Kohlendioxid heraus so blitzschnell. Im Blut schnappt sich das Hämoglobin mit seinen vier Eisenatomen den Sauerstoff."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Und das Geniale ist der Bohr-Effekt: Wenn dein Muskel beim Sport ackert, produziert er viel Kohlendioxid, wodurch der Blut-pH leicht sinkt. Das verformt das Hämoglobin leicht, sodass es seinen Sauerstoff exakt dort viel leichter loslässt, wo er am dringendsten gebraucht wird!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Smartes Design! Machen wir noch den Blitz-Durchlauf durch Verdauung und Niere. Im Mund spaltet Amylase schon Stärke. Im Magen zerlegen Salzsäure und das Enzym Pepsin die Proteine."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Im Zwölffingerdarm emulgiert die Galle Fette zu winzigen Tröpfchen, und die Bauchspeicheldrüse schiesst Lipasen, Proteasen und Amylasen nach. Die Nährstoffe wandern über die riesige Oberfläche der Darmzotten ins Blut, und im Dickdarm wird Wasser entzogen."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Und in jeder Niere arbeiten rund eine Million winzige Filterwerke, die Nephrone. Im Glomerulus wird durch Ultrafiltration der Primärharn abgepresst. Im langen Tubulussystem und in der Henle-Schleife holt sich der Körper per Gegenstromprinzip fast alles Wasser, Glukose und Salze zurück — am Ende bleiben nur zirka eineinhalb Liter Urin."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Jetzt kommt mein absolutes Lieblingsthema als Elektrotechnik-Fan: das Nervensystem! Biologische Verkabelung vom Feinsten!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Schauen wir uns ein Neuron an: Die Dendriten sind die Antennen für eingehende Signale, das Soma ist der Zellkörper mit Kern, und am Axonhügel wird entschieden, ob gefeuert wird. Dann rast das Signal durch das lange Axon bis zu den Endknöpfchen."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Im Ruhezustand liegt an der Axonmembran das Ruhepotential von minus siebzig Millivolt an — innen negativ, aussen positiv. Warum? Weil Kalium-Ionen durch offene Leckkanäle nach aussen diffundieren, während grosse negativ geladene Proteine drinnen festsitzen!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Und unsere alte Freundin, die Natrium-Kalium-Pumpe, sorgt dauerhaft dafür, dass aussen immer viel Natrium und innen viel Kalium bleibt. Jetzt kommt ein Reiz und überschreitet am Axonhügel den Schwellenwert von rund minus fünfzig Millivolt!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Bumm! Das Aktionspotential zündet nach dem Alles-oder-Nichts-Prinzip — immer gleich hoch, egal wie stark der Reiz war! Phase eins: Depolarisation. Spannungsgesteuerte Natrium-Kanäle reissen auf, Natrium schiesst rein, die Spannung schnellt auf plus dreissig Millivolt!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Phase zwei: Repolarisation. Die Natrium-Kanäle inaktivieren sich blitzschnell, gleichzeitig öffnen sich spannungsgesteuerte Kalium-Kanäle. Kalium strömt raus, und die Spannung stürzt wieder ab."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Phase drei: Hyperpolarisation. Weil die Kalium-Kanäle etwas träge schliessen, fällt die Spannung kurz unter minus siebzig Millivolt. Und extrem wichtig: die Refraktärzeit! Weil die Natrium-Kanäle kurz blockiert sind, kann das Signal niemals rückwärts laufen — reine Einbahnstrasse!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Und wie wird das Signal rasend schnell? Durch Schwann-Zellen, die eine isolierende Myelinscheide ums Axon wickeln, unterbrochen von winzigen Lücken, den Ranvier-Schnürringen!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Das Signal springt blitzschnell von Schnürring zu Schnürring — die saltatorische Erregungsleitung! Fun Fact: Damit rasen deine Nervenimpulse mit bis zu vierhundertdreissig Kilometern pro Stunde durch deinen Körper, schneller als ein Formel-Eins-Auto!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Am Ende des Axons wartet die chemische Synapse. Wie überbrückt das elektrische Signal den winzigen synaptischen Spalt zur nächsten Zelle?"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Wie ein genialer Digital-Analog-Wandler! Das Aktionspotential öffnet spannungsgesteuerte Calcium-Kanäle. Calcium strömt rein und befiehlt Vesikeln voller Neurotransmitter, etwa Acetylcholin, per Exozytose in den Spalt zu verschmelzen."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Die Transmitter diffundieren rüber und binden an Rezeptoren der nächsten Zelle. Öffnen sich Natrium-Kanäle, entsteht eine Erregung, ein E P S P. Öffnen sich Chlorid- oder Kalium-Kanäle, entsteht eine Hemmung, ein I P S P!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Und am nächsten Axonhügel werden alle ankommenden E P S P und I P S P räumlich und zeitlich verrechnet — genau wie eine logische Schaltung! Danach zerlegt ein Enzym wie die Acetylcholinesterase den Transmitter wieder, damit kein Dauerfeuer entsteht."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Und genau diese Synapsen sind das Ziel der berüchtigsten Gifte der Welt! Fun Fact: Botox, das Botulinumtoxin, ist das stärkste biologische Gift der Erde — wenige Milliardstel Gramm können tödlich sein — und Leute lassen es sich gegen Falten in die Stirn spritzen!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Wie wirkt Botox genau? Es blockiert die Vesikel-Ausschüttung von Acetylcholin an der Synapse! Kein Signal kommt durch, der Muskel erschlafft komplett — schlaffe Lähmung!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Ähnlich macht es das südamerikanische Pfeilgift Curare, nur eine Stufe weiter: Es blockiert kompetitiv die Acetylcholin-Rezeptoren auf der Muskelzelle — ebenfalls schlaffe Lähmung. Nikotin dagegen ahmt Acetylcholin nach, wird aber nicht abgebaut und sorgt für Dauererregung!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Und Nervengase oder das Insektizid E sechshundertfünf hemmen die Acetylcholinesterase. Der Transmitter bleibt kleben, die Muskeln verkrampfen gnadenlos — starre Lähmung!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Kurz noch zum vegetativen Nervensystem, das deine Organe unbewusst steuert: Sympathikus gegen Parasympathikus! Eselsbrücke: Sympathikus ist Stress und Sprint — Fight or Flight mit Adrenalin und Noradrenalin. Puls hoch, Pupillen weit, Verdauung aus!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Und der Parasympathikus ist Pause und Pizza — Rest and Digest mit Acetylcholin! Puls runter, Entspannung, volle Power für Magen und Darm!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Kleiner Bonus-Fun-Fact dazu: Dein Darm besitzt übrigens ein eigenes riesiges Nervengeflecht mit über einhundert Millionen Nervenzellen — mehr als im gesamten Rückenmark! Forscher nennen es deshalb das Bauchhirn."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Kein Wunder, dass mir vor Prüfungen immer der Magen flau wird! Mein Bauchhirn funkt direkt per Vagusnerv nach oben ins Hauptquartier."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Vom schnellen Nervensystem zum drahtlosen Funknetz des Körpers: dem Hormonsystem! Hier kennt die Prüfung zwei grosse Hormonklassen: Peptidhormone und Steroidhormone."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Peptidhormone wie Insulin oder Adrenalin sind wasserlöslich und kommen nicht durch die fettige Zellmembran. Sie klingeln aussen an einem Membranrezeptor und lösen drinnen blitzschnell eine Kaskade über einen Second Messenger wie c A M P aus."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Steroidhormone wie Testosteron, Östrogen oder Cortisol sind dagegen fettlöslich! Sie schlüpfen direkt durch die Zellmembran hinein in den Zellkern und schalten dort direkt Gene an oder ab. Das wirkt langsamer, hält aber viel länger an."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Und das Paradebeispiel für hormonelle Regulation ist der Blutzucker als perfekter Regelkreis mit negativer Rückkopplung! Nach einer grossen Portion Pasta schiesst der Blutzucker hoch."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Sofort schütten die Beta-Zellen der Bauchspeicheldrüse Insulin aus! Eselsbrücke: Insulin lässt den Zucker IN die Zellen rein! Muskelzellen nehmen Glukose auf, die Leber speichert sie als Glykogen, der Blutzucker sinkt wieder."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Bist du hingegen stundenlang hungrig und der Blutzucker fällt ab, schütten die Alpha-Zellen den Gegenspieler Glucagon aus. Die Leber zerlegt Glykogen wieder zu Glukose und gibt sie ins Blut ab. Bei Diabetes Typ eins fehlen die Beta-Zellen, bei Typ zwei reagieren die Zellen nicht mehr auf Insulin."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Zum grossen Finale rüsten wir auf: das Immunsystem! Deine private Armee gegen Milliarden Bakterien und Viren."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Sie hat zwei Verteidigungslinien: Erstens die angeborene, unspezifische Abwehr mit Haut, Magensäure, Schleimhäuten und hungrigen Makrophagen, den Fresszellen, die einfach alles Fremde verschlingen."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Schafft es ein Eindringling trotzdem, startet die erworbene, spezifische Abwehr — die Spezialeinheit! Ein Makrophage verdaut den Erreger und präsentiert dessen Bruchstücke wie Trophäen auf seinen M H C zwei Proteinen."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Das ruft die Kommandozentrale auf den Plan: die T-Helferzellen! Sobald die passende T-Helferzelle andockt, schlägt sie Alarm und aktiviert beide Flügel der Spezialeinheit."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Flügel eins ist die humorale Abwehr durch B-Lymphozyten. Sie verwandeln sich in Plasmazellen und feuern Millionen massgeschneiderte Antikörper ins Blut, die Erreger nach dem Schlüssel-Schloss-Prinzip verklumpen, damit Fresszellen sie abräumen können!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Flügel zwei ist die zelluläre Abwehr durch zytotoxische T-Killerzellen. Jede deiner Körperzellen zeigt auf ihren M H C eins Proteinen ständig an, was drinnen gerade gebaut wird. Zeigt eine Zelle dort Virus-Teile, befiehlt die T-Killerzelle ihr den programmierten Zelltod, die Apoptose!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Und der absolute Geniestreich: Nach dem Sieg bleiben langlebige Gedächtniszellen zurück! Kommt derselbe Erreger Jahre später wieder, wird er so rasend schnell vernichtet, dass du nicht einmal schnupfst."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Genau das nutzen Impfungen aus! Bei der aktiven Impfung — auch bei der modernen m R N A Impfung, die einfach den Bauplan für ein harmloses Virus-Oberflächenprotein liefert — trainiert dein Immunsystem selbst und bildet Gedächtniszellen."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Bei der passiven Impfung hingegen spritzt man fertige Antikörper, zum Beispiel nach einem Schlangenbiss oder bei Tetanus-Verdacht. Das hilft sofort, hält aber nur wenige Wochen und erzeugt kein Immungedächtnis."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Und wann geht das Immunsystem schief? Bei einer Allergie überreagiert es auf harmlose Pollen: Mastzellen, beladen mit IgE-Antikörpern, schütten massenhaft Histamin aus, was zu Juckreiz, Schwellung und im schlimmsten Fall zum Schock führt."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Und besonders hinterlistig ist H I V: Das Virus befällt und zerstört ausgerechnet die T-Helferzellen — also genau die Kommandozentrale! Ohne Behandlung bricht irgendwann die gesamte erworbene Abwehr zusammen, und das nennt man A I D S."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Achtung, Prüfungsfallen-Alarm! Falle eins: Viele denken, alle Arterien führen sauerstoffreiches Blut. Falsch! Die Lungenarterie führt sauerstoffarmes Blut vom Herzen zur Lunge, und die Lungenvene bringt sauerstoffreiches zurück!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Falle zwei: Die Stärke eines Reizes wird im Nervensystem NICHT über die Höhe des Aktionspotentials codiert, sondern ausschliesslich über die Frequenz! Und Falle drei: Steroidhormone wirken im Zellkern, Peptidhormone über Membranrezeptoren!"
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Sitzen alle drei! Her mit dem Vier-Fragen-Schnell-Quiz!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Frage eins: Welche Ionen strömen während der Depolarisation eines Aktionspotentials in das Axon hinein? Kurz überlegen..."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Natrium-Ionen! Spannungsgesteuerte Natrium-Kanäle öffnen sich, und Natrium schiesst ins Innere."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Perfekt! Frage zwei: Warum ist die Refraktärzeit nach einem Aktionspotential so extrem wichtig? Kurz überlegen..."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Weil die Natrium-Kanäle kurz inaktiviert sind und das Signal deshalb nur in eine Richtung weiterlaufen kann, niemals zurück!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Frage drei: Welches Hormon senkt den Blutzuckerspiegel und in welchen Zellen wird es produziert? Kurz überlegen..."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Insulin! Produziert in den Beta-Zellen der Bauchspeicheldrüse — Insulin bringt Zucker IN die Zellen!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Letzte Frage: Worin liegt der Unterschied zwischen aktiver und passiver Immunisierung? Kurz überlegen..."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Bei der aktiven Impfung bildet der Körper selbst Antikörper und Gedächtniszellen für langen Schutz; bei der passiven bekommt man fertige Antikörper für sofortigen, aber kurzen Schutz!"
+  },
+  {
+    "speaker": "LINA",
+    "text": "Vier von vier, gigantisch! Dein Drei-Satz-Takeaway. Erstens: Herz, Lunge, Verdauung und Nephrone halten mit enormen Oberflächen und Gegenstrom-Tricks deinen gesamten Körper im Gleichgewicht."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Zweitens: Nerven feuern alles-oder-nichts über Natrium- und Kalium-Kanäle, springen blitzschnell über Myelinscheiden und verrechnen Synapsensignale, während Peptide aussen und Steroide im Kern hormonell steuern."
+  },
+  {
+    "speaker": "LINA",
+    "text": "Und drittens: Deine spezifische Immunarmee merkt sich Feinde dank T-Helferzellen, B-Plasmazellen und T-Killerzellen oft ein Leben lang."
+  },
+  {
+    "speaker": "ALEX",
+    "text": "Was für ein Ritt durch den menschlichen Körper! In der letzten Biologie-Folge zoomen wir ganz raus: Evolution und Ökologie!"
+  }
+]

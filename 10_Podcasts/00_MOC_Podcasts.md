@@ -86,6 +86,9 @@ tags: [passerelle2027, moc, podcast, audio]
 > *«Erkläre alles im Stil von OverSimplified / The Science of Everything: spannend, mit Fun Facts, Technik-Vergleichen und Prüfungsfallen für die Schweizer Passerelle 2027.»*
 > - [[NotebookLM_04_Biologie|Biologie]] · [[NotebookLM_06_Geografie_inkl_China2027|Geografie & China 2027]] · [[NotebookLM_05_Geschichte|Geschichte]] · [[NotebookLM_01_Mathematik|Mathematik]] · [[NotebookLM_02_Physik|Physik]] · [[NotebookLM_03_Chemie|Chemie]] · [[NotebookLM_07_Deutsch|Deutsch]] · [[NotebookLM_08_Englisch|Englisch]]
 
+> [!tip] 🖥️ Google Colab GPU + Echte Open-Source-Stimmen (CC0)
+> Im Ordner `10_Podcasts/` liegt zusätzlich das fertige Notebook `Colab_Chatterbox_OpenSource_German_Voices.ipynb` inkl. aller 25 Skripte in `10_Podcasts/Skripte_JSON/`. Auf einer kostenlosen Colab T4 GPU streamt es automatisch **zwei echte menschliche CC0-Stimmen** (*Eva K* aus dem HUI-Audio-Corpus-German + *Thorsten Müller* aus Thorsten-Voice) und klont sie in wenigen Minuten mit Chatterbox Multilingual!
+
 ---
 
 ## 🔗 Vernetzungen
