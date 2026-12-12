@@ -9,7 +9,7 @@ status: "offen"
 
 # 🎧 EP08: Intuition hinter Ableiten, Kurvendiskussion, Optimierung & Integral
 
-> [!abstract] Audio-Episode (OverSimplified / Science-of-Everything Edition – Lokal generiert mit Chatterbox Multilingual AI)
+> [!abstract] Audio-Episode (OverSimplified / Science-of-Everything Edition – Vertont mit Neural Multilingual AI (Seraphina & Florian))
 > - **Fach:** Mathematik
 > - **Hosts:** Lina (Passerelle-Coachin) & Alex (GIBB-TALS-Absolvent)
 > - **Länge:** ca. 16 Minuten (76 Dialog-Wechsel, 2254 Wörter)

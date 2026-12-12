@@ -9,7 +9,7 @@ status: "offen"
 
 # 🎧 EP20: Kapitel 4: Schweizer Geschichte 1848 bis heute
 
-> [!abstract] Geschichte-Kapitel-Podcast (OverSimplified / Science-of-Everything Edition – Lokal generiert mit Chatterbox Multilingual AI)
+> [!abstract] Geschichte-Kapitel-Podcast (OverSimplified / Science-of-Everything Edition – Vertont mit Neural Multilingual AI (Seraphina & Florian))
 > - **Fach:** Geschichte (Dedizierte Kapitel-Folge!)
 > - **Hosts:** Lina (Passerelle-Coachin) & Alex (GIBB-TALS-Absolvent)
 > - **Länge:** ca. 16 Minuten (76 Dialog-Wechsel, 2283 Wörter)

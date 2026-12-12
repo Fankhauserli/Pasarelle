@@ -9,7 +9,7 @@ status: "offen"
 
 # 🎧 EP16: Literatur-Epochen, Dramen/Lyrik, Aufsatz, Englisch C1 & Mündliche Prüfung
 
-> [!abstract] Audio-Episode (OverSimplified / Science-of-Everything Edition – Lokal generiert mit Chatterbox Multilingual AI)
+> [!abstract] Audio-Episode (OverSimplified / Science-of-Everything Edition – Vertont mit Neural Multilingual AI (Seraphina & Florian))
 > - **Fach:** Deutsch & Englisch
 > - **Hosts:** Lina (Passerelle-Coachin) & Alex (GIBB-TALS-Absolvent)
 > - **Länge:** ca. 14 Minuten (70 Dialog-Wechsel, 2095 Wörter)

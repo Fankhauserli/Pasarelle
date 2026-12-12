@@ -9,7 +9,7 @@ status: "offen"
 
 # 🎧 EP11: Resonanz, Doppler, Linsen, Doppelspalt, Photoeffekt & Radioaktivität
 
-> [!abstract] Audio-Episode (OverSimplified / Science-of-Everything Edition – Lokal generiert mit Chatterbox Multilingual AI)
+> [!abstract] Audio-Episode (OverSimplified / Science-of-Everything Edition – Vertont mit Neural Multilingual AI (Seraphina & Florian))
 > - **Fach:** Physik
 > - **Hosts:** Lina (Passerelle-Coachin) & Alex (GIBB-TALS-Absolvent)
 > - **Länge:** ca. 15 Minuten (68 Dialog-Wechsel, 2138 Wörter)

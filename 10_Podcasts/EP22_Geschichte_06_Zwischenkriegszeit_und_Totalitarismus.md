@@ -9,7 +9,7 @@ status: "offen"
 
 # 🎧 EP22: Kapitel 6: Zwischenkriegszeit & Totalitarismus (NS, Faschismus, Stalin)
 
-> [!abstract] Geschichte-Kapitel-Podcast (OverSimplified / Science-of-Everything Edition – Lokal generiert mit Chatterbox Multilingual AI)
+> [!abstract] Geschichte-Kapitel-Podcast (OverSimplified / Science-of-Everything Edition – Vertont mit Neural Multilingual AI (Seraphina & Florian))
 > - **Fach:** Geschichte (Dedizierte Kapitel-Folge!)
 > - **Hosts:** Lina (Passerelle-Coachin) & Alex (GIBB-TALS-Absolvent)
 > - **Länge:** ca. 15 Minuten (68 Dialog-Wechsel, 2191 Wörter)

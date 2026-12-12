@@ -9,7 +9,7 @@ status: "offen"
 
 # 🎧 EP17: Kapitel 1: Historische Methodik & 3-Schritt-Quellenanalyse
 
-> [!abstract] Geschichte-Kapitel-Podcast (OverSimplified / Science-of-Everything Edition – Lokal generiert mit Chatterbox Multilingual AI)
+> [!abstract] Geschichte-Kapitel-Podcast (OverSimplified / Science-of-Everything Edition – Vertont mit Neural Multilingual AI (Seraphina & Florian))
 > - **Fach:** Geschichte (Dedizierte Kapitel-Folge!)
 > - **Hosts:** Lina (Passerelle-Coachin) & Alex (GIBB-TALS-Absolvent)
 > - **Länge:** ca. 14 Minuten (74 Dialog-Wechsel, 2011 Wörter)

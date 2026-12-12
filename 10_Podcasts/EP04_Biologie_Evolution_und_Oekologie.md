@@ -9,7 +9,7 @@ status: "offen"
 
 # 🎧 EP04: Darwin, Hardy-Weinberg, Artbildung & Stoffkreisläufe
 
-> [!abstract] Audio-Episode (OverSimplified / Science-of-Everything Edition – Lokal generiert mit Chatterbox Multilingual AI)
+> [!abstract] Audio-Episode (OverSimplified / Science-of-Everything Edition – Vertont mit Neural Multilingual AI (Seraphina & Florian))
 > - **Fach:** Biologie
 > - **Hosts:** Lina (Passerelle-Coachin) & Alex (GIBB-TALS-Absolvent)
 > - **Länge:** ca. 14 Minuten (68 Dialog-Wechsel, 2049 Wörter)

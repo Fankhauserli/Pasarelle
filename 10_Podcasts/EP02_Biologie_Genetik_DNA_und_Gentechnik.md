@@ -9,7 +9,7 @@ status: "offen"
 
 # 🎧 EP02: DNA, Proteinbiosynthese, Meiose, Mendel & CRISPR
 
-> [!abstract] Audio-Episode (OverSimplified / Science-of-Everything Edition – Lokal generiert mit Chatterbox Multilingual AI)
+> [!abstract] Audio-Episode (OverSimplified / Science-of-Everything Edition – Vertont mit Neural Multilingual AI (Seraphina & Florian))
 > - **Fach:** Biologie
 > - **Hosts:** Lina (Passerelle-Coachin) & Alex (GIBB-TALS-Absolvent)
 > - **Länge:** ca. 14 Minuten (76 Dialog-Wechsel, 2098 Wörter)

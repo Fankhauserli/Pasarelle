@@ -9,7 +9,7 @@ status: "offen"
 
 # 🎧 EP05: Plattentektonik, Atmosphäre, Föhn, Gletscher & Naturgefahren
 
-> [!abstract] Audio-Episode (OverSimplified / Science-of-Everything Edition – Lokal generiert mit Chatterbox Multilingual AI)
+> [!abstract] Audio-Episode (OverSimplified / Science-of-Everything Edition – Vertont mit Neural Multilingual AI (Seraphina & Florian))
 > - **Fach:** Geografie
 > - **Hosts:** Lina (Passerelle-Coachin) & Alex (GIBB-TALS-Absolvent)
 > - **Länge:** ca. 18 Minuten (92 Dialog-Wechsel, 2628 Wörter)

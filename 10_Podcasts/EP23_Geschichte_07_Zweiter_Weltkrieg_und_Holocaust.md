@@ -9,7 +9,7 @@ status: "offen"
 
 # 🎧 EP23: Kapitel 7: Zweiter Weltkrieg, Holocaust & Nachkriegsordnung
 
-> [!abstract] Geschichte-Kapitel-Podcast (OverSimplified / Science-of-Everything Edition – Lokal generiert mit Chatterbox Multilingual AI)
+> [!abstract] Geschichte-Kapitel-Podcast (OverSimplified / Science-of-Everything Edition – Vertont mit Neural Multilingual AI (Seraphina & Florian))
 > - **Fach:** Geschichte (Dedizierte Kapitel-Folge!)
 > - **Hosts:** Lina (Passerelle-Coachin) & Alex (GIBB-TALS-Absolvent)
 > - **Länge:** ca. 15 Minuten (72 Dialog-Wechsel, 2230 Wörter)

@@ -9,7 +9,7 @@ status: "offen"
 
 # 🎧 EP10: Newton, Impuls/Energie, Thermodynamik, E-Feld & Induktion
 
-> [!abstract] Audio-Episode (OverSimplified / Science-of-Everything Edition – Lokal generiert mit Chatterbox Multilingual AI)
+> [!abstract] Audio-Episode (OverSimplified / Science-of-Everything Edition – Vertont mit Neural Multilingual AI (Seraphina & Florian))
 > - **Fach:** Physik
 > - **Hosts:** Lina (Passerelle-Coachin) & Alex (GIBB-TALS-Absolvent)
 > - **Länge:** ca. 14 Minuten (70 Dialog-Wechsel, 2088 Wörter)

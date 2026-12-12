@@ -9,7 +9,7 @@ tags: [passerelle2027, moc, podcast, audio]
 # 🎧 Passerelle auf die Ohren – Alle 25 Lern-Podcasts
 
 > [!tip] Perfekt für auditive Lerner (Zug, Bus, Gym, Spaziergang & iPad)
-> Alle **25 Episoden (~4 Stunden Gesamtspielzeit — inkl. eigenem Podcast für jedes Geschichte-Kapitel!)** wurden **100 % lokal mit Neural-AI-TTS (Piper)** als lebendiges **2-Host-Gespräch** zwischen **Lina** (Passerelle-Coachin) und **Alex** (GIBB-TALS-Absolvent) produziert – komplett mit Technik-Analogien, Eselsbrücken, *Prüfungsfallen-Alarm* und *3-Fragen-Schnell-Quiz*!
+> Alle **25 Episoden (~6.3 Stunden Gesamtspielzeit — inkl. eigenem Podcast für jedes Geschichte-Kapitel!)** wurden **mit ausdrucksstarken Neural-Multilingual-Stimmen (Seraphina & Florian) im OverSimplified / Science-of-Everything-Stil** als lebendiges **2-Host-Gespräch** zwischen **Lina** (Passerelle-Coachin) und **Alex** (GIBB-TALS-Absolvent) produziert – komplett mit Technik-Analogien, Eselsbrücken, *Prüfungsfallen-Alarm* und *3-Fragen-Schnell-Quiz*!
 
 ---
 
@@ -77,6 +77,14 @@ tags: [passerelle2027, moc, podcast, audio]
   ![[EP24_Geschichte_08_Kalter_Krieg_und_Dekolonisation.mp3]]
 - **EP25:** [[EP25_Geschichte_09_Zeitgeschichte_Europa_und_Globalisierung|Kapitel 9: Zeitgeschichte, EU, Schweiz–EU & Globalisierung]] (→ [[09_Zeitgeschichte_Europa_und_Globalisierung]])
   ![[EP25_Geschichte_09_Zeitgeschichte_Europa_und_Globalisierung.mp3]]
+
+---
+
+## 🎙️ Bonus: Echte menschliche Podcast-Stimmen mit NotebookLM (1-Klick-Pakete)
+> [!info] Wenn du für ein Fach noch echtes NotebookLM-Lachen & Unterbrechungen willst
+> Im Ordner `10_Podcasts/NotebookLM_Pakete/` liegen **8 fertige Sammel-Dateien** (je 1 pro Fach). Einfach auf `notebooklm.google.com` hochladen → **Audio Overview (Deutsch)** → *Anpassen*:
+> *«Erkläre alles im Stil von OverSimplified / The Science of Everything: spannend, mit Fun Facts, Technik-Vergleichen und Prüfungsfallen für die Schweizer Passerelle 2027.»*
+> - [[NotebookLM_04_Biologie|Biologie]] · [[NotebookLM_06_Geografie_inkl_China2027|Geografie & China 2027]] · [[NotebookLM_05_Geschichte|Geschichte]] · [[NotebookLM_01_Mathematik|Mathematik]] · [[NotebookLM_02_Physik|Physik]] · [[NotebookLM_03_Chemie|Chemie]] · [[NotebookLM_07_Deutsch|Deutsch]] · [[NotebookLM_08_Englisch|Englisch]]
 
 ---
 

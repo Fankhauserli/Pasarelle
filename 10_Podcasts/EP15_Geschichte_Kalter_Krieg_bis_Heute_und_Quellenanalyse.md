@@ -9,7 +9,7 @@ status: "offen"
 
 # 🎧 EP15: Kalter Krieg, Mauerfall, Dekolonisation, Schweiz 20. Jh. & Quellenanalyse
 
-> [!abstract] Audio-Episode (OverSimplified / Science-of-Everything Edition – Lokal generiert mit Chatterbox Multilingual AI)
+> [!abstract] Audio-Episode (OverSimplified / Science-of-Everything Edition – Vertont mit Neural Multilingual AI (Seraphina & Florian))
 > - **Fach:** Geschichte
 > - **Hosts:** Lina (Passerelle-Coachin) & Alex (GIBB-TALS-Absolvent)
 > - **Länge:** ca. 15 Minuten (72 Dialog-Wechsel, 2243 Wörter)
