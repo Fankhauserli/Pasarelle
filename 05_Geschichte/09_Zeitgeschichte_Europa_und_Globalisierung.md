@@ -18,6 +18,9 @@ estimated_hours: 12
 
 # 9. Zeitgeschichte, Europäische Integration und Globalisierung (ab 1950/1991)
 
+> [!abstract] 🖼️ EU-Integration (1951–Heute) & Schweizer Sonderweg
+> ![[Grafik_Geschichte_EU_Integration_Schweiz.png]]
+
 > [!tip] 🎧 Kapitel-Podcast anhören: [[EP25_Geschichte_09_Zeitgeschichte_Europa_und_Globalisierung|Kapitel 9: Zeitgeschichte, EU, Schweiz–EU & Globalisierung]]
 > ![[EP25_Geschichte_09_Zeitgeschichte_Europa_und_Globalisierung.mp3]]
 

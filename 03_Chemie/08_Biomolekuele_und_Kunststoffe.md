@@ -19,6 +19,9 @@ estimated_hours: 14
 
 # 8. Biomoleküle und Kunststoffe (Makromoleküle)
 
+> [!abstract] 🖼️ Die 4 Biomoleküle & 3 Kunststoff-Klassen
+> ![[Grafik_Chemie_Biomolekuele_Polymere.png]]
+
 > [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP13_Chemie_Saeure_Base_Redox_und_Organik|EP13: Säure-Base, Redox & Organik]]
 > ![[EP13_Chemie_Saeure_Base_Redox_und_Organik.mp3]]
 

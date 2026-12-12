@@ -17,6 +17,9 @@ estimated_hours: 20
 
 # Kapitel 7: Mündliche Prüfung und Lektüreliste 2027
 
+> [!abstract] 🖼️ 15 + 15 Minuten Masterplan für Deutsch mündlich
+> ![[Grafik_Deutsch_Muendlich_15Min_Plan.png]]
+
 > [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich|EP16: Deutsch-Epochen, Essay & Mündlich]]
 > ![[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich.mp3]]
 

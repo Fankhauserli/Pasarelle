@@ -18,6 +18,9 @@ estimated_hours: 20
 
 # Kapitel 5: Schreibformen — Erörterung, Essay und Textanalyse
 
+> [!abstract] 🖼️ Sanduhr- vs. Ping-Pong-Prinzip & 240-Min-Aufsatz-Plan
+> ![[Grafik_Deutsch_Eroerterung_Sanduhr.png]]
+
 > [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich|EP16: Deutsch-Epochen, Essay & Mündlich]]
 > ![[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich.mp3]]
 

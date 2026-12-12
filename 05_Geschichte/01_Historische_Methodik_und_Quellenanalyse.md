@@ -16,6 +16,9 @@ estimated_hours: 10
 
 # 1. Historische Methodik und Quellenanalyse
 
+> [!abstract] 🖼️ Das goldene 3-Schritt-Schema der Quellenanalyse
+> ![[Grafik_Geschichte_Quellenanalyse_3Schritte.png]]
+
 > [!tip] 🎧 Kapitel-Podcast anhören: [[EP17_Geschichte_01_Quellenanalyse_und_Methodik|Kapitel 1: Historische Methodik & 3-Schritt-Quellenanalyse]]
 > ![[EP17_Geschichte_01_Quellenanalyse_und_Methodik.mp3]]
 

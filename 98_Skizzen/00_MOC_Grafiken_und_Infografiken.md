@@ -1,12 +1,12 @@
 ---
-title: "Visuelle Lern-Galerie – Alle 44 Grafiken & Fotos & Diagramme"
+title: "Visuelle Lern-Galerie – Alle 58 Grafiken & Fotos (100% Kapitelabdeckung!) & Diagramme"
 subject: "Grafiken"
 tags: [passerelle2027, moc, grafiken, visuell]
 ---
 
 [[00_HOME_Passerelle_2027|🏠 Master Dashboard]] | [[00_MOC_Podcasts|🎧 Alle Podcasts]] | [[00_MOC_Probetests|📝 Probetests]]
 
-# 🖼️ Visuelle Lern-Galerie – Alle 44 Infografiken, Diagramme & Historischen Fotos & Diagramme
+# 🖼️ Visuelle Lern-Galerie – Alle 58 Infografiken, Diagramme & Historischen Fotos & Diagramme
 
 Alle Grafiken sind direkt in die jeweiligen Fachkapitel eingebettet und hier zusätzlich als schnelle visuelle Wiederholungs-Galerie gesammelt.
 
@@ -118,6 +118,22 @@ Alle Grafiken sind direkt in die jeweiligen Fachkapitel eingebettet und hier zus
 - **Mendel 2. Regel & Mitose vs. Meiose** ([[04_Klassische_Genetik_Meiose_und_Gentechnik]]): ![[Grafik_Bio_Mendel_Mitose_Meiose.png]]
 - **Abflussregimes Schweiz & Stadtmodell** ([[03_Hydrologie_Gletscher_und_Naturgefahren]] · [[05_Urbanisierung_Siedlungs_und_Raumplanung]]): ![[Grafik_Geo_Abflussregimes_Stadt.png]]
 - **Erzählperspektiven & English PEEL Blueprint** ([[02_Epik_Analyse_von_Erzaehltexten]] · [[03_Academic_Writing_Essay_Comment_Summary]]): ![[Grafik_Sprachen_Epik_PEEL.png]]
+
+### 🎯 14 Weitere Kapitel-Spickzettel (100 % aller 63 Kapitel visuell abgedeckt!)
+- **Zahlbereiche (ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ) & Algebra-Spickzettel** ([[01_Algebra_Gleichungen_und_Grundlagen]]): ![[Grafik_Mathe_Algebra_Zahlbereiche.png]]
+- **Die goldene Mol-Brücke der Stöchiometrie** ([[03_Stoechiometrie_und_Chemische_Reaktionen]]): ![[Grafik_Chemie_Stoechiometrie_Molbruecke.png]]
+- **Die 4 Biomoleküle & 3 Kunststoff-Klassen** ([[08_Biomolekuele_und_Kunststoffe]]): ![[Grafik_Chemie_Biomolekuele_Polymere.png]]
+- **Das goldene 3-Schritt-Schema der Quellenanalyse** ([[01_Historische_Methodik_und_Quellenanalyse]]): ![[Grafik_Geschichte_Quellenanalyse_3Schritte.png]]
+- **Totalitarismus-Systemvergleich (NS, Stalinismus, Faschismus)** ([[06_Zwischenkriegszeit_und_Totalitarismus]]): ![[Grafik_Geschichte_Totalitarismus_Vergleich.png]]
+- **EU-Integration (1951–Heute) & Schweizer Sonderweg** ([[09_Zeitgeschichte_Europa_und_Globalisierung]]): ![[Grafik_Geschichte_EU_Integration_Schweiz.png]]
+- **Die 4 Versfüsse, Reimschemata & Stilmittel-Regel** ([[04_Lyrik_Gedichtanalyse_und_Stilmittel]]): ![[Grafik_Deutsch_Lyrik_Metrik_Stilmittel.png]]
+- **Sanduhr- vs. Ping-Pong-Prinzip & 240-Min-Aufsatz-Plan** ([[05_Schreibformen_Eroerterung_Essay_und_Textanalyse]]): ![[Grafik_Deutsch_Eroerterung_Sanduhr.png]]
+- **4-Ohren-Modell, Watzlawick & Konjunktiv-3-Stufen-Regel** ([[06_Sprachreflexion_Rhetorik_und_Stilistik]]): ![[Grafik_Deutsch_Kommunikation_4Ohren.png]]
+- **15 + 15 Minuten Masterplan für Deutsch mündlich** ([[07_Muendliche_Pruefung_und_Lektuereliste_2027]]): ![[Grafik_Deutsch_Muendlich_15Min_Plan.png]]
+- **3-Pass Reading Strategy & Paraphrasing Toolkit** ([[02_Reading_Comprehension_and_Text_Analysis]]): ![[Grafik_Englisch_Reading_Strategies.png]]
+- **Top German-English False Friends & C1 Register Upgrade** ([[04_Vocabulary_Idioms_and_Collocations]]): ![[Grafik_Englisch_False_Friends_C1.png]]
+- **Complete English Literary Analysis Toolkit** ([[05_Literary_Analysis_in_English]]): ![[Grafik_Englisch_Literary_Analysis_Map.png]]
+- **English Oral Exam 15 + 15 Min. Blueprint** ([[06_Oral_Exam_and_Reading_List_2027]]): ![[Grafik_Englisch_Oral_Exam_Blueprint.png]]
 
 ---
 

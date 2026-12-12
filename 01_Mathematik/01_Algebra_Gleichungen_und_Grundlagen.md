@@ -15,6 +15,9 @@ estimated_hours: 10
 
 # 01 Algebra, Gleichungen und Grundlagen
 
+> [!abstract] 🖼️ Zahlbereiche (ℕ ⊂ ℤ ⊂ ℚ ⊂ ℝ) & Algebra-Spickzettel
+> ![[Grafik_Mathe_Algebra_Zahlbereiche.png]]
+
 > [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP08_Mathematik_Analysis_Differential_und_Integral|EP08: Analysis – Ableiten & Integrieren]]
 > ![[EP08_Mathematik_Analysis_Differential_und_Integral.mp3]]
 

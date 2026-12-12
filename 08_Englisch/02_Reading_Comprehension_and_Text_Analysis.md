@@ -17,6 +17,9 @@ estimated_hours: 15
 
 # 02 Reading Comprehension & Non-Fiction Text Analysis
 
+> [!abstract] 🖼️ 3-Pass Reading Strategy & Paraphrasing Toolkit
+> ![[Grafik_Englisch_Reading_Strategies.png]]
+
 > [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich|EP16: English C1 Tips, Essays & Oral Exam]]
 > ![[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich.mp3]]
 

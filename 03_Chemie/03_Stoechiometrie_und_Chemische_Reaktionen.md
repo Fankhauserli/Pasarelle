@@ -17,6 +17,9 @@ estimated_hours: 12
 
 # 3. Stöchiometrie und Chemische Reaktionen
 
+> [!abstract] 🖼️ Die goldene Mol-Brücke der Stöchiometrie
+> ![[Grafik_Chemie_Stoechiometrie_Molbruecke.png]]
+
 > [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP12_Chemie_Atombau_Bindungen_und_Gleichgewicht|EP12: Atombau, VSEPR & Gleichgewicht]]
 > ![[EP12_Chemie_Atombau_Bindungen_und_Gleichgewicht.mp3]]
 

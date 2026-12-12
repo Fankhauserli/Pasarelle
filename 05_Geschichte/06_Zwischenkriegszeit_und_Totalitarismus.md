@@ -19,6 +19,9 @@ estimated_hours: 14
 
 # 6. Zwischenkriegszeit und Totalitarismus (1918–1939)
 
+> [!abstract] 🖼️ Totalitarismus-Systemvergleich (NS, Stalinismus, Faschismus)
+> ![[Grafik_Geschichte_Totalitarismus_Vergleich.png]]
+
 > [!tip] 🎧 Kapitel-Podcast anhören: [[EP22_Geschichte_06_Zwischenkriegszeit_und_Totalitarismus|Kapitel 6: Zwischenkriegszeit & Totalitarismus (NS, Faschismus, Stalin)]]
 > ![[EP22_Geschichte_06_Zwischenkriegszeit_und_Totalitarismus.mp3]]
 

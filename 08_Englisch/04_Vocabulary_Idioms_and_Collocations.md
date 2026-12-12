@@ -17,6 +17,9 @@ estimated_hours: 20
 
 # 04 Vocabulary, Idioms & Collocations (C1 Lexis)
 
+> [!abstract] 🖼️ Top German-English False Friends & C1 Register Upgrade
+> ![[Grafik_Englisch_False_Friends_C1.png]]
+
 > [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich|EP16: English C1 Tips, Essays & Oral Exam]]
 > ![[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich.mp3]]
 

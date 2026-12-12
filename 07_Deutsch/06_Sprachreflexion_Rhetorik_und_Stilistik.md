@@ -18,6 +18,9 @@ estimated_hours: 10
 
 # Kapitel 6: Sprachreflexion, Rhetorik und Stilistik
 
+> [!abstract] 🖼️ 4-Ohren-Modell, Watzlawick & Konjunktiv-3-Stufen-Regel
+> ![[Grafik_Deutsch_Kommunikation_4Ohren.png]]
+
 > [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich|EP16: Deutsch-Epochen, Essay & Mündlich]]
 > ![[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich.mp3]]
 

@@ -17,6 +17,9 @@ estimated_hours: 20
 
 # 05 Literary Analysis in English
 
+> [!abstract] 🖼️ Complete English Literary Analysis Toolkit
+> ![[Grafik_Englisch_Literary_Analysis_Map.png]]
+
 > [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich|EP16: English C1 Tips, Essays & Oral Exam]]
 > ![[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich.mp3]]
 

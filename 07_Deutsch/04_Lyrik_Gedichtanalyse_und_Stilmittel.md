@@ -18,6 +18,9 @@ estimated_hours: 14
 
 # Kapitel 4: Lyrik — Gedichtanalyse und Stilmittel
 
+> [!abstract] 🖼️ Die 4 Versfüsse, Reimschemata & Stilmittel-Regel
+> ![[Grafik_Deutsch_Lyrik_Metrik_Stilmittel.png]]
+
 > [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich|EP16: Deutsch-Epochen, Essay & Mündlich]]
 > ![[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich.mp3]]
 

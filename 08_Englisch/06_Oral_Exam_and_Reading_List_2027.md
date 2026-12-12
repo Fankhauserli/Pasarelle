@@ -18,6 +18,9 @@ estimated_hours: 20
 
 # 06 Oral Exam & Official Reading List (Passerelle 2027)
 
+> [!abstract] 🖼️ English Oral Exam 15 + 15 Min. Blueprint
+> ![[Grafik_Englisch_Oral_Exam_Blueprint.png]]
+
 > [!tip] 🎧 Passenden Audio-Podcast anhören: [[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich|EP16: English C1 Tips, Essays & Oral Exam]]
 > ![[EP16_Deutsch_und_Englisch_Epochen_Essays_und_Muendlich.mp3]]
 
