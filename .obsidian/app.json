@@ -1,1 +1,7 @@
-{}
+{
+  "newLinkFormat": "shortest",
+  "useMarkdownLinks": false,
+  "attachmentFolderPath": "98_Skizzen",
+  "strictLineBreaks": false,
+  "showFrontmatter": true
+}

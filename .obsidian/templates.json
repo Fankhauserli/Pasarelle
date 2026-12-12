@@ -1,3 +1,5 @@
 {
-  "folder": "99_Templates"
+  "folder": "99_Templates",
+  "dateFormat": "YYYY-MM-DD",
+  "timeFormat": "HH:mm"
 }

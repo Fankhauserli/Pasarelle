@@ -4,7 +4,7 @@
       "#flashcards"
     ],
     "flashcardTagsToIgnore": [],
-    "convertFoldersToDecks": false,
+    "convertFoldersToDecks": true,
     "burySiblingCards": false,
     "flashcardCardOrder": "DueFirstRandom",
     "flashcardDeckOrder": "PrevDeckComplete_Sequential",
@@ -34,7 +34,9 @@
     ],
     "noteTagsToIgnore": [],
     "noteFoldersToIgnore": [
-      "**/*.excalidraw.md"
+      "**/*.excalidraw.md",
+      "99_Templates/**",
+      "98_Skizzen/**"
     ],
     "openRandomNote": false,
     "autoNextNote": false,
@@ -73,12 +75,12 @@
     "fsrsDesiredRetention": 0.9,
     "startOfDay": "00:00:00",
     "dataStore": "NOTES",
-    "cardCommentOnSameLine": false,
+    "cardCommentOnSameLine": true,
     "scheduleDataVaultLocation": "Spaced Repetition",
     "showSchedulingDebugMessages": false,
     "showParserDebugMessages": false,
     "preferredDateFormatForNoteReviewQueue": "MMM DD YYYY",
-    "preferredLocale": "-"
+    "preferredLocale": "de"
   },
   "buryDate": "2026-12-12",
   "buryList": [],
